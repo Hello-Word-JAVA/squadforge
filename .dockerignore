@@ -1,0 +1,26 @@
+# Git & local secrets
+.git
+.github
+.env
+.env.*
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Host Node / Vite artifacts (prevent Windows/macOS node_modules from polluting Linux build)
+**/node_modules
+web/dist
+web/coverage
+
+# Host Go & Rust build outputs / local mirror overrides
+server-go/bin
+server-go/internal/web/dist
+executor-rust/target
+executor-rust/.cargo/config.toml
+
+# Local upstream reference or IDE metadata
+.idea
+.vscode
+*.swp

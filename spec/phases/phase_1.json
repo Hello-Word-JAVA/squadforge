@@ -1,0 +1,860 @@
+{
+  "phase": 1,
+  "http_routes": [
+    {
+      "id": "access.PlatformAdminController.list:GET:/api/platform/admins",
+      "phase": 1,
+      "package": "access",
+      "controller": "PlatformAdminController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/platform/admins",
+      "source": "autowonder/access/PlatformAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "access.PlatformAdminController.candidates:GET:/api/platform/admins/candidates",
+      "phase": 1,
+      "package": "access",
+      "controller": "PlatformAdminController",
+      "handler": "candidates",
+      "method": "GET",
+      "path": "/api/platform/admins/candidates",
+      "source": "autowonder/access/PlatformAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "access.PlatformAdminController.add:POST:/api/platform/admins",
+      "phase": 1,
+      "package": "access",
+      "controller": "PlatformAdminController",
+      "handler": "add",
+      "method": "POST",
+      "path": "/api/platform/admins",
+      "source": "autowonder/access/PlatformAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "access.PlatformAdminController.remove:DELETE:/api/platform/admins/{userId}",
+      "phase": 1,
+      "package": "access",
+      "controller": "PlatformAdminController",
+      "handler": "remove",
+      "method": "DELETE",
+      "path": "/api/platform/admins/{userId}",
+      "source": "autowonder/access/PlatformAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "audit.AuditLogController.search:GET:/api/audit-logs",
+      "phase": 1,
+      "package": "audit",
+      "controller": "AuditLogController",
+      "handler": "search",
+      "method": "GET",
+      "path": "/api/audit-logs",
+      "source": "autowonder/audit/AuditLogController.java",
+      "status": "pending"
+    },
+    {
+      "id": "audit.AuditLogController.count:GET:/api/audit-logs/count",
+      "phase": 1,
+      "package": "audit",
+      "controller": "AuditLogController",
+      "handler": "count",
+      "method": "GET",
+      "path": "/api/audit-logs/count",
+      "source": "autowonder/audit/AuditLogController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederatedIdentityController.list:GET:/api/users/me/federated-identities",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederatedIdentityController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/users/me/federated-identities",
+      "source": "autowonder/auth/federation/FederatedIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederatedIdentityController.claim:POST:/api/users/me/federated-identities/claim",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederatedIdentityController",
+      "handler": "claim",
+      "method": "POST",
+      "path": "/api/users/me/federated-identities/claim",
+      "source": "autowonder/auth/federation/FederatedIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederatedIdentityController.bindStart:POST:/api/users/me/federated-identities/bind-start",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederatedIdentityController",
+      "handler": "bindStart",
+      "method": "POST",
+      "path": "/api/users/me/federated-identities/bind-start",
+      "source": "autowonder/auth/federation/FederatedIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederatedIdentityController.unbind:DELETE:/api/users/me/federated-identities/{id}",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederatedIdentityController",
+      "handler": "unbind",
+      "method": "DELETE",
+      "path": "/api/users/me/federated-identities/{id}",
+      "source": "autowonder/auth/federation/FederatedIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.authConfig:GET:/api/platform/federation/auth-config",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "authConfig",
+      "method": "GET",
+      "path": "/api/platform/federation/auth-config",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.updateAuthConfig:PUT:/api/platform/federation/auth-config",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "updateAuthConfig",
+      "method": "PUT",
+      "path": "/api/platform/federation/auth-config",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.listIdps:GET:/api/platform/federation/idps",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "listIdps",
+      "method": "GET",
+      "path": "/api/platform/federation/idps",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.createIdp:POST:/api/platform/federation/idps",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "createIdp",
+      "method": "POST",
+      "path": "/api/platform/federation/idps",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.updateIdp:PUT:/api/platform/federation/idps/{id}",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "updateIdp",
+      "method": "PUT",
+      "path": "/api/platform/federation/idps/{id}",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.deleteIdp:DELETE:/api/platform/federation/idps/{id}",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "deleteIdp",
+      "method": "DELETE",
+      "path": "/api/platform/federation/idps/{id}",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.listConnections:GET:/api/platform/federation/connections",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "listConnections",
+      "method": "GET",
+      "path": "/api/platform/federation/connections",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.createConnection:POST:/api/platform/federation/connections",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "createConnection",
+      "method": "POST",
+      "path": "/api/platform/federation/connections",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.updateConnection:PUT:/api/platform/federation/connections/{id}",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "updateConnection",
+      "method": "PUT",
+      "path": "/api/platform/federation/connections/{id}",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAdminController.deleteConnection:DELETE:/api/platform/federation/connections/{id}",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAdminController",
+      "handler": "deleteConnection",
+      "method": "DELETE",
+      "path": "/api/platform/federation/connections/{id}",
+      "source": "autowonder/auth/federation/FederationAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.providers:GET:/api/auth/sso/providers",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "providers",
+      "method": "GET",
+      "path": "/api/auth/sso/providers",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.loginConfig:GET:/api/auth/sso/config",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "loginConfig",
+      "method": "GET",
+      "path": "/api/auth/sso/config",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.start:GET:/api/auth/sso/{providerId}/start",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "start",
+      "method": "GET",
+      "path": "/api/auth/sso/{providerId}/start",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.assertionConsumerService:POST:/api/auth/sso/{providerId}/acs",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "assertionConsumerService",
+      "method": "POST",
+      "path": "/api/auth/sso/{providerId}/acs",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.oidcCallback:GET:/api/auth/sso/{providerId}/callback",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "oidcCallback",
+      "method": "GET",
+      "path": "/api/auth/sso/{providerId}/callback",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.session:POST:/api/auth/sso/session",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "session",
+      "method": "POST",
+      "path": "/api/auth/sso/session",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationAuthController.bind:POST:/api/auth/sso/bind",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationAuthController",
+      "handler": "bind",
+      "method": "POST",
+      "path": "/api/auth/sso/bind",
+      "source": "autowonder/auth/federation/FederationAuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "auth.FederationOverviewController.overview:GET:/api/platform/federation/overview",
+      "phase": 1,
+      "package": "auth",
+      "controller": "FederationOverviewController",
+      "handler": "overview",
+      "method": "GET",
+      "path": "/api/platform/federation/overview",
+      "source": "autowonder/auth/federation/FederationOverviewController.java",
+      "status": "pending"
+    },
+    {
+      "id": "branding.PlatformBrandingController.publicConfig:GET:/api/platform/branding/public",
+      "phase": 1,
+      "package": "branding",
+      "controller": "PlatformBrandingController",
+      "handler": "publicConfig",
+      "method": "GET",
+      "path": "/api/platform/branding/public",
+      "source": "autowonder/branding/PlatformBrandingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "branding.PlatformBrandingController.adminConfig:GET:/api/platform/branding",
+      "phase": 1,
+      "package": "branding",
+      "controller": "PlatformBrandingController",
+      "handler": "adminConfig",
+      "method": "GET",
+      "path": "/api/platform/branding",
+      "source": "autowonder/branding/PlatformBrandingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "branding.PlatformBrandingController.update:PUT:/api/platform/branding",
+      "phase": 1,
+      "package": "branding",
+      "controller": "PlatformBrandingController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/platform/branding",
+      "source": "autowonder/branding/PlatformBrandingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "branding.PlatformBrandingController.uploadLogo:POST:/api/platform/branding/logo",
+      "phase": 1,
+      "package": "branding",
+      "controller": "PlatformBrandingController",
+      "handler": "uploadLogo",
+      "method": "POST",
+      "path": "/api/platform/branding/logo",
+      "source": "autowonder/branding/PlatformBrandingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "branding.PlatformBrandingController.logo:GET:/api/platform/branding/logo",
+      "phase": 1,
+      "package": "branding",
+      "controller": "PlatformBrandingController",
+      "handler": "logo",
+      "method": "GET",
+      "path": "/api/platform/branding/logo",
+      "source": "autowonder/branding/PlatformBrandingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "controller.HealthCheckController.getStatus:ANY:/checkpreload.htm",
+      "phase": 1,
+      "package": "controller",
+      "controller": "HealthCheckController",
+      "handler": "getStatus",
+      "method": "ANY",
+      "path": "/checkpreload.htm",
+      "source": "autowonder/controller/HealthCheckController.java",
+      "status": "pending"
+    },
+    {
+      "id": "controller.HealthCheckController.statusTaobao:ANY:/status.taobao",
+      "phase": 1,
+      "package": "controller",
+      "controller": "HealthCheckController",
+      "handler": "statusTaobao",
+      "method": "ANY",
+      "path": "/status.taobao",
+      "source": "autowonder/controller/HealthCheckController.java",
+      "status": "pending"
+    },
+    {
+      "id": "controller.HelloWorldController.hello:GET:/api/hello",
+      "phase": 1,
+      "package": "controller",
+      "controller": "HelloWorldController",
+      "handler": "hello",
+      "method": "GET",
+      "path": "/api/hello",
+      "source": "autowonder/controller/HelloWorldController.java",
+      "status": "pending"
+    },
+    {
+      "id": "feature.PlatformFeatureSwitchController.get:GET:/api/platform/feature-switches",
+      "phase": 1,
+      "package": "feature",
+      "controller": "PlatformFeatureSwitchController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/platform/feature-switches",
+      "source": "autowonder/feature/PlatformFeatureSwitchController.java",
+      "status": "pending"
+    },
+    {
+      "id": "feature.PlatformFeatureSwitchController.update:PUT:/api/platform/feature-switches",
+      "phase": 1,
+      "package": "feature",
+      "controller": "PlatformFeatureSwitchController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/platform/feature-switches",
+      "source": "autowonder/feature/PlatformFeatureSwitchController.java",
+      "status": "pending"
+    },
+    {
+      "id": "setting.SystemSettingController.listByGroup:GET:/api/settings/{group}",
+      "phase": 1,
+      "package": "setting",
+      "controller": "SystemSettingController",
+      "handler": "listByGroup",
+      "method": "GET",
+      "path": "/api/settings/{group}",
+      "source": "autowonder/setting/SystemSettingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "setting.SystemSettingController.updateGroup:PUT:/api/settings/{group}",
+      "phase": 1,
+      "package": "setting",
+      "controller": "SystemSettingController",
+      "handler": "updateGroup",
+      "method": "PUT",
+      "path": "/api/settings/{group}",
+      "source": "autowonder/setting/SystemSettingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.AuthController.register:POST:/api/auth/register",
+      "phase": 1,
+      "package": "user",
+      "controller": "AuthController",
+      "handler": "register",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "source": "autowonder/user/AuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.AuthController.login:POST:/api/auth/login",
+      "phase": 1,
+      "package": "user",
+      "controller": "AuthController",
+      "handler": "login",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "source": "autowonder/user/AuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.AuthController.logout:POST:/api/auth/logout",
+      "phase": 1,
+      "package": "user",
+      "controller": "AuthController",
+      "handler": "logout",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "source": "autowonder/user/AuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.AuthController.refresh:POST:/api/auth/refresh",
+      "phase": 1,
+      "package": "user",
+      "controller": "AuthController",
+      "handler": "refresh",
+      "method": "POST",
+      "path": "/api/auth/refresh",
+      "source": "autowonder/user/AuthController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAccountController.getProfile:GET:/api/users/me/profile",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAccountController",
+      "handler": "getProfile",
+      "method": "GET",
+      "path": "/api/users/me/profile",
+      "source": "autowonder/user/UserAccountController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAccountController.updateProfile:PUT:/api/users/me/profile",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAccountController",
+      "handler": "updateProfile",
+      "method": "PUT",
+      "path": "/api/users/me/profile",
+      "source": "autowonder/user/UserAccountController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAccountController.changePassword:PUT:/api/users/me/password",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAccountController",
+      "handler": "changePassword",
+      "method": "PUT",
+      "path": "/api/users/me/password",
+      "source": "autowonder/user/UserAccountController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAccountController.initiateDeactivation:POST:/api/users/me/deactivation",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAccountController",
+      "handler": "initiateDeactivation",
+      "method": "POST",
+      "path": "/api/users/me/deactivation",
+      "source": "autowonder/user/UserAccountController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.list:GET:/api/platform/users",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/platform/users",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.detail:GET:/api/platform/users/{id}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "detail",
+      "method": "GET",
+      "path": "/api/platform/users/{id}",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.updateProfile:PUT:/api/platform/users/{id}/profile",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "updateProfile",
+      "method": "PUT",
+      "path": "/api/platform/users/{id}/profile",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.resetPassword:POST:/api/platform/users/{id}/password",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "resetPassword",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/password",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.delete:POST:/api/platform/users/{id}/delete",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "delete",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/delete",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.restore:POST:/api/platform/users/{id}/restore",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "restore",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/restore",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.reviewRegistration:POST:/api/platform/users/{id}/registration-review",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "reviewRegistration",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/registration-review",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.updateWorkspaceCreationPermission:PUT:/api/platform/users/{id}/workspace-creation-permission",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "updateWorkspaceCreationPermission",
+      "method": "PUT",
+      "path": "/api/platform/users/{id}/workspace-creation-permission",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.listWorkspaces:GET:/api/platform/users/{id}/workspaces",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "listWorkspaces",
+      "method": "GET",
+      "path": "/api/platform/users/{id}/workspaces",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.addWorkspace:POST:/api/platform/users/{id}/workspaces",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "addWorkspace",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/workspaces",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.updateWorkspaceLevel:PUT:/api/platform/users/{id}/workspaces/{workspaceId}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "updateWorkspaceLevel",
+      "method": "PUT",
+      "path": "/api/platform/users/{id}/workspaces/{workspaceId}",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.removeWorkspace:DELETE:/api/platform/users/{id}/workspaces/{workspaceId}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "removeWorkspace",
+      "method": "DELETE",
+      "path": "/api/platform/users/{id}/workspaces/{workspaceId}",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.listImIdentities:GET:/api/platform/users/{id}/im-identity",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "listImIdentities",
+      "method": "GET",
+      "path": "/api/platform/users/{id}/im-identity",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.updateImIdentity:PUT:/api/platform/users/{id}/im-identity/{provider}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "updateImIdentity",
+      "method": "PUT",
+      "path": "/api/platform/users/{id}/im-identity/{provider}",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserAdminController.sendTestIm:POST:/api/platform/users/{id}/im-identity/{provider}/test",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserAdminController",
+      "handler": "sendTestIm",
+      "method": "POST",
+      "path": "/api/platform/users/{id}/im-identity/{provider}/test",
+      "source": "autowonder/user/UserAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserSettingController.list:GET:/api/users/me/settings",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserSettingController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/users/me/settings",
+      "source": "autowonder/user/UserSettingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserSettingController.get:GET:/api/users/me/settings/{key}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserSettingController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/users/me/settings/{key}",
+      "source": "autowonder/user/UserSettingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserSettingController.upsert:PUT:/api/users/me/settings/{key}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserSettingController",
+      "handler": "upsert",
+      "method": "PUT",
+      "path": "/api/users/me/settings/{key}",
+      "source": "autowonder/user/UserSettingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "user.UserSettingController.delete:DELETE:/api/users/me/settings/{key}",
+      "phase": 1,
+      "package": "user",
+      "controller": "UserSettingController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/users/me/settings/{key}",
+      "source": "autowonder/user/UserSettingController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:common.ConversationEventBoundedResponse",
+      "phase": 1,
+      "package": "common",
+      "class": "ConversationEventBoundedResponse",
+      "source": "autowonder/common/web/ConversationEventBoundedResponse.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:filter.ConversationEventReadAdmissionFilter",
+      "phase": 1,
+      "package": "filter",
+      "class": "ConversationEventReadAdmissionFilter",
+      "source": "autowonder/filter/ConversationEventReadAdmissionFilter.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "ai_quota",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "aone_rate_bucket",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "asset_tag",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "audit_log",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "delivery_restart_snapshot",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "federated_identity",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "federation_connection",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "federation_idp",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "notify_pref",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "platform_admin_init",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "platform_auth_config",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "platform_branding_config",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "platform_feature_switch",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "platform_mail_settings",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "status_node",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "status_transition",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "system_setting",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "user",
+      "phase": 1,
+      "status": "pending"
+    },
+    {
+      "table": "user_setting",
+      "phase": 1,
+      "status": "pending"
+    }
+  ]
+}

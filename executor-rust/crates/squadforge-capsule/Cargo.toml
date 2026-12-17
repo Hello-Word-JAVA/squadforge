@@ -1,0 +1,22 @@
+[package]
+name = "squadforge-capsule"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+squadforge-protocol = { path = "../squadforge-protocol" }
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+md-5.workspace = true
+hex.workspace = true
+reqwest.workspace = true
+futures-util.workspace = true
+zip.workspace = true
+url.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true
+tempfile.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "squadforge-providers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+squadforge-protocol = { path = "../squadforge-protocol" }
+squadforge-capsule = { path = "../squadforge-capsule" }
+squadforge-sandbox = { path = "../squadforge-sandbox" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

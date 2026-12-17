@@ -1,0 +1,80 @@
+{
+  "flowTitle": "New Workspace Setup Guide",
+  "entry": "Open Chief",
+  "entryChooseWorkspace": "Enter a workspace before using Chief.",
+  "entrySetupRequired": "Open the workspace to finish setting up Chief and start its executor.",
+  "entryCheckFailed": "Couldn't check Chief's status. Please try again.",
+  "eyebrow": "New workspace setup · {{phase}}/3",
+  "stepper": {
+    "access": "Connect executor",
+    "send": "Initialize",
+    "start": "Start using"
+  },
+  "stageAccess": {
+    "title": "Connect an executor",
+    "description": "Chief needs an online executor to start. Click the button below and follow the steps to connect one."
+  },
+  "stageWait": {
+    "title": "Waiting for the executor"
+  },
+  "strip": {
+    "access": "Pick the client and OS in this panel, then click “Generate and copy command”.",
+    "wait": "Waiting for the executor to come online; checked every 5 seconds.",
+    "send": "The initialization request is prefilled below. Review it and click Send."
+  },
+  "completedToast": "Guide complete. Chief has the setup; see the workspace.",
+  "tipAccess": "If the workspace already has an executor, just bring it back online. The command only needs to run once on that machine.",
+  "tipWait": "No output in the terminal is normal. Just keep the terminal window open.",
+  "start": "Set up Chief",
+  "skip": "Skip",
+  "never": "Do not show again",
+  "retry": "Retry",
+  "manualCopied": "Copied manually",
+  "dialog": {
+    "title": "Disable future workspace guides?",
+    "body": "This guide will no longer appear for this or any future workspace you create. You can still initialize a workspace through the Chief entry at the top of the platform.",
+    "cancel": "Cancel",
+    "confirm": "Confirm and close"
+  },
+  "setup": {
+    "stepAccess": "Prepare the launch command",
+    "stepWait": "Run the command and wait for it to come online",
+    "clientLabel": "Execution client",
+    "clientQoder": "Qoder",
+    "clientQoderCn": "Qoder CN",
+    "osLabel": "Executor host OS",
+    "posix": "macOS / Linux",
+    "windows": "Windows",
+    "generateCopyAction": "Generate and copy command",
+    "generatingCopy": "Generating and copying…",
+    "copyAction": "Copy command",
+    "copyIcon": "Copy full command",
+    "copiedTag": "Copied",
+    "waitingToPaste": "Waiting to be pasted",
+    "waitingOnline": "Waiting for the executor to come online",
+    "pasteHint": "Open a terminal on the computer or server running the executor, paste and run the command, and keep it running. The guide continues once it is online.",
+    "copyFailed": "Copy failed. Select the text above and copy it manually.",
+    "commandLabel": "Launch command ({{os}})",
+    "commandMissing": "No launch command has been generated in this session. Generate it again before running.",
+    "commandMissingConfigured": "A configured executor is offline. Regenerate the launch command and restart it on the machine that runs the executor.",
+    "probing": "Checking for the executor",
+    "probingPaused": "Automatic checks paused",
+    "checkStatus": "Check manually",
+    "commandRunningHint": "Already running it? The guide continues once the executor is online; you can leave this page.",
+    "waitExpired": "The executor is not online yet. Bring it back online and retry, or skip for now.",
+    "actionFailed": "The action did not succeed. Retry; you stay on this step."
+  },
+  "prompt": {
+    "initial": "Please initialize the current workspace and guide me through the configuration required for software delivery."
+  },
+  "draftBlocked": "An existing draft was left untouched. Send or clear it, then retry.",
+  "capabilityMissing": "Workspace initialization is not available yet, so it cannot be handed off. Retry later.",
+  "sendFailed": "Sending failed. Your draft is kept; retry when ready.",
+  "reserveFailed": "Could not prepare the initialization conversation. Retry.",
+  "advanceFailed": "Could not save the guide progress. Refresh and try again.",
+  "conflict": "The guide progress changed and the latest state is shown.",
+  "skipFailed": "Could not save the skip preference. Retry.",
+  "disableFailed": "Saving the preference failed. Retry; the guide stays open.",
+  "prefReadFailed": "Could not read the workspace guide preference, so the guide is hidden.",
+  "loadFailed": "Could not load the workspace guide."
+}

@@ -1,0 +1,24 @@
+[package]
+name = "squadforge-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "squadforge"
+path = "src/main.rs"
+
+[dependencies]
+squadforge-protocol = { path = "../squadforge-protocol" }
+squadforge-providers = { path = "../squadforge-providers" }
+squadforge-daemon = { path = "../squadforge-daemon" }
+clap.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+url.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

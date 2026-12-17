@@ -1,0 +1,165 @@
+{
+  "title": "Workbench",
+  "description": "What needs you today, and how your digital workers are doing.",
+  "newWorkitem": "New work item",
+  "totalRows": "{{total}} total",
+  "overview": {
+    "decision": "Awaiting my decision",
+    "assigned": "Assigned to me",
+    "review": "Pending review",
+    "unread": "Unread notifications",
+    "refresh": "Refresh"
+  },
+  "queue": {
+    "title": "Needs your action",
+    "sortedHint": "Sorted by last update",
+    "filterAria": "Pending item types",
+    "filter": {
+      "all": "All",
+      "decision": "Decision",
+      "assigned": "Assigned",
+      "review": "Review",
+      "alert": "Alerts"
+    },
+    "kind": {
+      "decision": "Decision",
+      "assigned": "Assigned",
+      "review": "Review",
+      "alert": "Alert"
+    },
+    "action": {
+      "decision": "Decide",
+      "assigned": "Handle",
+      "review": "Review",
+      "alert": "View"
+    },
+    "reason": {
+      "decision": "A digital worker is waiting for your decision",
+      "assigned": "You are the current assignee",
+      "review": "A version change is waiting for review",
+      "alert": "The latest run needs attention"
+    },
+    "source": {
+      "agent": "Digital worker",
+      "scheduledTask": "Scheduled task"
+    },
+    "reviewTitle": "Digital worker “{{name}}” has a version pending review",
+    "reviewTitleVersioned": "Digital worker “{{name}}” v{{version}} is pending review",
+    "alertTitle": "Scheduled task “{{name}}” needs attention",
+    "filterEmpty": "No items to show in this category",
+    "empty": {
+      "title": "Nothing needs your action today",
+      "description": "Check “Following”, or create a new work item.",
+      "viewFollowing": "View following"
+    }
+  },
+  "following": {
+    "title": "Following",
+    "viewAll": "View all",
+    "tabsAria": "Followed workitem scope",
+    "tabs": {
+      "all": "All",
+      "created": "Created by me",
+      "watched": "Watched",
+      "commented": "Commented"
+    },
+    "searchPlaceholder": "Search title, external or platform ID",
+    "status": {
+      "all": "All statuses",
+      "unfinished": "Unfinished",
+      "new": "New",
+      "inProgress": "In progress",
+      "pendingDecision": "Pending decision",
+      "done": "Done",
+      "canceled": "Canceled"
+    },
+    "assignee": {
+      "all": "All assignees",
+      "unassigned": "Unassigned"
+    },
+    "columns": {
+      "workitem": "Work item",
+      "status": "Status",
+      "assignee": "Assignee",
+      "duration": "Duration",
+      "updated": "Last updated"
+    },
+    "changeStatus": {
+      "action": "Change status",
+      "title": "Change status",
+      "current": "Current",
+      "target": "Target",
+      "targetPlaceholder": "Select a target status",
+      "recommended": "Recommended",
+      "others": "Other statuses",
+      "transitionEdge": "Transition “{{name}}”",
+      "outOfTemplateHint": "Not in template recommendations",
+      "contextMeta": "#{{id}} · {{type}} · Owner {{owner}}",
+      "reasonLabel": "Note (optional)",
+      "reasonPlaceholder": "Explain why; this will be added to the timeline…",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "close": "Close",
+      "stale": "This work item was updated. Please try again.",
+      "staleHint": "Reload to get the targets for the latest status.",
+      "staleReload": "Reload",
+      "noWorkflow": "This work item has no status workflow, so its status cannot be changed here.",
+      "noTarget": "This template has no other status node to transition to.",
+      "loadFailed": "Could not load available statuses. Please try again."
+    },
+    "empty": "No work items match these filters",
+    "loadFailed": "Failed to load, please retry",
+    "retry": "Retry"
+  },
+  "running": {
+    "title": "Running deliveries",
+    "viewExecutions": "Execution history",
+    "empty": "No deliveries are running right now",
+    "previewHint": "Showing the first {{limit}} of {{total}} running deliveries",
+    "minutes_one": "Running for {{count}} minute",
+    "minutes_other": "Running for {{count}} minutes",
+    "hours_one": "Running for {{count}} hour",
+    "hours_other": "Running for {{count}} hours",
+    "hoursMinutes_one": "Running for {{count}} hour {{minutes}} min",
+    "hoursMinutes_other": "Running for {{count}} hours {{minutes}} min"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "empty": "No recent activity",
+    "viewAll": "All notifications",
+    "unread": "Unread",
+    "previewHint": "Showing the first {{limit}} of {{total}} notifications"
+  },
+  "duration": {
+    "none": "—",
+    "lessThanMinute": "Less than 1 minute",
+    "minutes": "{{value}} min",
+    "hours": "{{value}} h",
+    "days": "{{value}} d"
+  },
+  "create": {
+    "title": "New work item",
+    "delivery": {
+      "mode": "Delivery",
+      "later": "Do not assign",
+      "now": "Start now",
+      "scheduled": "Schedule",
+      "timeRequired": "Choose a future start time",
+      "timezone": "Times use Asia/Shanghai"
+    },
+    "submitCreate": "Create",
+    "submitStart": "Create and start",
+    "submitSchedule": "Create and schedule",
+    "success": "Work item created",
+    "successStarted": "Work item created and started"
+  },
+  "fields": {
+    "externalSource": "{{provider}} {{id}}",
+    "externalIdMissing": "External ID missing",
+    "externalSeparator": " · ",
+    "externalWithSeparator": " · {{provider}} {{id}}",
+    "idWithHash": "#{{id}}",
+    "emptyValue": "-",
+    "unassigned": "Unassigned"
+  }
+}

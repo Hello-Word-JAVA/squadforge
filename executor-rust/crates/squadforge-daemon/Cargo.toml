@@ -1,0 +1,25 @@
+[package]
+name = "squadforge-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+squadforge-protocol = { path = "../squadforge-protocol" }
+squadforge-capsule = { path = "../squadforge-capsule" }
+squadforge-sandbox = { path = "../squadforge-sandbox" }
+squadforge-providers = { path = "../squadforge-providers" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+reqwest.workspace = true
+url.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

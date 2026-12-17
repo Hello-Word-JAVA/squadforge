@@ -1,0 +1,2325 @@
+{
+  "phase": 2,
+  "http_routes": [
+    {
+      "id": "agent.AgentController.create:POST:/api/agents",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/agents",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.get:GET:/api/agents/{id}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/agents/{id}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.delete:DELETE:/api/agents/{id}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/agents/{id}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.update:PATCH:/api/agents/{id}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "update",
+      "method": "PATCH",
+      "path": "/api/agents/{id}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.list:GET:/api/agents",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/agents",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.countPendingReviews:GET:/api/agents/reviews/count",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "countPendingReviews",
+      "method": "GET",
+      "path": "/api/agents/reviews/count",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.updateTags:PUT:/api/agents/{id}/tags",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "updateTags",
+      "method": "PUT",
+      "path": "/api/agents/{id}/tags",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.tagOptions:GET:/api/agents/tag-options",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "tagOptions",
+      "method": "GET",
+      "path": "/api/agents/tag-options",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.editConfig:PUT:/api/agents/{id}/config",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "editConfig",
+      "method": "PUT",
+      "path": "/api/agents/{id}/config",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.submit:POST:/api/agents/{id}/submit",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "submit",
+      "method": "POST",
+      "path": "/api/agents/{id}/submit",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.approve:POST:/api/agents/{id}/approve",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "approve",
+      "method": "POST",
+      "path": "/api/agents/{id}/approve",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.reject:POST:/api/agents/{id}/reject",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "reject",
+      "method": "POST",
+      "path": "/api/agents/{id}/reject",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.rollback:POST:/api/agents/{id}/rollback",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "rollback",
+      "method": "POST",
+      "path": "/api/agents/{id}/rollback",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.offline:POST:/api/agents/{id}/offline",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "offline",
+      "method": "POST",
+      "path": "/api/agents/{id}/offline",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.online:POST:/api/agents/{id}/online",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "online",
+      "method": "POST",
+      "path": "/api/agents/{id}/online",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.listVersions:GET:/api/agents/{id}/versions",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "listVersions",
+      "method": "GET",
+      "path": "/api/agents/{id}/versions",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.getVersion:GET:/api/agents/{id}/versions/{versionNo}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "getVersion",
+      "method": "GET",
+      "path": "/api/agents/{id}/versions/{versionNo}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.addRepoPerm:POST:/api/agents/{id}/repos",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "addRepoPerm",
+      "method": "POST",
+      "path": "/api/agents/{id}/repos",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.removeRepoPerm:DELETE:/api/agents/{id}/repos/{repoId}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "removeRepoPerm",
+      "method": "DELETE",
+      "path": "/api/agents/{id}/repos/{repoId}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.addSkill:POST:/api/agents/{id}/skills",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "addSkill",
+      "method": "POST",
+      "path": "/api/agents/{id}/skills",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.removeSkill:DELETE:/api/agents/{id}/skills/{skillId}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "removeSkill",
+      "method": "DELETE",
+      "path": "/api/agents/{id}/skills/{skillId}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.addMemoryRef:POST:/api/agents/{id}/memories",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "addMemoryRef",
+      "method": "POST",
+      "path": "/api/agents/{id}/memories",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.removeMemoryRef:DELETE:/api/agents/{id}/memories/{memoryId}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "removeMemoryRef",
+      "method": "DELETE",
+      "path": "/api/agents/{id}/memories/{memoryId}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.listMemories:GET:/api/agents/{id}/memories",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "listMemories",
+      "method": "GET",
+      "path": "/api/agents/{id}/memories",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.addEnvironmentVariableRef:POST:/api/agents/{id}/environment-variables/{environmentVariableId}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "addEnvironmentVariableRef",
+      "method": "POST",
+      "path": "/api/agents/{id}/environment-variables/{environmentVariableId}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.removeEnvironmentVariableRef:DELETE:/api/agents/{id}/environment-variables/{environmentVariableId}",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "removeEnvironmentVariableRef",
+      "method": "DELETE",
+      "path": "/api/agents/{id}/environment-variables/{environmentVariableId}",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.AgentController.listSquads:GET:/api/agents/{id}/squads",
+      "phase": 2,
+      "package": "agent",
+      "controller": "AgentController",
+      "handler": "listSquads",
+      "method": "GET",
+      "path": "/api/agents/{id}/squads",
+      "source": "autowonder/agent/AgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.ChiefOfStaffSetupController.inspect:GET:/api/platform-agent/setup",
+      "phase": 2,
+      "package": "agent",
+      "controller": "ChiefOfStaffSetupController",
+      "handler": "inspect",
+      "method": "GET",
+      "path": "/api/platform-agent/setup",
+      "source": "autowonder/agent/ChiefOfStaffSetupController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.ChiefOfStaffSetupController.complete:POST:/api/platform-agent/setup",
+      "phase": 2,
+      "package": "agent",
+      "controller": "ChiefOfStaffSetupController",
+      "handler": "complete",
+      "method": "POST",
+      "path": "/api/platform-agent/setup",
+      "source": "autowonder/agent/ChiefOfStaffSetupController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.PlatformAgentController.status:GET:/api/platform-agent/status",
+      "phase": 2,
+      "package": "agent",
+      "controller": "PlatformAgentController",
+      "handler": "status",
+      "method": "GET",
+      "path": "/api/platform-agent/status",
+      "source": "autowonder/agent/PlatformAgentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "agent.PlatformIntelligenceController.status:GET:/api/platform-intelligence/status",
+      "phase": 2,
+      "package": "agent",
+      "controller": "PlatformIntelligenceController",
+      "handler": "status",
+      "method": "GET",
+      "path": "/api/platform-intelligence/status",
+      "source": "autowonder/agent/PlatformIntelligenceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "category.CategoryController.list:GET:/api/categories",
+      "phase": 2,
+      "package": "category",
+      "controller": "CategoryController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/categories",
+      "source": "autowonder/category/CategoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "category.CategoryController.get:GET:/api/categories/{id}",
+      "phase": 2,
+      "package": "category",
+      "controller": "CategoryController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/categories/{id}",
+      "source": "autowonder/category/CategoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "category.CategoryController.create:POST:/api/categories",
+      "phase": 2,
+      "package": "category",
+      "controller": "CategoryController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/categories",
+      "source": "autowonder/category/CategoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "category.CategoryController.update:PUT:/api/categories/{id}",
+      "phase": 2,
+      "package": "category",
+      "controller": "CategoryController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/categories/{id}",
+      "source": "autowonder/category/CategoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "category.CategoryController.delete:DELETE:/api/categories/{id}",
+      "phase": 2,
+      "package": "category",
+      "controller": "CategoryController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/categories/{id}",
+      "source": "autowonder/category/CategoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "environment.EnvironmentVariableController.list:GET:/api/environment-variables",
+      "phase": 2,
+      "package": "environment",
+      "controller": "EnvironmentVariableController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/environment-variables",
+      "source": "autowonder/environment/EnvironmentVariableController.java",
+      "status": "pending"
+    },
+    {
+      "id": "environment.EnvironmentVariableController.create:POST:/api/environment-variables",
+      "phase": 2,
+      "package": "environment",
+      "controller": "EnvironmentVariableController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/environment-variables",
+      "source": "autowonder/environment/EnvironmentVariableController.java",
+      "status": "pending"
+    },
+    {
+      "id": "environment.EnvironmentVariableController.update:PUT:/api/environment-variables/{id}",
+      "phase": 2,
+      "package": "environment",
+      "controller": "EnvironmentVariableController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/environment-variables/{id}",
+      "source": "autowonder/environment/EnvironmentVariableController.java",
+      "status": "pending"
+    },
+    {
+      "id": "environment.EnvironmentVariableController.delete:DELETE:/api/environment-variables/{id}",
+      "phase": 2,
+      "package": "environment",
+      "controller": "EnvironmentVariableController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/environment-variables/{id}",
+      "source": "autowonder/environment/EnvironmentVariableController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.create:POST:/api/memories",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/memories",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.list:GET:/api/memories",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/memories",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.count:GET:/api/memories/count",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "count",
+      "method": "GET",
+      "path": "/api/memories/count",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.listGrouped:GET:/api/memories/grouped",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "listGrouped",
+      "method": "GET",
+      "path": "/api/memories/grouped",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.countGrouped:GET:/api/memories/grouped/count",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "countGrouped",
+      "method": "GET",
+      "path": "/api/memories/grouped/count",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.get:GET:/api/memories/{id}",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/memories/{id}",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.update:PUT:/api/memories/{id}",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/memories/{id}",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.delete:DELETE:/api/memories/{id}",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/memories/{id}",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryController.importFromArtifact:POST:/api/memories/from-artifact",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryController",
+      "handler": "importFromArtifact",
+      "method": "POST",
+      "path": "/api/memories/from-artifact",
+      "source": "autowonder/memory/MemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importManifest:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/manifest",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importManifest",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/manifest",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importSnapshot:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/snapshots",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importSnapshot",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/snapshots",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importCompletion:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/completions",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importCompletion",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/completions",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importClaim:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/claims",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importClaim",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/claims",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importRelease:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/releases",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importRelease",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/releases",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.importRenewal:POST:/api/daemon/dispatches/{dispatchId}/memory/imports/renewals",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "importRenewal",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/imports/renewals",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.snapshot:GET:/api/daemon/dispatches/{dispatchId}/memory/snapshot",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "snapshot",
+      "method": "GET",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/snapshot",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.claimMaintenance:POST:/api/daemon/dispatches/{dispatchId}/memory/maintenance/claims",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "claimMaintenance",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/maintenance/claims",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.renewMaintenance:POST:/api/daemon/dispatches/{dispatchId}/memory/maintenance/renewals",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "renewMaintenance",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/maintenance/renewals",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.releaseMaintenance:POST:/api/daemon/dispatches/{dispatchId}/memory/maintenance/releases",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "releaseMaintenance",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/maintenance/releases",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.changes:GET:/api/daemon/dispatches/{dispatchId}/memory/changes",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "changes",
+      "method": "GET",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/changes",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.mutate:POST:/api/daemon/dispatches/{dispatchId}/memory/mutations",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "mutate",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/mutations",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.DaemonMemoryController.recall:POST:/api/daemon/dispatches/{dispatchId}/memory/recalls",
+      "phase": 2,
+      "package": "memory",
+      "controller": "DaemonMemoryController",
+      "handler": "recall",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/memory/recalls",
+      "source": "autowonder/memory/store/DaemonMemoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryDirectoryController.list:GET:/api/memory-stores/directory",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryDirectoryController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/memory-stores/directory",
+      "source": "autowonder/memory/store/MemoryDirectoryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryImportAdminController.listSources:GET:/api/memory-imports",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryImportAdminController",
+      "handler": "listSources",
+      "method": "GET",
+      "path": "/api/memory-imports",
+      "source": "autowonder/memory/store/MemoryImportAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryImportAdminController.listReceipts:GET:/api/memory-imports/{sourceId}/receipts",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryImportAdminController",
+      "handler": "listReceipts",
+      "method": "GET",
+      "path": "/api/memory-imports/{sourceId}/receipts",
+      "source": "autowonder/memory/store/MemoryImportAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryImportAdminController.changeStatus:PUT:/api/memory-imports/{sourceId}/status",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryImportAdminController",
+      "handler": "changeStatus",
+      "method": "PUT",
+      "path": "/api/memory-imports/{sourceId}/status",
+      "source": "autowonder/memory/store/MemoryImportAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.list:GET:/api/memory-stores",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/memory-stores",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.create:POST:/api/memory-stores",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/memory-stores",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.archive:DELETE:/api/memory-stores/{storeId}",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "archive",
+      "method": "DELETE",
+      "path": "/api/memory-stores/{storeId}",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.documents:GET:/api/memory-stores/{storeId}/documents",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "documents",
+      "method": "GET",
+      "path": "/api/memory-stores/{storeId}/documents",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.mutate:POST:/api/memory-stores/{storeId}/mutations",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "mutate",
+      "method": "POST",
+      "path": "/api/memory-stores/{storeId}/mutations",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.history:GET:/api/memory-stores/{storeId}/history",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "history",
+      "method": "GET",
+      "path": "/api/memory-stores/{storeId}/history",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.putAcl:PUT:/api/memory-stores/{storeId}/acls",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "putAcl",
+      "method": "PUT",
+      "path": "/api/memory-stores/{storeId}/acls",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.acls:GET:/api/memory-stores/{storeId}/acls",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "acls",
+      "method": "GET",
+      "path": "/api/memory-stores/{storeId}/acls",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryStoreController.deleteAcl:DELETE:/api/memory-stores/{storeId}/acls/{aclId}",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryStoreController",
+      "handler": "deleteAcl",
+      "method": "DELETE",
+      "path": "/api/memory-stores/{storeId}/acls/{aclId}",
+      "source": "autowonder/memory/store/MemoryStoreController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryTopicController.create:POST:/api/memory-stores/topics",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryTopicController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/memory-stores/topics",
+      "source": "autowonder/memory/store/MemoryTopicController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryTopicController.update:PUT:/api/memory-stores/{storeId}/topics",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryTopicController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/memory-stores/{storeId}/topics",
+      "source": "autowonder/memory/store/MemoryTopicController.java",
+      "status": "pending"
+    },
+    {
+      "id": "memory.MemoryTopicController.delete:DELETE:/api/memory-stores/{storeId}/topics",
+      "phase": 2,
+      "package": "memory",
+      "controller": "MemoryTopicController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/memory-stores/{storeId}/topics",
+      "source": "autowonder/memory/store/MemoryTopicController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.discover:POST:/api/repos/frontend-projects/discover",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "discover",
+      "method": "POST",
+      "path": "/api/repos/frontend-projects/discover",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.probe:POST:/api/repos/{id}/frontend-projects/probe",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "probe",
+      "method": "POST",
+      "path": "/api/repos/{id}/frontend-projects/probe",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.latest:GET:/api/repos/{id}/frontend-projects/latest",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "latest",
+      "method": "GET",
+      "path": "/api/repos/{id}/frontend-projects/latest",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.listProfiles:GET:/api/repos/{id}/frontend-projects",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "listProfiles",
+      "method": "GET",
+      "path": "/api/repos/{id}/frontend-projects",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.listProbes:GET:/api/repos/{id}/frontend-projects/probes",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "listProbes",
+      "method": "GET",
+      "path": "/api/repos/{id}/frontend-projects/probes",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.getProbe:GET:/api/repos/frontend-projects/probes/{probeId}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "getProbe",
+      "method": "GET",
+      "path": "/api/repos/frontend-projects/probes/{probeId}",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.FrontendProjectController.getProfile:GET:/api/repos/frontend-projects/profiles/{profileId}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "FrontendProjectController",
+      "handler": "getProfile",
+      "method": "GET",
+      "path": "/api/repos/frontend-projects/profiles/{profileId}",
+      "source": "autowonder/repo/FrontendProjectController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.create:POST:/api/repos",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/repos",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.testConnection:POST:/api/repos/test-connection",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "testConnection",
+      "method": "POST",
+      "path": "/api/repos/test-connection",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.list:GET:/api/repos",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/repos",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.get:GET:/api/repos/{id}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/repos/{id}",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.update:PUT:/api/repos/{id}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/repos/{id}",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.delete:DELETE:/api/repos/{id}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/repos/{id}",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.startScan:POST:/api/repos/{id}/scan",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "startScan",
+      "method": "POST",
+      "path": "/api/repos/{id}/scan",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.getConclusion:GET:/api/repos/{id}/conclusion",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "getConclusion",
+      "method": "GET",
+      "path": "/api/repos/{id}/conclusion",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.updateConclusion:PUT:/api/repos/{id}/conclusion",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "updateConclusion",
+      "method": "PUT",
+      "path": "/api/repos/{id}/conclusion",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.listRelations:GET:/api/repos/relations",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "listRelations",
+      "method": "GET",
+      "path": "/api/repos/relations",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.createRelation:POST:/api/repos/relations",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "createRelation",
+      "method": "POST",
+      "path": "/api/repos/relations",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "repo.RepoController.deleteRelation:DELETE:/api/repos/relations/{id}",
+      "phase": 2,
+      "package": "repo",
+      "controller": "RepoController",
+      "handler": "deleteRelation",
+      "method": "DELETE",
+      "path": "/api/repos/relations/{id}",
+      "source": "autowonder/repo/RepoController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.create:POST:/api/sdlcs",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/sdlcs",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.get:GET:/api/sdlcs/{id}",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/sdlcs/{id}",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.list:GET:/api/sdlcs",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/sdlcs",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.listPage:GET:/api/sdlcs/page",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "listPage",
+      "method": "GET",
+      "path": "/api/sdlcs/page",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.update:PUT:/api/sdlcs/{id}",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/sdlcs/{id}",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.delete:DELETE:/api/sdlcs/{id}",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/sdlcs/{id}",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.addStep:POST:/api/sdlcs/{id}/steps",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "addStep",
+      "method": "POST",
+      "path": "/api/sdlcs/{id}/steps",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.updateStep:PUT:/api/sdlcs/{id}/steps/{stepId}",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "updateStep",
+      "method": "PUT",
+      "path": "/api/sdlcs/{id}/steps/{stepId}",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.deleteStep:DELETE:/api/sdlcs/{id}/steps/{stepId}",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "deleteStep",
+      "method": "DELETE",
+      "path": "/api/sdlcs/{id}/steps/{stepId}",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.reorder:PUT:/api/sdlcs/{id}/steps/reorder",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "reorder",
+      "method": "PUT",
+      "path": "/api/sdlcs/{id}/steps/reorder",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.enable:POST:/api/sdlcs/{id}/enable",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "enable",
+      "method": "POST",
+      "path": "/api/sdlcs/{id}/enable",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "sdlc.SdlcController.disable:POST:/api/sdlcs/{id}/disable",
+      "phase": 2,
+      "package": "sdlc",
+      "controller": "SdlcController",
+      "handler": "disable",
+      "method": "POST",
+      "path": "/api/sdlcs/{id}/disable",
+      "source": "autowonder/sdlc/SdlcController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.createBrowser:POST:/api/skills/browser",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "createBrowser",
+      "method": "POST",
+      "path": "/api/skills/browser",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.create:POST:/api/skills",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/skills",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.inspectPackage:POST:/api/skills/package/inspect",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "inspectPackage",
+      "method": "POST",
+      "path": "/api/skills/package/inspect",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.createFromPackage:POST:/api/skills/package",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "createFromPackage",
+      "method": "POST",
+      "path": "/api/skills/package",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.get:GET:/api/skills/{id}",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/skills/{id}",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.packageFiles:GET:/api/skills/{id}/package/files",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "packageFiles",
+      "method": "GET",
+      "path": "/api/skills/{id}/package/files",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.packageFile:GET:/api/skills/{id}/package/file",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "packageFile",
+      "method": "GET",
+      "path": "/api/skills/{id}/package/file",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.downloadPackage:GET:/api/skills/{id}/package/download",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "downloadPackage",
+      "method": "GET",
+      "path": "/api/skills/{id}/package/download",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.testConnection:POST:/api/skills/{id}/connection-test",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "testConnection",
+      "method": "POST",
+      "path": "/api/skills/{id}/connection-test",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.list:GET:/api/skills",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/skills",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.setCategory:PUT:/api/skills/{id}/category",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "setCategory",
+      "method": "PUT",
+      "path": "/api/skills/{id}/category",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.batchSetCategory:POST:/api/skills/category/batch",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "batchSetCategory",
+      "method": "POST",
+      "path": "/api/skills/category/batch",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.update:PUT:/api/skills/{id}",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/skills/{id}",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.updatePackage:PUT:/api/skills/{id}/package",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "updatePackage",
+      "method": "PUT",
+      "path": "/api/skills/{id}/package",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "skill.SkillController.delete:DELETE:/api/skills/{id}",
+      "phase": 2,
+      "package": "skill",
+      "controller": "SkillController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/skills/{id}",
+      "source": "autowonder/skill/SkillController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.create:POST:/api/squads",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/squads",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.get:GET:/api/squads/{id}",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/squads/{id}",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.list:GET:/api/squads",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/squads",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.update:PUT:/api/squads/{id}",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/squads/{id}",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.delete:DELETE:/api/squads/{id}",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/squads/{id}",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.listMembers:GET:/api/squads/{id}/members",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "listMembers",
+      "method": "GET",
+      "path": "/api/squads/{id}/members",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.addMembers:POST:/api/squads/{id}/members",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "addMembers",
+      "method": "POST",
+      "path": "/api/squads/{id}/members",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.removeMember:DELETE:/api/squads/{id}/members/{agentId}",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "removeMember",
+      "method": "DELETE",
+      "path": "/api/squads/{id}/members/{agentId}",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.copyCheck:GET:/api/squads/{id}/copy-check",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "copyCheck",
+      "method": "GET",
+      "path": "/api/squads/{id}/copy-check",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.copyTargets:GET:/api/squads/{id}/copy-targets",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "copyTargets",
+      "method": "GET",
+      "path": "/api/squads/{id}/copy-targets",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadController.copy:POST:/api/squads/{id}/copy",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadController",
+      "handler": "copy",
+      "method": "POST",
+      "path": "/api/squads/{id}/copy",
+      "source": "autowonder/squad/SquadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadWorkflowController.current:GET:/api/squads/{id}/workflow",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadWorkflowController",
+      "handler": "current",
+      "method": "GET",
+      "path": "/api/squads/{id}/workflow",
+      "source": "autowonder/squad/workflow/SquadWorkflowController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadWorkflowController.generate:POST:/api/squads/{id}/workflow/generations",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadWorkflowController",
+      "handler": "generate",
+      "method": "POST",
+      "path": "/api/squads/{id}/workflow/generations",
+      "source": "autowonder/squad/workflow/SquadWorkflowController.java",
+      "status": "pending"
+    },
+    {
+      "id": "squad.SquadWorkflowController.generation:GET:/api/squads/{id}/workflow/generations/{generationId}",
+      "phase": 2,
+      "package": "squad",
+      "controller": "SquadWorkflowController",
+      "handler": "generation",
+      "method": "GET",
+      "path": "/api/squads/{id}/workflow/generations/{generationId}",
+      "source": "autowonder/squad/workflow/SquadWorkflowController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.list:GET:/api/status-templates",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/status-templates",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.get:GET:/api/status-templates/{id}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/status-templates/{id}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.create:POST:/api/status-templates",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/status-templates",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.update:PUT:/api/status-templates/{id}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/status-templates/{id}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.delete:DELETE:/api/status-templates/{id}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/status-templates/{id}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.listNodes:GET:/api/status-templates/{id}/nodes",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "listNodes",
+      "method": "GET",
+      "path": "/api/status-templates/{id}/nodes",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.createNode:POST:/api/status-templates/{id}/nodes",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "createNode",
+      "method": "POST",
+      "path": "/api/status-templates/{id}/nodes",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.updateNode:PUT:/api/status-templates/{id}/nodes/{nodeId}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "updateNode",
+      "method": "PUT",
+      "path": "/api/status-templates/{id}/nodes/{nodeId}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.deleteNode:DELETE:/api/status-templates/{id}/nodes/{nodeId}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "deleteNode",
+      "method": "DELETE",
+      "path": "/api/status-templates/{id}/nodes/{nodeId}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.listTransitions:GET:/api/status-templates/{id}/transitions",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "listTransitions",
+      "method": "GET",
+      "path": "/api/status-templates/{id}/transitions",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.createTransition:POST:/api/status-templates/{id}/transitions",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "createTransition",
+      "method": "POST",
+      "path": "/api/status-templates/{id}/transitions",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.updateTransition:PUT:/api/status-templates/{id}/transitions/{tid}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "updateTransition",
+      "method": "PUT",
+      "path": "/api/status-templates/{id}/transitions/{tid}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "statemachine.StatusTemplateController.deleteTransition:DELETE:/api/status-templates/{id}/transitions/{tid}",
+      "phase": 2,
+      "package": "statemachine",
+      "controller": "StatusTemplateController",
+      "handler": "deleteTransition",
+      "method": "DELETE",
+      "path": "/api/status-templates/{id}/transitions/{tid}",
+      "source": "autowonder/statemachine/StatusTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "template.SquadTemplateController.list:GET:/api/squad-templates",
+      "phase": 2,
+      "package": "template",
+      "controller": "SquadTemplateController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/squad-templates",
+      "source": "autowonder/template/SquadTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "template.SquadTemplateController.getDetail:GET:/api/squad-templates/{id}",
+      "phase": 2,
+      "package": "template",
+      "controller": "SquadTemplateController",
+      "handler": "getDetail",
+      "method": "GET",
+      "path": "/api/squad-templates/{id}",
+      "source": "autowonder/template/SquadTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "template.SquadTemplateController.apply:POST:/api/squad-templates/{id}/apply",
+      "phase": 2,
+      "package": "template",
+      "controller": "SquadTemplateController",
+      "handler": "apply",
+      "method": "POST",
+      "path": "/api/squad-templates/{id}/apply",
+      "source": "autowonder/template/SquadTemplateController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.create:POST:/api/workspaces",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/workspaces",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.myCreationRequest:GET:/api/workspaces/creation-requests/me",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "myCreationRequest",
+      "method": "GET",
+      "path": "/api/workspaces/creation-requests/me",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.requestCreationPermission:POST:/api/workspaces/creation-requests",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "requestCreationPermission",
+      "method": "POST",
+      "path": "/api/workspaces/creation-requests",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.mine:GET:/api/workspaces/mine",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "mine",
+      "method": "GET",
+      "path": "/api/workspaces/mine",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.switchWorkspace:POST:/api/workspaces/{id}/switch",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "switchWorkspace",
+      "method": "POST",
+      "path": "/api/workspaces/{id}/switch",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.listAllWorkspaces:GET:/api/workspaces/all",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "listAllWorkspaces",
+      "method": "GET",
+      "path": "/api/workspaces/all",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.update:PUT:/api/workspaces/{id}",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/workspaces/{id}",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.delete:DELETE:/api/workspaces/{id}",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/workspaces/{id}",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.recycleBin:GET:/api/workspaces/recycle-bin",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "recycleBin",
+      "method": "GET",
+      "path": "/api/workspaces/recycle-bin",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.restore:POST:/api/workspaces/{id}/restore",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "restore",
+      "method": "POST",
+      "path": "/api/workspaces/{id}/restore",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.submitAccessRequest:POST:/api/workspaces/{id}/access-requests",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "submitAccessRequest",
+      "method": "POST",
+      "path": "/api/workspaces/{id}/access-requests",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.cancelAccessRequest:POST:/api/workspaces/{id}/access-requests/{requestId}/cancel",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "cancelAccessRequest",
+      "method": "POST",
+      "path": "/api/workspaces/{id}/access-requests/{requestId}/cancel",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.current:GET:/api/workspaces/current",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "current",
+      "method": "GET",
+      "path": "/api/workspaces/current",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.currentMembership:GET:/api/workspaces/current/membership",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "currentMembership",
+      "method": "GET",
+      "path": "/api/workspaces/current/membership",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.listMembers:GET:/api/workspaces/current/members",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "listMembers",
+      "method": "GET",
+      "path": "/api/workspaces/current/members",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.searchMemberCandidates:GET:/api/workspaces/current/member-candidates",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "searchMemberCandidates",
+      "method": "GET",
+      "path": "/api/workspaces/current/member-candidates",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.addMember:POST:/api/workspaces/current/members",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "addMember",
+      "method": "POST",
+      "path": "/api/workspaces/current/members",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.removeMember:DELETE:/api/workspaces/current/members/{userId}",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "removeMember",
+      "method": "DELETE",
+      "path": "/api/workspaces/current/members/{userId}",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.updateMemberRole:PUT:/api/workspaces/current/members/{userId}/role",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "updateMemberRole",
+      "method": "PUT",
+      "path": "/api/workspaces/current/members/{userId}/role",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.updateMemberIdentityTags:PUT:/api/workspaces/current/members/{userId}/identity-tags",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "updateMemberIdentityTags",
+      "method": "PUT",
+      "path": "/api/workspaces/current/members/{userId}/identity-tags",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.transferOwner:POST:/api/workspaces/current/owner/transfer",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "transferOwner",
+      "method": "POST",
+      "path": "/api/workspaces/current/owner/transfer",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.listAccessRequests:GET:/api/workspaces/current/access-requests",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "listAccessRequests",
+      "method": "GET",
+      "path": "/api/workspaces/current/access-requests",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.approveAccessRequest:POST:/api/workspaces/current/access-requests/{requestId}/approve",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "approveAccessRequest",
+      "method": "POST",
+      "path": "/api/workspaces/current/access-requests/{requestId}/approve",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceController.rejectAccessRequest:POST:/api/workspaces/current/access-requests/{requestId}/reject",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceController",
+      "handler": "rejectAccessRequest",
+      "method": "POST",
+      "path": "/api/workspaces/current/access-requests/{requestId}/reject",
+      "source": "autowonder/workspace/WorkspaceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceRoleController.list:GET:/api/workspaces/current/roles",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceRoleController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/workspaces/current/roles",
+      "source": "autowonder/workspace/WorkspaceRoleController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceRoleController.create:POST:/api/workspaces/current/roles",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceRoleController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/workspaces/current/roles",
+      "source": "autowonder/workspace/WorkspaceRoleController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceRoleController.update:PUT:/api/workspaces/current/roles/{id}",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceRoleController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/workspaces/current/roles/{id}",
+      "source": "autowonder/workspace/WorkspaceRoleController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceRoleController.delete:DELETE:/api/workspaces/current/roles/{id}",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceRoleController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/workspaces/current/roles/{id}",
+      "source": "autowonder/workspace/WorkspaceRoleController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceGuideController.get:GET:/api/workspace-guide",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceGuideController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/workspace-guide",
+      "source": "autowonder/workspace/guide/WorkspaceGuideController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceGuideController.advance:PUT:/api/workspace-guide",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceGuideController",
+      "handler": "advance",
+      "method": "PUT",
+      "path": "/api/workspace-guide",
+      "source": "autowonder/workspace/guide/WorkspaceGuideController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workspace.WorkspaceGuideController.skip:POST:/api/workspace-guide/skip",
+      "phase": 2,
+      "package": "workspace",
+      "controller": "WorkspaceGuideController",
+      "handler": "skip",
+      "method": "POST",
+      "path": "/api/workspace-guide/skip",
+      "source": "autowonder/workspace/guide/WorkspaceGuideController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:frontendproject.FrontendProjectProbeScheduler",
+      "phase": 2,
+      "package": "frontendproject",
+      "class": "FrontendProjectProbeScheduler",
+      "source": "autowonder/frontendproject/FrontendProjectProbeScheduler.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:memory.LegacyMemoryMigrationTask",
+      "phase": 2,
+      "package": "memory",
+      "class": "LegacyMemoryMigrationTask",
+      "source": "autowonder/memory/store/LegacyMemoryMigrationTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:memory.MemoryImportLifecycleTask",
+      "phase": 2,
+      "package": "memory",
+      "class": "MemoryImportLifecycleTask",
+      "source": "autowonder/memory/store/MemoryImportLifecycleTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:squad.SquadWorkflowRecoveryTask",
+      "phase": 2,
+      "package": "squad",
+      "class": "SquadWorkflowRecoveryTask",
+      "source": "autowonder/squad/workflow/SquadWorkflowRecoveryTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:workspace.WorkspaceBackgroundGovernanceTask",
+      "phase": 2,
+      "package": "workspace",
+      "class": "WorkspaceBackgroundGovernanceTask",
+      "source": "autowonder/workspace/WorkspaceBackgroundGovernanceTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:workspace.WorkspaceCleanupTask",
+      "phase": 2,
+      "package": "workspace",
+      "class": "WorkspaceCleanupTask",
+      "source": "autowonder/workspace/WorkspaceCleanupTask.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "agent",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "agent_environment_variable_ref",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "agent_memory_ref",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "agent_repo_perm",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "agent_skill",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "agent_version",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "asset_category",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "asset_category_ref",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "environment_variable",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "frontend_project_probe",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "frontend_project_profile",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "harness_run",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "harness_run_step",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "harness_snapshot",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_change",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_document",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_import_receipt",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_import_snapshot",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_import_source",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_review",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_store",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "memory_store_acl",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "org",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "org_invite",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "org_member",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "repo",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "repo_conclusion",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "repo_relation",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "sdlc",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "sdlc_execution_snapshot",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "sdlc_step",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "skill",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "squad",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "squad_copy_operation",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "squad_member",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "squad_template",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "squad_workflow_snapshot",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "status_template",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_access_request",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_creation_request",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_guide_progress",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_onboarding",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_onboarding_step",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_readiness_check",
+      "phase": 2,
+      "status": "pending"
+    },
+    {
+      "table": "workspace_role",
+      "phase": 2,
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+.aw-member-modal .ant-form-item {
+  margin-bottom: 12px;
+}
+
+.aw-member-modal .ant-form-item:last-child {
+  margin-bottom: 0;
+}
+
+.aw-member-modal .ant-form-item .ant-form-item-label {
+  padding-bottom: 4px;
+}
+
+.aw-member-modal .ant-form-item .ant-form-item-extra {
+  min-height: 0;
+  margin-top: 4px;
+  color: var(--aw-text-3);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.aw-member-modal .ant-select-multiple .ant-select-selection-item {
+  height: 20px;
+  margin-inline-end: 4px;
+  padding-inline: 6px 2px;
+  border: 1px solid var(--aw-primary);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--aw-primary);
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.aw-member-modal .ant-select-multiple .ant-select-selection-item-remove {
+  color: var(--aw-primary);
+  font-size: 9px;
+}

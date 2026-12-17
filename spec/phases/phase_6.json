@@ -1,0 +1,1656 @@
+{
+  "phase": 6,
+  "http_routes": [
+    {
+      "id": "ai.AiSessionController.create:POST:/api/ai/sessions",
+      "phase": 6,
+      "package": "ai",
+      "controller": "AiSessionController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/ai/sessions",
+      "source": "autowonder/ai/AiSessionController.java",
+      "status": "pending"
+    },
+    {
+      "id": "ai.AiSessionController.get:GET:/api/ai/sessions/{id}",
+      "phase": 6,
+      "package": "ai",
+      "controller": "AiSessionController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/ai/sessions/{id}",
+      "source": "autowonder/ai/AiSessionController.java",
+      "status": "pending"
+    },
+    {
+      "id": "ai.AiSessionController.appendMessage:POST:/api/ai/sessions/{id}/messages",
+      "phase": 6,
+      "package": "ai",
+      "controller": "AiSessionController",
+      "handler": "appendMessage",
+      "method": "POST",
+      "path": "/api/ai/sessions/{id}/messages",
+      "source": "autowonder/ai/AiSessionController.java",
+      "status": "pending"
+    },
+    {
+      "id": "ai.AiSessionController.confirm:POST:/api/ai/sessions/{id}/confirm",
+      "phase": 6,
+      "package": "ai",
+      "controller": "AiSessionController",
+      "handler": "confirm",
+      "method": "POST",
+      "path": "/api/ai/sessions/{id}/confirm",
+      "source": "autowonder/ai/AiSessionController.java",
+      "status": "pending"
+    },
+    {
+      "id": "ai.AiSessionController.cancel:POST:/api/ai/sessions/{id}/cancel",
+      "phase": 6,
+      "package": "ai",
+      "controller": "AiSessionController",
+      "handler": "cancel",
+      "method": "POST",
+      "path": "/api/ai/sessions/{id}/cancel",
+      "source": "autowonder/ai/AiSessionController.java",
+      "status": "pending"
+    },
+    {
+      "id": "aiusage.AiUsageController.listUsage:GET:/api/ai-usage",
+      "phase": 6,
+      "package": "aiusage",
+      "controller": "AiUsageController",
+      "handler": "listUsage",
+      "method": "GET",
+      "path": "/api/ai-usage",
+      "source": "autowonder/aiusage/AiUsageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "aiusage.AiUsageController.getQuota:GET:/api/ai-usage/quota",
+      "phase": 6,
+      "package": "aiusage",
+      "controller": "AiUsageController",
+      "handler": "getQuota",
+      "method": "GET",
+      "path": "/api/ai-usage/quota",
+      "source": "autowonder/aiusage/AiUsageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "aiusage.AiUsageController.updateQuota:PUT:/api/ai-usage/quota",
+      "phase": 6,
+      "package": "aiusage",
+      "controller": "AiUsageController",
+      "handler": "updateQuota",
+      "method": "PUT",
+      "path": "/api/ai-usage/quota",
+      "source": "autowonder/aiusage/AiUsageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "aiusage.DaemonTaskUsageController.reportUsage:POST:/api/daemon/tasks/{taskId}/usage",
+      "phase": 6,
+      "package": "aiusage",
+      "controller": "DaemonTaskUsageController",
+      "handler": "reportUsage",
+      "method": "POST",
+      "path": "/api/daemon/tasks/{taskId}/usage",
+      "source": "autowonder/aiusage/DaemonTaskUsageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "aiusage.DaemonTaskUsageController.reportDispatchUsage:POST:/api/daemon/dispatches/{dispatchId}/usage",
+      "phase": 6,
+      "package": "aiusage",
+      "controller": "DaemonTaskUsageController",
+      "handler": "reportDispatchUsage",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/usage",
+      "source": "autowonder/aiusage/DaemonTaskUsageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformActionPlanController.list:GET:/api/platform/conversations/{conversationId}/action-plans",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformActionPlanController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/action-plans",
+      "source": "autowonder/conversation/PlatformActionPlanController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformActionPlanController.resolve:POST:/api/platform/conversations/{conversationId}/action-plans/{id}/resolve",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformActionPlanController",
+      "handler": "resolve",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/action-plans/{id}/resolve",
+      "source": "autowonder/conversation/PlatformActionPlanController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.list:GET:/api/platform/conversations",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/platform/conversations",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.create:POST:/api/platform/conversations",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/platform/conversations",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.getBounded:GET:/api/platform/conversations/{conversationId}",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "getBounded",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.patch:PATCH:/api/platform/conversations/{conversationId}",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "patch",
+      "method": "PATCH",
+      "path": "/api/platform/conversations/{conversationId}",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.delete:DELETE:/api/platform/conversations/{conversationId}",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/platform/conversations/{conversationId}",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.turnPage:GET:/api/platform/conversations/{conversationId}/turns/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "turnPage",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/page",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.questionPage:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/questions/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "questionPage",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/questions/page",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.questionContent:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/questions/{id}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "questionContent",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/questions/{id}/content",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.turnContent:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "turnContent",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/content",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.events:GET:/api/platform/conversations/{conversationId}/events",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "events",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/events",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.turnEvents:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/events",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "turnEvents",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/events",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.turnEventPage:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/events/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "turnEventPage",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/events/page",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.eventSummaries:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/event-summaries",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "eventSummaries",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/event-summaries",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.eventContent:GET:/api/platform/conversations/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "eventContent",
+      "method": "GET",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.uploadImage:POST:/api/platform/conversations/{conversationId}/images",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "uploadImage",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/images",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.submitTurn:POST:/api/platform/conversations/{conversationId}/turns",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "submitTurn",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/turns",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.cancelTurn:POST:/api/platform/conversations/{conversationId}/turns/{turnId}/cancel",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "cancelTurn",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/turns/{turnId}/cancel",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.replyElicitation:POST:/api/platform/conversations/{conversationId}/elicitations/{requestId}/reply",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "replyElicitation",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/elicitations/{requestId}/reply",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.PlatformConversationController.refreshCommands:POST:/api/platform/conversations/{conversationId}/commands/refresh",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "PlatformConversationController",
+      "handler": "refreshCommands",
+      "method": "POST",
+      "path": "/api/platform/conversations/{conversationId}/commands/refresh",
+      "source": "autowonder/conversation/PlatformConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.list:GET:/api/workitems/{workitemId}/clarification-conversations",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.create:POST:/api/workitems/{workitemId}/clarification-conversations",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.latest:GET:/api/workitems/{workitemId}/clarification-conversations/latest",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "latest",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/latest",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.getBounded:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "getBounded",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.events:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/events",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "events",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/events",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.submitTurn:POST:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "submitTurn",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.uploadAttachment:POST:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "uploadAttachment",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.deleteAttachment:DELETE:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "deleteAttachment",
+      "method": "DELETE",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.previewAttachment:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}/preview",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "previewAttachment",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}/preview",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.downloadAttachment:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}/download",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "downloadAttachment",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/attachments/{attachmentId}/download",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.cancelTurn:POST:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/cancel",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "cancelTurn",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/cancel",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.replyElicitation:POST:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/elicitations/{requestId}/reply",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "replyElicitation",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/elicitations/{requestId}/reply",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.turnEvents:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/events",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "turnEvents",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/events",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.turnEventPage:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/events/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "turnEventPage",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/events/page",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.turnPage:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "turnPage",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/page",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.questionPage:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/questions/page",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "questionPage",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/questions/page",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.questionContent:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/questions/{id}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "questionContent",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/questions/{id}/content",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.turnContent:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "turnContent",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/content",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.eventSummaries:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/event-summaries",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "eventSummaries",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/event-summaries",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.eventContent:GET:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "eventContent",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "conversation.WorkitemClarificationConversationController.refreshCommands:POST:/api/workitems/{workitemId}/clarification-conversations/{conversationId}/commands/refresh",
+      "phase": 6,
+      "package": "conversation",
+      "controller": "WorkitemClarificationConversationController",
+      "handler": "refreshCommands",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/clarification-conversations/{conversationId}/commands/refresh",
+      "source": "autowonder/conversation/WorkitemClarificationConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.stream:GET:/api/mcp",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "stream",
+      "method": "GET",
+      "path": "/api/mcp",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.stream:GET:/api/mcp/rpc",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "stream",
+      "method": "GET",
+      "path": "/api/mcp/rpc",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.listTools:GET:/api/mcp/tools",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "listTools",
+      "method": "GET",
+      "path": "/api/mcp/tools",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.callTool:POST:/api/mcp/tools/call",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "callTool",
+      "method": "POST",
+      "path": "/api/mcp/tools/call",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.rpc:POST:/api/mcp",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "rpc",
+      "method": "POST",
+      "path": "/api/mcp",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpController.rpc:POST:/api/mcp/rpc",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpController",
+      "handler": "rpc",
+      "method": "POST",
+      "path": "/api/mcp/rpc",
+      "source": "autowonder/mcp/McpController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpTokenController.issue:POST:/api/mcp/tokens",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpTokenController",
+      "handler": "issue",
+      "method": "POST",
+      "path": "/api/mcp/tokens",
+      "source": "autowonder/mcp/McpTokenController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpTokenController.list:GET:/api/mcp/tokens",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpTokenController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/mcp/tokens",
+      "source": "autowonder/mcp/McpTokenController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpTokenController.tools:GET:/api/mcp/tokens/tools",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpTokenController",
+      "handler": "tools",
+      "method": "GET",
+      "path": "/api/mcp/tokens/tools",
+      "source": "autowonder/mcp/McpTokenController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpTokenController.platformSkills:GET:/api/mcp/tokens/platform-skills",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpTokenController",
+      "handler": "platformSkills",
+      "method": "GET",
+      "path": "/api/mcp/tokens/platform-skills",
+      "source": "autowonder/mcp/McpTokenController.java",
+      "status": "pending"
+    },
+    {
+      "id": "mcp.McpTokenController.revoke:DELETE:/api/mcp/tokens/{id}",
+      "phase": 6,
+      "package": "mcp",
+      "controller": "McpTokenController",
+      "handler": "revoke",
+      "method": "DELETE",
+      "path": "/api/mcp/tokens/{id}",
+      "source": "autowonder/mcp/McpTokenController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [
+    {
+      "name": "autowonder.add_agent_to_squad",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.add_scheduled_task_run_comment",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.add_sdlc_step",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.add_workitem_comment",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.apply_workspace_configuration",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.assign_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.batch_set_skill_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.bind_agent_environment_variables",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.bind_agent_memories",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.bind_agent_repos",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.bind_agent_skills",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.build_executor_launch_command",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.check_workspace_readiness",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.control_delivery",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_agent",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_environment_variable",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_executor",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_memory",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_repo",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_repo_relation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_scheduled_task",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_skill",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_skill_from_package",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_squad",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.create_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_agent",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_executor",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_memory",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_repo",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_repo_relation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_scheduled_task",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_sdlc_step",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_skill",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.delete_workitem_document",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.deprecate_memory",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.disable_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.download_skill_package",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.enable_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.expose_workitem_artifact",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.external_operation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_agent",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_agent_version",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_agent_version_status",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_current_user",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_delivery_recovery",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_dispatch_activities",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_dispatch_diagnostics",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_dispatch_observation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_dispatch_runtime_trace",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_dispatch_turn",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_executor",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_executor_launch_config",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_executor_launch_options",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_executor_model_upgrade_policy",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_executor_token",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_harness_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_harness_template",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_memory",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_repo",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_scheduled_task",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_scheduled_task_run",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_skill",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_skill_package_file",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_squad",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_status_template",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workitem_delivery_progress",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workitem_metadata",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workitem_participants",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workitem_timeline",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workspace_configuration",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workspace_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workspace_membership",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.get_workspace_onboarding",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.initialize_harness",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.initialize_workspace",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.inspect_skill_package",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.install_platform_skill",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_agents",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_categories",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_environment_variables",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_executor_client_kinds",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_executors",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_harness_templates",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_platform_skills",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_projects",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_repo_relations",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_repos",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_scheduled_task_runs",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_scheduled_tasks",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_sdlcs",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_skill_package_files",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_skills",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_squads",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_status_templates",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_task_data",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workitem_comments",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workitem_documents",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workitem_executions",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workitem_watchers",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workitems",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.list_workspace_members",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.pause_dispatch",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.pause_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.prepare_workspace_onboarding",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.preview_executor_launch_command",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.preview_harness_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.preview_workspace_configuration",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.preview_workspace_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.publish_agent",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.put_task_data",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.read_dispatch_diagnostic",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.remove_agent_from_squad",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.reorder_sdlc_steps",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.resume_harness_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.resume_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.resume_workspace_configuration",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.resume_workspace_initialization",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.search_memories",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.set_agent_default_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.set_skill_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.start_workitem_clarification",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.submit_agent_for_review",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.test_skill_connection",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.transition_scheduled_task",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.transition_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.unbind_agent_environment_variables",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.unbind_agent_memories",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.unbind_agent_repos",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.unbind_agent_skills",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_agent",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_agent_config",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_category",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_environment_variable",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_executor_launch_config",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_memory",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_repo",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_scheduled_task",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_sdlc",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_sdlc_step",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_skill",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_skill_package",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_squad",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.update_workitem_tags",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.upload_skill_package",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.upload_workitem_document",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.watch_workitem",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.workitem_cli_download_token",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "name": "autowonder.workitem_cli_upload_token",
+      "phase": 6,
+      "status": "pending"
+    }
+  ],
+  "scheduled_jobs": [
+    {
+      "id": "job:ai.AiCompensationTask",
+      "phase": 6,
+      "package": "ai",
+      "class": "AiCompensationTask",
+      "source": "autowonder/ai/AiCompensationTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.AgentConversationRecoveryTask",
+      "phase": 6,
+      "package": "conversation",
+      "class": "AgentConversationRecoveryTask",
+      "source": "autowonder/conversation/AgentConversationRecoveryTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.AgentConversationService",
+      "phase": 6,
+      "package": "conversation",
+      "class": "AgentConversationService",
+      "source": "autowonder/conversation/AgentConversationService.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ClarificationAttachmentCleanupTask",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ClarificationAttachmentCleanupTask",
+      "source": "autowonder/conversation/ClarificationAttachmentCleanupTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ConversationAnswerDeliveryTask",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ConversationAnswerDeliveryTask",
+      "source": "autowonder/conversation/ConversationAnswerDeliveryTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ConversationElicitationExpiryTask",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ConversationElicitationExpiryTask",
+      "source": "autowonder/conversation/ConversationElicitationExpiryTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ConversationEventDisplayWorker",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ConversationEventDisplayWorker",
+      "source": "autowonder/conversation/ConversationEventDisplayWorker.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ConversationTurnEventCleanupTask",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ConversationTurnEventCleanupTask",
+      "source": "autowonder/conversation/ConversationTurnEventCleanupTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:conversation.ImReplyDeliveryService",
+      "phase": 6,
+      "package": "conversation",
+      "class": "ImReplyDeliveryService",
+      "source": "autowonder/conversation/ImReplyDeliveryService.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:mcp.McpSseService",
+      "phase": 6,
+      "package": "mcp",
+      "class": "McpSseService",
+      "source": "autowonder/mcp/McpSseService.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "agent_conversation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "agent_conversation_elicitation",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "agent_conversation_turn",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "agent_conversation_turn_event",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "agent_conversation_usage",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "ai_message",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "ai_session",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "ai_usage",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_action_plan",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_action_step",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_event_content_segment",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_event_display",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_event_display_scan",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_share",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "conversation_turn_artifact",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_ai_usage",
+      "phase": 6,
+      "status": "pending"
+    },
+    {
+      "table": "mcp_access_token",
+      "phase": 6,
+      "status": "pending"
+    }
+  ]
+}

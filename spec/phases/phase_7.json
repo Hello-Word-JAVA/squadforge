@@ -1,0 +1,1347 @@
+{
+  "phase": 7,
+  "http_routes": [
+    {
+      "id": "email.EmailVerificationController.policy:GET:/api/auth/email-verification/policy",
+      "phase": 7,
+      "package": "email",
+      "controller": "EmailVerificationController",
+      "handler": "policy",
+      "method": "GET",
+      "path": "/api/auth/email-verification/policy",
+      "source": "autowonder/email/EmailVerificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.EmailVerificationController.sendCode:POST:/api/auth/email-verification/codes",
+      "phase": 7,
+      "package": "email",
+      "controller": "EmailVerificationController",
+      "handler": "sendCode",
+      "method": "POST",
+      "path": "/api/auth/email-verification/codes",
+      "source": "autowonder/email/EmailVerificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.EmailVerificationController.verify:POST:/api/auth/email-verification/verify",
+      "phase": 7,
+      "package": "email",
+      "controller": "EmailVerificationController",
+      "handler": "verify",
+      "method": "POST",
+      "path": "/api/auth/email-verification/verify",
+      "source": "autowonder/email/EmailVerificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.EmailVerificationController.signOut:POST:/api/auth/email-verification/sign-out",
+      "phase": 7,
+      "package": "email",
+      "controller": "EmailVerificationController",
+      "handler": "signOut",
+      "method": "POST",
+      "path": "/api/auth/email-verification/sign-out",
+      "source": "autowonder/email/EmailVerificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.MailSettingsController.get:GET:/api/platform/mail-settings",
+      "phase": 7,
+      "package": "email",
+      "controller": "MailSettingsController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/platform/mail-settings",
+      "source": "autowonder/email/MailSettingsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.MailSettingsController.save:PUT:/api/platform/mail-settings",
+      "phase": 7,
+      "package": "email",
+      "controller": "MailSettingsController",
+      "handler": "save",
+      "method": "PUT",
+      "path": "/api/platform/mail-settings",
+      "source": "autowonder/email/MailSettingsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.MailSettingsController.test:POST:/api/platform/mail-settings/test",
+      "phase": 7,
+      "package": "email",
+      "controller": "MailSettingsController",
+      "handler": "test",
+      "method": "POST",
+      "path": "/api/platform/mail-settings/test",
+      "source": "autowonder/email/MailSettingsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.PlatformEmailPolicyController.get:GET:/api/platform/email-verification/policy",
+      "phase": 7,
+      "package": "email",
+      "controller": "PlatformEmailPolicyController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/platform/email-verification/policy",
+      "source": "autowonder/email/PlatformEmailPolicyController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.PlatformEmailPolicyController.update:PUT:/api/platform/email-verification/policy",
+      "phase": 7,
+      "package": "email",
+      "controller": "PlatformEmailPolicyController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/platform/email-verification/policy",
+      "source": "autowonder/email/PlatformEmailPolicyController.java",
+      "status": "pending"
+    },
+    {
+      "id": "email.PlatformEmailPolicyController.replayNotifications:POST:/api/platform/email-verification/policy/notifications/{policyVersion}/replay",
+      "phase": 7,
+      "package": "email",
+      "controller": "PlatformEmailPolicyController",
+      "handler": "replayNotifications",
+      "method": "POST",
+      "path": "/api/platform/email-verification/policy/notifications/{policyVersion}/replay",
+      "source": "autowonder/email/PlatformEmailPolicyController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.BayesianEvidenceController.record:POST:/api/evolution/evidence",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "BayesianEvidenceController",
+      "handler": "record",
+      "method": "POST",
+      "path": "/api/evolution/evidence",
+      "source": "autowonder/evolution/BayesianEvidenceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.BayesianEvidenceController.recordEvent:POST:/api/evolution/evidence/events",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "BayesianEvidenceController",
+      "handler": "recordEvent",
+      "method": "POST",
+      "path": "/api/evolution/evidence/events",
+      "source": "autowonder/evolution/BayesianEvidenceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.BayesianEvidenceController.triggerCheck:POST:/api/evolution/evidence/trigger-check",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "BayesianEvidenceController",
+      "handler": "triggerCheck",
+      "method": "POST",
+      "path": "/api/evolution/evidence/trigger-check",
+      "source": "autowonder/evolution/BayesianEvidenceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionAdminController.overview:GET:/api/evolution/admin/overview",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionAdminController",
+      "handler": "overview",
+      "method": "GET",
+      "path": "/api/evolution/admin/overview",
+      "source": "autowonder/evolution/EvolutionAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionAdminController.assetManifest:GET:/api/evolution/admin/asset-manifest",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionAdminController",
+      "handler": "assetManifest",
+      "method": "GET",
+      "path": "/api/evolution/admin/asset-manifest",
+      "source": "autowonder/evolution/EvolutionAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionAutomationController.orchestrate:POST:/api/evolution/orchestrate",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionAutomationController",
+      "handler": "orchestrate",
+      "method": "POST",
+      "path": "/api/evolution/orchestrate",
+      "source": "autowonder/evolution/EvolutionAutomationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionAutomationController.executeReplay:POST:/api/evolution/replay/execute",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionAutomationController",
+      "handler": "executeReplay",
+      "method": "POST",
+      "path": "/api/evolution/replay/execute",
+      "source": "autowonder/evolution/EvolutionAutomationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionAutomationController.postprocessCanary:POST:/api/evolution/canary/postprocess",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionAutomationController",
+      "handler": "postprocessCanary",
+      "method": "POST",
+      "path": "/api/evolution/canary/postprocess",
+      "source": "autowonder/evolution/EvolutionAutomationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionGateRunController.record:POST:/api/evolution/gates",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionGateRunController",
+      "handler": "record",
+      "method": "POST",
+      "path": "/api/evolution/gates",
+      "source": "autowonder/evolution/EvolutionGateRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.propose:POST:/api/evolution/proposals",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "propose",
+      "method": "POST",
+      "path": "/api/evolution/proposals",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.validate:POST:/api/evolution/proposals/{id}/validate",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "validate",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/validate",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.recordReplay:POST:/api/evolution/proposals/{id}/replay",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "recordReplay",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/replay",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.approve:POST:/api/evolution/proposals/{id}/approve",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "approve",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/approve",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.release:POST:/api/evolution/proposals/{id}/release",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "release",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/release",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.agentRelease:POST:/api/evolution/proposals/{id}/agent-release",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "agentRelease",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/agent-release",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionProposalController.reject:POST:/api/evolution/proposals/{id}/reject",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionProposalController",
+      "handler": "reject",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/reject",
+      "source": "autowonder/evolution/EvolutionProposalController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionRollbackController.rollback:POST:/api/evolution/rollback/{proposalId}",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionRollbackController",
+      "handler": "rollback",
+      "method": "POST",
+      "path": "/api/evolution/rollback/{proposalId}",
+      "source": "autowonder/evolution/EvolutionRollbackController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionRunController.run:POST:/api/evolution/run",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionRunController",
+      "handler": "run",
+      "method": "POST",
+      "path": "/api/evolution/run",
+      "source": "autowonder/evolution/EvolutionRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionTrialController.start:POST:/api/evolution/proposals/{id}/trial/start",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionTrialController",
+      "handler": "start",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/trial/start",
+      "source": "autowonder/evolution/EvolutionTrialController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionTrialController.recordOutcome:POST:/api/evolution/proposals/{id}/trial/evidence",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionTrialController",
+      "handler": "recordOutcome",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/trial/evidence",
+      "source": "autowonder/evolution/EvolutionTrialController.java",
+      "status": "pending"
+    },
+    {
+      "id": "evolution.EvolutionTrialController.decide:POST:/api/evolution/proposals/{id}/trial/decide",
+      "phase": 7,
+      "package": "evolution",
+      "controller": "EvolutionTrialController",
+      "handler": "decide",
+      "method": "POST",
+      "path": "/api/evolution/proposals/{id}/trial/decide",
+      "source": "autowonder/evolution/EvolutionTrialController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.list:GET:/api/platform/im-channels",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/platform/im-channels",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.updateFeishu:PUT:/api/platform/im-channels/feishu",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "updateFeishu",
+      "method": "PUT",
+      "path": "/api/platform/im-channels/feishu",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.updateDingTalk:PUT:/api/platform/im-channels/dingtalk",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "updateDingTalk",
+      "method": "PUT",
+      "path": "/api/platform/im-channels/dingtalk",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.selection:GET:/api/platform/im-channels/selection",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "selection",
+      "method": "GET",
+      "path": "/api/platform/im-channels/selection",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.selectProvider:PUT:/api/platform/im-channels/selection",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "selectProvider",
+      "method": "PUT",
+      "path": "/api/platform/im-channels/selection",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.groupChat:GET:/api/platform/im-channels/{provider}/group-chat",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "groupChat",
+      "method": "GET",
+      "path": "/api/platform/im-channels/{provider}/group-chat",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.PlatformImChannelConfigController.updateGroupChat:PUT:/api/platform/im-channels/{provider}/group-chat",
+      "phase": 7,
+      "package": "im",
+      "controller": "PlatformImChannelConfigController",
+      "handler": "updateGroupChat",
+      "method": "PUT",
+      "path": "/api/platform/im-channels/{provider}/group-chat",
+      "source": "autowonder/im/PlatformImChannelConfigController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.UserImIdentityController.list:GET:/api/users/me/im-identities",
+      "phase": 7,
+      "package": "im",
+      "controller": "UserImIdentityController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/users/me/im-identities",
+      "source": "autowonder/im/UserImIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.UserImIdentityController.updateFeishu:PUT:/api/users/me/im-identities/feishu",
+      "phase": 7,
+      "package": "im",
+      "controller": "UserImIdentityController",
+      "handler": "updateFeishu",
+      "method": "PUT",
+      "path": "/api/users/me/im-identities/feishu",
+      "source": "autowonder/im/UserImIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.UserImIdentityController.testFeishu:POST:/api/users/me/im-identities/feishu/test",
+      "phase": 7,
+      "package": "im",
+      "controller": "UserImIdentityController",
+      "handler": "testFeishu",
+      "method": "POST",
+      "path": "/api/users/me/im-identities/feishu/test",
+      "source": "autowonder/im/UserImIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.UserImIdentityController.updateDingTalk:PUT:/api/users/me/im-identities/dingtalk",
+      "phase": 7,
+      "package": "im",
+      "controller": "UserImIdentityController",
+      "handler": "updateDingTalk",
+      "method": "PUT",
+      "path": "/api/users/me/im-identities/dingtalk",
+      "source": "autowonder/im/UserImIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "im.UserImIdentityController.testDingTalk:POST:/api/users/me/im-identities/dingtalk/test",
+      "phase": 7,
+      "package": "im",
+      "controller": "UserImIdentityController",
+      "handler": "testDingTalk",
+      "method": "POST",
+      "path": "/api/users/me/im-identities/dingtalk/test",
+      "source": "autowonder/im/UserImIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.testConnection:POST:/api/integrations/aone/bindings/test",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "testConnection",
+      "method": "POST",
+      "path": "/api/integrations/aone/bindings/test",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.createBinding:POST:/api/integrations/aone/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "createBinding",
+      "method": "POST",
+      "path": "/api/integrations/aone/bindings",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.listBindings:GET:/api/integrations/aone/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "listBindings",
+      "method": "GET",
+      "path": "/api/integrations/aone/bindings",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.searchProjects:POST:/api/integrations/aone/projects/search",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "searchProjects",
+      "method": "POST",
+      "path": "/api/integrations/aone/projects/search",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.listMembers:POST:/api/integrations/aone/projects/{projectId}/members",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "listMembers",
+      "method": "POST",
+      "path": "/api/integrations/aone/projects/{projectId}/members",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.syncNow:POST:/api/integrations/aone/bindings/{id}/sync-now",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "syncNow",
+      "method": "POST",
+      "path": "/api/integrations/aone/bindings/{id}/sync-now",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.AoneIntegrationController.dispatchNow:POST:/api/integrations/aone/outbox/dispatch-now",
+      "phase": 7,
+      "package": "integration",
+      "controller": "AoneIntegrationController",
+      "handler": "dispatchNow",
+      "method": "POST",
+      "path": "/api/integrations/aone/outbox/dispatch-now",
+      "source": "autowonder/integration/AoneIntegrationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ExternalWorkitemImportController.importWorkitem:POST:/api/v1/external/workitems/import",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ExternalWorkitemImportController",
+      "handler": "importWorkitem",
+      "method": "POST",
+      "path": "/api/v1/external/workitems/import",
+      "source": "autowonder/integration/ExternalWorkitemImportController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ExternalWorkitemImportController.listRecords:GET:/api/v1/external/workitems/import-records",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ExternalWorkitemImportController",
+      "handler": "listRecords",
+      "method": "GET",
+      "path": "/api/v1/external/workitems/import-records",
+      "source": "autowonder/integration/ExternalWorkitemImportController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ExternalWorkitemSyncController.syncExternal:POST:/api/workitems/{id}/external-sync",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ExternalWorkitemSyncController",
+      "handler": "syncExternal",
+      "method": "POST",
+      "path": "/api/workitems/{id}/external-sync",
+      "source": "autowonder/integration/ExternalWorkitemSyncController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ImChannelPublicController.groupConfig:GET:/api/integrations/channels/group-config",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ImChannelPublicController",
+      "handler": "groupConfig",
+      "method": "GET",
+      "path": "/api/integrations/channels/group-config",
+      "source": "autowonder/integration/ImChannelPublicController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.IntegrationCapabilityController.capabilities:GET:/api/integrations/capabilities",
+      "phase": 7,
+      "package": "integration",
+      "controller": "IntegrationCapabilityController",
+      "handler": "capabilities",
+      "method": "GET",
+      "path": "/api/integrations/capabilities",
+      "source": "autowonder/integration/IntegrationCapabilityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.DingTalkBindingController.list:GET:/api/integrations/dingtalk/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "DingTalkBindingController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/integrations/dingtalk/bindings",
+      "source": "autowonder/integration/dingtalk/DingTalkBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.DingTalkBindingController.get:GET:/api/integrations/dingtalk/bindings/{id}",
+      "phase": 7,
+      "package": "integration",
+      "controller": "DingTalkBindingController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/integrations/dingtalk/bindings/{id}",
+      "source": "autowonder/integration/dingtalk/DingTalkBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.DingTalkBindingController.create:POST:/api/integrations/dingtalk/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "DingTalkBindingController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/integrations/dingtalk/bindings",
+      "source": "autowonder/integration/dingtalk/DingTalkBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.DingTalkBindingController.update:PUT:/api/integrations/dingtalk/bindings/{id}",
+      "phase": 7,
+      "package": "integration",
+      "controller": "DingTalkBindingController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/integrations/dingtalk/bindings/{id}",
+      "source": "autowonder/integration/dingtalk/DingTalkBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.DingTalkBindingController.delete:DELETE:/api/integrations/dingtalk/bindings/{id}",
+      "phase": 7,
+      "package": "integration",
+      "controller": "DingTalkBindingController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/integrations/dingtalk/bindings/{id}",
+      "source": "autowonder/integration/dingtalk/DingTalkBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.HttpCallbackTransport.callback:POST:/api/integrations/dingtalk/callback",
+      "phase": 7,
+      "package": "integration",
+      "controller": "HttpCallbackTransport",
+      "handler": "callback",
+      "method": "POST",
+      "path": "/api/integrations/dingtalk/callback",
+      "source": "autowonder/integration/dingtalk/HttpCallbackTransport.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuBindingController.list:GET:/api/integrations/feishu/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuBindingController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/integrations/feishu/bindings",
+      "source": "autowonder/integration/feishu/FeishuBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuBindingController.create:POST:/api/integrations/feishu/bindings",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuBindingController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/integrations/feishu/bindings",
+      "source": "autowonder/integration/feishu/FeishuBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuBindingController.update:PUT:/api/integrations/feishu/bindings/{id}",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuBindingController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/integrations/feishu/bindings/{id}",
+      "source": "autowonder/integration/feishu/FeishuBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuBindingController.delete:DELETE:/api/integrations/feishu/bindings/{id}",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuBindingController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/integrations/feishu/bindings/{id}",
+      "source": "autowonder/integration/feishu/FeishuBindingController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuCallbackController.callback:POST:/api/integrations/feishu/callback",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuCallbackController",
+      "handler": "callback",
+      "method": "POST",
+      "path": "/api/integrations/feishu/callback",
+      "source": "autowonder/integration/feishu/FeishuCallbackController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.FeishuCallbackController.groupCallback:POST:/api/integrations/feishu/group-callback",
+      "phase": 7,
+      "package": "integration",
+      "controller": "FeishuCallbackController",
+      "handler": "groupCallback",
+      "method": "POST",
+      "path": "/api/integrations/feishu/group-callback",
+      "source": "autowonder/integration/feishu/FeishuCallbackController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ExternalOperationReceiptAdminController.retry:POST:/api/integrations/receipts/{id}/retry",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ExternalOperationReceiptAdminController",
+      "handler": "retry",
+      "method": "POST",
+      "path": "/api/integrations/receipts/{id}/retry",
+      "source": "autowonder/integration/receipt/ExternalOperationReceiptAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "integration.ExternalOperationReceiptAdminController.confirmSucceeded:POST:/api/integrations/receipts/{id}/confirm-succeeded",
+      "phase": 7,
+      "package": "integration",
+      "controller": "ExternalOperationReceiptAdminController",
+      "handler": "confirmSucceeded",
+      "method": "POST",
+      "path": "/api/integrations/receipts/{id}/confirm-succeeded",
+      "source": "autowonder/integration/receipt/ExternalOperationReceiptAdminController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.list:GET:/api/notifications",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/notifications",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.detail:GET:/api/notifications/{id}",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "detail",
+      "method": "GET",
+      "path": "/api/notifications/{id}",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.unreadCount:GET:/api/notifications/unread-count",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "unreadCount",
+      "method": "GET",
+      "path": "/api/notifications/unread-count",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.markRead:POST:/api/notifications/{id}/read",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "markRead",
+      "method": "POST",
+      "path": "/api/notifications/{id}/read",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.markAllRead:POST:/api/notifications/read-all",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "markAllRead",
+      "method": "POST",
+      "path": "/api/notifications/read-all",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.delete:DELETE:/api/notifications/{id}",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/notifications/{id}",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.listPrefs:GET:/api/notifications/prefs",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "listPrefs",
+      "method": "GET",
+      "path": "/api/notifications/prefs",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "notification.NotificationController.updatePrefs:PUT:/api/notifications/prefs",
+      "phase": 7,
+      "package": "notification",
+      "controller": "NotificationController",
+      "handler": "updatePrefs",
+      "method": "PUT",
+      "path": "/api/notifications/prefs",
+      "source": "autowonder/notification/NotificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.list:GET:/api/scheduled-tasks",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/scheduled-tasks",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.preview:GET:/api/scheduled-tasks/preview",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "preview",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/preview",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.summary:GET:/api/scheduled-tasks/summary",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "summary",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/summary",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.create:POST:/api/scheduled-tasks",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/scheduled-tasks",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.get:GET:/api/scheduled-tasks/{id}",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/{id}",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.update:PUT:/api/scheduled-tasks/{id}",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "update",
+      "method": "PUT",
+      "path": "/api/scheduled-tasks/{id}",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.enable:POST:/api/scheduled-tasks/{id}/enable",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "enable",
+      "method": "POST",
+      "path": "/api/scheduled-tasks/{id}/enable",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.pause:POST:/api/scheduled-tasks/{id}/pause",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "pause",
+      "method": "POST",
+      "path": "/api/scheduled-tasks/{id}/pause",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.archive:POST:/api/scheduled-tasks/{id}/archive",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "archive",
+      "method": "POST",
+      "path": "/api/scheduled-tasks/{id}/archive",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.delete:DELETE:/api/scheduled-tasks/{id}",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/scheduled-tasks/{id}",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.runNow:POST:/api/scheduled-tasks/{id}/run-now",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "runNow",
+      "method": "POST",
+      "path": "/api/scheduled-tasks/{id}/run-now",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.runs:GET:/api/scheduled-tasks/{id}/runs",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "runs",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/{id}/runs",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskController.health:GET:/api/scheduled-tasks/{id}/health",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskController",
+      "handler": "health",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/{id}/health",
+      "source": "autowonder/scheduledtask/ScheduledTaskController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskDocumentController.list:GET:/api/scheduled-tasks/{id}/documents",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskDocumentController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/scheduled-tasks/{id}/documents",
+      "source": "autowonder/scheduledtask/ScheduledTaskDocumentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskDocumentController.upload:POST:/api/scheduled-tasks/{id}/documents",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskDocumentController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/scheduled-tasks/{id}/documents",
+      "source": "autowonder/scheduledtask/ScheduledTaskDocumentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskDocumentController.delete:DELETE:/api/scheduled-tasks/{id}/documents/{artifactId}",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskDocumentController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/scheduled-tasks/{id}/documents/{artifactId}",
+      "source": "autowonder/scheduledtask/ScheduledTaskDocumentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.get:GET:/api/scheduled-task-runs/{runId}",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.pause:POST:/api/scheduled-task-runs/{runId}/pause",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "pause",
+      "method": "POST",
+      "path": "/api/scheduled-task-runs/{runId}/pause",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.resume:POST:/api/scheduled-task-runs/{runId}/resume",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "resume",
+      "method": "POST",
+      "path": "/api/scheduled-task-runs/{runId}/resume",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.cancel:POST:/api/scheduled-task-runs/{runId}/cancel",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "cancel",
+      "method": "POST",
+      "path": "/api/scheduled-task-runs/{runId}/cancel",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.comments:GET:/api/scheduled-task-runs/{runId}/comments",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "comments",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/comments",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.comment:POST:/api/scheduled-task-runs/{runId}/comments",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "comment",
+      "method": "POST",
+      "path": "/api/scheduled-task-runs/{runId}/comments",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.mentionCandidates:GET:/api/scheduled-task-runs/{runId}/mention-candidates",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "mentionCandidates",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/mention-candidates",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.artifacts:GET:/api/scheduled-task-runs/{runId}/artifacts",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "artifacts",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/artifacts",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.events:GET:/api/scheduled-task-runs/{runId}/events",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "events",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/events",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.derivedWorkitems:GET:/api/scheduled-task-runs/{runId}/derived-workitems",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "derivedWorkitems",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/derived-workitems",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.participants:GET:/api/scheduled-task-runs/{runId}/participants",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "participants",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/participants",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskRunController.deliveryProgress:GET:/api/scheduled-task-runs/{runId}/delivery-progress",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskRunController",
+      "handler": "deliveryProgress",
+      "method": "GET",
+      "path": "/api/scheduled-task-runs/{runId}/delivery-progress",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunController.java",
+      "status": "pending"
+    },
+    {
+      "id": "scheduledtask.ScheduledTaskCapabilityController.get:GET:/api/capabilities/scheduled-task",
+      "phase": 7,
+      "package": "scheduledtask",
+      "controller": "ScheduledTaskCapabilityController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/capabilities/scheduled-task",
+      "source": "autowonder/scheduledtask/compat/ScheduledTaskCapabilityController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:im.ImSchedulerConfiguration",
+      "phase": 7,
+      "package": "im",
+      "class": "ImSchedulerConfiguration",
+      "source": "autowonder/im/notification/ImSchedulerConfiguration.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:integration.AoneInboundPoller",
+      "phase": 7,
+      "package": "integration",
+      "class": "AoneInboundPoller",
+      "source": "autowonder/integration/AoneInboundPoller.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:integration.AoneOutboxDispatcher",
+      "phase": 7,
+      "package": "integration",
+      "class": "AoneOutboxDispatcher",
+      "source": "autowonder/integration/AoneOutboxDispatcher.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:integration.DingTalkStreamLifecycle",
+      "phase": 7,
+      "package": "integration",
+      "class": "DingTalkStreamLifecycle",
+      "source": "autowonder/integration/dingtalk/DingTalkStreamLifecycle.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:integration.FeishuInbox",
+      "phase": 7,
+      "package": "integration",
+      "class": "FeishuInbox",
+      "source": "autowonder/integration/feishu/FeishuInbox.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:integration.ExternalOperationRecoveryJob",
+      "phase": 7,
+      "package": "integration",
+      "class": "ExternalOperationRecoveryJob",
+      "source": "autowonder/integration/receipt/ExternalOperationRecoveryJob.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:scheduledtask.ScheduledTaskRunCompensationTask",
+      "phase": 7,
+      "package": "scheduledtask",
+      "class": "ScheduledTaskRunCompensationTask",
+      "source": "autowonder/scheduledtask/ScheduledTaskRunCompensationTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:scheduledtask.ScheduledTaskScannerLifecycle",
+      "phase": 7,
+      "package": "scheduledtask",
+      "class": "ScheduledTaskScannerLifecycle",
+      "source": "autowonder/scheduledtask/ScheduledTaskScannerLifecycle.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "delivery_external_operation",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "dingtalk_robot_binding",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "evolution_evidence",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "evolution_proposal",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_comment_link",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_principal",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_project_binding",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_status_mapping",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_workitem_import_record",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "external_workitem_link",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "feishu_message_inbox",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "feishu_robot_binding",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "integration_outbox",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "notification",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "platform_email_policy",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "platform_email_verification_notice",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "platform_im_channel_config",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "platform_im_selection",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "scheduled_task",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "scheduled_task_run",
+      "phase": 7,
+      "status": "pending"
+    },
+    {
+      "table": "user_im_identity",
+      "phase": 7,
+      "status": "pending"
+    }
+  ]
+}

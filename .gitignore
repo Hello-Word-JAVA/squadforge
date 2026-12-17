@@ -1,0 +1,16 @@
+# Binaries & build outputs
+server-go/bin/
+executor-rust/target/
+web/dist/
+web/node_modules/
+
+# Local Cargo mirror overrides
+executor-rust/.cargo/config.toml
+
+# Runtime & local databases
+*.db
+*.db-shm
+*.db-wal
+data/
+.env
+.env.*

@@ -1,0 +1,374 @@
+{
+  "phase": 8,
+  "http_routes": [
+    {
+      "id": "backup.ProjectBackupController.create:POST:/api/workspaces/current/backups",
+      "phase": 8,
+      "package": "backup",
+      "controller": "ProjectBackupController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/workspaces/current/backups",
+      "source": "autowonder/backup/ProjectBackupController.java",
+      "status": "pending"
+    },
+    {
+      "id": "backup.ProjectBackupController.list:GET:/api/workspaces/current/backups",
+      "phase": 8,
+      "package": "backup",
+      "controller": "ProjectBackupController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/workspaces/current/backups",
+      "source": "autowonder/backup/ProjectBackupController.java",
+      "status": "pending"
+    },
+    {
+      "id": "backup.ProjectBackupController.download:GET:/api/workspaces/current/backups/{id}/download",
+      "phase": 8,
+      "package": "backup",
+      "controller": "ProjectBackupController",
+      "handler": "download",
+      "method": "GET",
+      "path": "/api/workspaces/current/backups/{id}/download",
+      "source": "autowonder/backup/ProjectBackupController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getRealtime:GET:/api/dashboard/realtime",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getRealtime",
+      "method": "GET",
+      "path": "/api/dashboard/realtime",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getOverview:GET:/api/dashboard/overview",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getOverview",
+      "method": "GET",
+      "path": "/api/dashboard/overview",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getPipelineHealth:GET:/api/dashboard/pipeline-health",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getPipelineHealth",
+      "method": "GET",
+      "path": "/api/dashboard/pipeline-health",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getAgentRunning:GET:/api/dashboard/agents/{id}/running",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getAgentRunning",
+      "method": "GET",
+      "path": "/api/dashboard/agents/{id}/running",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getTodayCompleted:GET:/api/dashboard/completed/today",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getTodayCompleted",
+      "method": "GET",
+      "path": "/api/dashboard/completed/today",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getTodayCreated:GET:/api/dashboard/created/today",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getTodayCreated",
+      "method": "GET",
+      "path": "/api/dashboard/created/today",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getWeekCompleted:GET:/api/dashboard/completed/week",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getWeekCompleted",
+      "method": "GET",
+      "path": "/api/dashboard/completed/week",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dashboard.DashboardController.getRunning:GET:/api/dashboard/running",
+      "phase": 8,
+      "package": "dashboard",
+      "controller": "DashboardController",
+      "handler": "getRunning",
+      "method": "GET",
+      "path": "/api/dashboard/running",
+      "source": "autowonder/dashboard/DashboardController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.DeliveryOverviewController.get:GET:/api/insights/delivery-overview",
+      "phase": 8,
+      "package": "insights",
+      "controller": "DeliveryOverviewController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/insights/delivery-overview",
+      "source": "autowonder/insights/DeliveryOverviewController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.DeliveryOverviewController.created:GET:/api/insights/delivery-overview/created",
+      "phase": 8,
+      "package": "insights",
+      "controller": "DeliveryOverviewController",
+      "handler": "created",
+      "method": "GET",
+      "path": "/api/insights/delivery-overview/created",
+      "source": "autowonder/insights/DeliveryOverviewController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.DeliveryOverviewController.pending:GET:/api/insights/delivery-overview/pending",
+      "phase": 8,
+      "package": "insights",
+      "controller": "DeliveryOverviewController",
+      "handler": "pending",
+      "method": "GET",
+      "path": "/api/insights/delivery-overview/pending",
+      "source": "autowonder/insights/DeliveryOverviewController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.getMetrics:GET:/api/insights/metrics",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "getMetrics",
+      "method": "GET",
+      "path": "/api/insights/metrics",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.getAudit:GET:/api/insights/audit",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "getAudit",
+      "method": "GET",
+      "path": "/api/insights/audit",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.getWorkers:GET:/api/insights/workers",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "getWorkers",
+      "method": "GET",
+      "path": "/api/insights/workers",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.backfillUsage:POST:/api/insights/usage/backfill",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "backfillUsage",
+      "method": "POST",
+      "path": "/api/insights/usage/backfill",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.getParticipation:GET:/api/insights/human-agent-participation",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "getParticipation",
+      "method": "GET",
+      "path": "/api/insights/human-agent-participation",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.getSlowTail:GET:/api/insights/human-agent-participation/slowest",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "getSlowTail",
+      "method": "GET",
+      "path": "/api/insights/human-agent-participation/slowest",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.InsightsController.forceRefreshParticipation:POST:/api/insights/human-agent-participation/refresh",
+      "phase": 8,
+      "package": "insights",
+      "controller": "InsightsController",
+      "handler": "forceRefreshParticipation",
+      "method": "POST",
+      "path": "/api/insights/human-agent-participation/refresh",
+      "source": "autowonder/insights/InsightsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.MemberDeliveryController.get:GET:/api/insights/member-delivery",
+      "phase": 8,
+      "package": "insights",
+      "controller": "MemberDeliveryController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/insights/member-delivery",
+      "source": "autowonder/insights/MemberDeliveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.RequirementDeliveryController.get:GET:/api/insights/requirement-delivery",
+      "phase": 8,
+      "package": "insights",
+      "controller": "RequirementDeliveryController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/insights/requirement-delivery",
+      "source": "autowonder/insights/RequirementDeliveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.workers:GET:/api/insights/stage-duration/workers",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "workers",
+      "method": "GET",
+      "path": "/api/insights/stage-duration/workers",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.get:GET:/api/insights/stage-duration",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/insights/stage-duration",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.plan:GET:/api/insights/stage-duration/plan",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "plan",
+      "method": "GET",
+      "path": "/api/insights/stage-duration/plan",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.versions:GET:/api/insights/stage-duration/versions",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "versions",
+      "method": "GET",
+      "path": "/api/insights/stage-duration/versions",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.versionSamples:GET:/api/insights/stage-duration/version-samples",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "versionSamples",
+      "method": "GET",
+      "path": "/api/insights/stage-duration/version-samples",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.StageDurationController.recover:POST:/api/insights/stage-duration/recover-snapshots",
+      "phase": 8,
+      "package": "insights",
+      "controller": "StageDurationController",
+      "handler": "recover",
+      "method": "POST",
+      "path": "/api/insights/stage-duration/recover-snapshots",
+      "source": "autowonder/insights/StageDurationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "insights.DeliveryAnalyticsController.get:GET:/api/insights/delivery-analysis",
+      "phase": 8,
+      "package": "insights",
+      "controller": "DeliveryAnalyticsController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/insights/delivery-analysis",
+      "source": "autowonder/insights/delivery/DeliveryAnalyticsController.java",
+      "status": "pending"
+    },
+    {
+      "id": "spacedashboard.SpaceDashboardController.overview:GET:/api/space-dashboard/overview",
+      "phase": 8,
+      "package": "spacedashboard",
+      "controller": "SpaceDashboardController",
+      "handler": "overview",
+      "method": "GET",
+      "path": "/api/space-dashboard/overview",
+      "source": "autowonder/spacedashboard/SpaceDashboardController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:insights.HumanAgentParticipationSnapshotScheduler",
+      "phase": 8,
+      "package": "insights",
+      "class": "HumanAgentParticipationSnapshotScheduler",
+      "source": "autowonder/insights/participation/HumanAgentParticipationSnapshotScheduler.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:log.MetricReporter",
+      "phase": 8,
+      "package": "log",
+      "class": "MetricReporter",
+      "source": "autowonder/log/metric/MetricReporter.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "project_backup",
+      "phase": 8,
+      "status": "pending"
+    }
+  ]
+}

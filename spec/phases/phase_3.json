@@ -1,0 +1,1014 @@
+{
+  "phase": 3,
+  "http_routes": [
+    {
+      "id": "artifact.ArtifactController.listByWorkitem:GET:/api/workitems/{id}/artifacts",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "listByWorkitem",
+      "method": "GET",
+      "path": "/api/workitems/{id}/artifacts",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ArtifactController.listRequirementDocuments:GET:/api/workitems/{id}/requirement-documents",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "listRequirementDocuments",
+      "method": "GET",
+      "path": "/api/workitems/{id}/requirement-documents",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ArtifactController.uploadRequirementDocuments:POST:/api/workitems/{id}/requirement-documents",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "uploadRequirementDocuments",
+      "method": "POST",
+      "path": "/api/workitems/{id}/requirement-documents",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ArtifactController.deleteRequirementDocument:DELETE:/api/workitems/{id}/requirement-documents/{artifactId}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "deleteRequirementDocument",
+      "method": "DELETE",
+      "path": "/api/workitems/{id}/requirement-documents/{artifactId}",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ArtifactController.download:GET:/api/artifacts/{id}/download",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "download",
+      "method": "GET",
+      "path": "/api/artifacts/{id}/download",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ArtifactController.preview:GET:/api/artifacts/{id}/preview",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ArtifactController",
+      "handler": "preview",
+      "method": "GET",
+      "path": "/api/artifacts/{id}/preview",
+      "source": "autowonder/artifact/ArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.DaemonArtifactController.logArchiveCapability:OPTIONS:/api/daemon/dispatches/{dispatchId}/artifacts",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "DaemonArtifactController",
+      "handler": "logArchiveCapability",
+      "method": "OPTIONS",
+      "path": "/api/daemon/dispatches/{dispatchId}/artifacts",
+      "source": "autowonder/artifact/DaemonArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.DaemonArtifactController.upload:POST:/api/daemon/dispatches/{dispatchId}/artifacts",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "DaemonArtifactController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/artifacts",
+      "source": "autowonder/artifact/DaemonArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.DaemonArtifactController.uploadDiagnostics:POST:/api/daemon/dispatches/{dispatchId}/diagnostics",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "DaemonArtifactController",
+      "handler": "uploadDiagnostics",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/diagnostics",
+      "source": "autowonder/artifact/DaemonArtifactController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ScheduledTaskCliUploadController.upload:POST:/api/cli/scheduled-tasks/{taskId}/documents",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ScheduledTaskCliUploadController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/cli/scheduled-tasks/{taskId}/documents",
+      "source": "autowonder/artifact/ScheduledTaskCliUploadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ShareController.request:GET:/api/share/workitems/{token}/requests/{requestId}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ShareController",
+      "handler": "request",
+      "method": "GET",
+      "path": "/api/share/workitems/{token}/requests/{requestId}",
+      "source": "autowonder/artifact/ShareController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ShareController.metadata:GET:/api/share/workitems/{token}/{kind:requests|artifacts}/{id}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ShareController",
+      "handler": "metadata",
+      "method": "GET",
+      "path": "/api/share/workitems/{token}/{kind:requests|artifacts}/{id}",
+      "source": "autowonder/artifact/ShareController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ShareController.preview:GET:/api/share/workitems/{token}/{kind:requests|artifacts}/{id}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ShareController",
+      "handler": "preview",
+      "method": "GET",
+      "path": "/api/share/workitems/{token}/{kind:requests|artifacts}/{id}",
+      "source": "autowonder/artifact/ShareController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ShareController.directory:GET:/api/share/workitems/{token}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ShareController",
+      "handler": "directory",
+      "method": "GET",
+      "path": "/api/share/workitems/{token}",
+      "source": "autowonder/artifact/ShareController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.ShareController.artifact:GET:/api/share/workitems/{token}/artifacts/{artifactId}",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "ShareController",
+      "handler": "artifact",
+      "method": "GET",
+      "path": "/api/share/workitems/{token}/artifacts/{artifactId}",
+      "source": "autowonder/artifact/ShareController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.WorkitemCliDownloadController.index:GET:/api/cli/workitems/{workitemId}/requirement-documents/index",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "WorkitemCliDownloadController",
+      "handler": "index",
+      "method": "GET",
+      "path": "/api/cli/workitems/{workitemId}/requirement-documents/index",
+      "source": "autowonder/artifact/WorkitemCliDownloadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.WorkitemCliDownloadController.content:GET:/api/cli/workitems/{workitemId}/requirement-documents/{artifactId}/content",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "WorkitemCliDownloadController",
+      "handler": "content",
+      "method": "GET",
+      "path": "/api/cli/workitems/{workitemId}/requirement-documents/{artifactId}/content",
+      "source": "autowonder/artifact/WorkitemCliDownloadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "artifact.WorkitemCliUploadController.upload:POST:/api/cli/workitems/{workitemId}/requirement-documents",
+      "phase": 3,
+      "package": "artifact",
+      "controller": "WorkitemCliUploadController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/cli/workitems/{workitemId}/requirement-documents",
+      "source": "autowonder/artifact/WorkitemCliUploadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "clarification.ClarificationController.get:GET:/api/workitems/{workitemId}/clarification",
+      "phase": 3,
+      "package": "clarification",
+      "controller": "ClarificationController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/clarification",
+      "source": "autowonder/clarification/ClarificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "clarification.ClarificationController.put:PUT:/api/workitems/{workitemId}/clarification",
+      "phase": 3,
+      "package": "clarification",
+      "controller": "ClarificationController",
+      "handler": "put",
+      "method": "PUT",
+      "path": "/api/workitems/{workitemId}/clarification",
+      "source": "autowonder/clarification/ClarificationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.DaemonPrdAcceptanceController.report:POST:/api/daemon/dispatches/{dispatchId}/acceptance",
+      "phase": 3,
+      "package": "prd",
+      "controller": "DaemonPrdAcceptanceController",
+      "handler": "report",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/acceptance",
+      "source": "autowonder/prd/DaemonPrdAcceptanceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.checkBrowser:POST:/api/workitems/{workitemId}/prd/conversation/browser-check",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "checkBrowser",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation/browser-check",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.selection:GET:/api/workitems/{workitemId}/prd/conversation/selection",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "selection",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/selection",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.historyBounded:GET:/api/workitems/{workitemId}/prd/conversation",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "historyBounded",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.send:POST:/api/workitems/{workitemId}/prd/conversation",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "send",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.prepare:POST:/api/workitems/{workitemId}/prd/conversation/prepare",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "prepare",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation/prepare",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.turnPage:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/page",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "turnPage",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/page",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.turnContent:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/content",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "turnContent",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/content",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.events:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/events",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "events",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/events",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.eventSummaries:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/event-summaries",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "eventSummaries",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/event-summaries",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.eventContent:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "eventContent",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/event-summaries/{eventId}/content",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.upload:POST:/api/workitems/{workitemId}/prd/conversation/{conversationId}/attachments",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/attachments",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.preview:POST:/api/workitems/{workitemId}/prd/conversation/preview",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "preview",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation/preview",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.previewAttachment:GET:/api/workitems/{workitemId}/prd/conversation/{conversationId}/attachments/{attachmentId}/preview",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "previewAttachment",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/attachments/{attachmentId}/preview",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdConversationController.save:POST:/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/save",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdConversationController",
+      "handler": "save",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/conversation/{conversationId}/turns/{turnId}/save",
+      "source": "autowonder/prd/PrdConversationController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.getDesign:GET:/api/workitems/{workitemId}/prd",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "getDesign",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.summary:GET:/api/workitems/{workitemId}/prd/summary",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "summary",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/summary",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.selectTarget:PUT:/api/workitems/{workitemId}/prd/target",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "selectTarget",
+      "method": "PUT",
+      "path": "/api/workitems/{workitemId}/prd/target",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.saveDraft:POST:/api/workitems/{workitemId}/prd/versions",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "saveDraft",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/versions",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.createDraft:POST:/api/workitems/{workitemId}/prd/versions/{versionId}/draft",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "createDraft",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/versions/{versionId}/draft",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.listVersions:GET:/api/workitems/{workitemId}/prd/versions",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "listVersions",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/versions",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.getVersion:GET:/api/workitems/{workitemId}/prd/versions/{versionId}",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "getVersion",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/versions/{versionId}",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.submitForReview:POST:/api/workitems/{workitemId}/prd/versions/{versionId}/review",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "submitForReview",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/versions/{versionId}/review",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.confirm:POST:/api/workitems/{workitemId}/prd/confirm",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "confirm",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/prd/confirm",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.html:GET:/api/workitems/{workitemId}/prd/versions/{versionId}/html",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "html",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/versions/{versionId}/html",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.deliveries:GET:/api/workitems/{workitemId}/prd/deliveries",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "deliveries",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/deliveries",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "prd.PrdDesignController.acceptance:GET:/api/workitems/{workitemId}/prd/deliveries/{dispatchId}/acceptance",
+      "phase": 3,
+      "package": "prd",
+      "controller": "PrdDesignController",
+      "handler": "acceptance",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/prd/deliveries/{dispatchId}/acceptance",
+      "source": "autowonder/prd/PrdDesignController.java",
+      "status": "pending"
+    },
+    {
+      "id": "taskdata.DaemonTaskDataController.get:GET:/api/daemon/dispatches/{dispatchId}/task-data",
+      "phase": 3,
+      "package": "taskdata",
+      "controller": "DaemonTaskDataController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/daemon/dispatches/{dispatchId}/task-data",
+      "source": "autowonder/taskdata/DaemonTaskDataController.java",
+      "status": "pending"
+    },
+    {
+      "id": "taskdata.DaemonTaskDataController.put:PUT:/api/daemon/dispatches/{dispatchId}/task-data",
+      "phase": 3,
+      "package": "taskdata",
+      "controller": "DaemonTaskDataController",
+      "handler": "put",
+      "method": "PUT",
+      "path": "/api/daemon/dispatches/{dispatchId}/task-data",
+      "source": "autowonder/taskdata/DaemonTaskDataController.java",
+      "status": "pending"
+    },
+    {
+      "id": "taskdata.DaemonWorkitemIdentityController.get:GET:/api/daemon/dispatches/{dispatchId}/workitem-identity",
+      "phase": 3,
+      "package": "taskdata",
+      "controller": "DaemonWorkitemIdentityController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/daemon/dispatches/{dispatchId}/workitem-identity",
+      "source": "autowonder/taskdata/DaemonWorkitemIdentityController.java",
+      "status": "pending"
+    },
+    {
+      "id": "taskpackage.DaemonTaskPackageController.refresh:POST:/api/daemon/dispatches/{dispatchId}/package-url",
+      "phase": 3,
+      "package": "taskpackage",
+      "controller": "DaemonTaskPackageController",
+      "handler": "refresh",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/package-url",
+      "source": "autowonder/taskpackage/DaemonTaskPackageController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.DaemonCommentController.comment:POST:/api/daemon/dispatches/{dispatchId}/comments",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "DaemonCommentController",
+      "handler": "comment",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/comments",
+      "source": "autowonder/workitem/DaemonCommentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.DaemonCommentController.workitemStatus:POST:/api/daemon/dispatches/{dispatchId}/workitem-status",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "DaemonCommentController",
+      "handler": "workitemStatus",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/workitem-status",
+      "source": "autowonder/workitem/DaemonCommentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.create:POST:/api/workitems",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/workitems",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.get:GET:/api/workitems/{id}",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/workitems/{id}",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.list:GET:/api/workitems",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/workitems",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.listTagOptions:GET:/api/workitems/tag-options",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "listTagOptions",
+      "method": "GET",
+      "path": "/api/workitems/tag-options",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.transition:POST:/api/workitems/{id}/transition",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "transition",
+      "method": "POST",
+      "path": "/api/workitems/{id}/transition",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.assign:PUT:/api/workitems/{id}/assignee",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "assign",
+      "method": "PUT",
+      "path": "/api/workitems/{id}/assignee",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.updateScheduledStart:PUT:/api/workitems/{id}/scheduled-start",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "updateScheduledStart",
+      "method": "PUT",
+      "path": "/api/workitems/{id}/scheduled-start",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.updateTags:PUT:/api/workitems/{id}/tags",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "updateTags",
+      "method": "PUT",
+      "path": "/api/workitems/{id}/tags",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.updateContent:PUT:/api/workitems/{id}/content",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "updateContent",
+      "method": "PUT",
+      "path": "/api/workitems/{id}/content",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.delete:DELETE:/api/workitems/{id}",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/workitems/{id}",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.listRecycled:GET:/api/workitems/recycled",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "listRecycled",
+      "method": "GET",
+      "path": "/api/workitems/recycled",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.restore:POST:/api/workitems/{id}/restore",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "restore",
+      "method": "POST",
+      "path": "/api/workitems/{id}/restore",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.addComment:POST:/api/workitems/{id}/comments",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "addComment",
+      "method": "POST",
+      "path": "/api/workitems/{id}/comments",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.listComments:GET:/api/workitems/{id}/comments",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "listComments",
+      "method": "GET",
+      "path": "/api/workitems/{id}/comments",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.timeline:GET:/api/workitems/{id}/timeline",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "timeline",
+      "method": "GET",
+      "path": "/api/workitems/{id}/timeline",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.unifiedTimeline:GET:/api/workitems/{id}/unified-timeline",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "unifiedTimeline",
+      "method": "GET",
+      "path": "/api/workitems/{id}/unified-timeline",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.timelineWindow:GET:/api/workitems/{id}/unified-timeline/window",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "timelineWindow",
+      "method": "GET",
+      "path": "/api/workitems/{id}/unified-timeline/window",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.deliveryProgress:GET:/api/workitems/{id}/delivery-progress",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "deliveryProgress",
+      "method": "GET",
+      "path": "/api/workitems/{id}/delivery-progress",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.participants:GET:/api/workitems/{id}/participants",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "participants",
+      "method": "GET",
+      "path": "/api/workitems/{id}/participants",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.mentionCandidates:GET:/api/workitems/{id}/mention-candidates",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "mentionCandidates",
+      "method": "GET",
+      "path": "/api/workitems/{id}/mention-candidates",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.watch:POST:/api/workitems/{id}/watch",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "watch",
+      "method": "POST",
+      "path": "/api/workitems/{id}/watch",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.unwatch:DELETE:/api/workitems/{id}/watch",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "unwatch",
+      "method": "DELETE",
+      "path": "/api/workitems/{id}/watch",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.WorkitemController.watchers:GET:/api/workitems/{id}/watchers",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "WorkitemController",
+      "handler": "watchers",
+      "method": "GET",
+      "path": "/api/workitems/{id}/watchers",
+      "source": "autowonder/workitem/WorkitemController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.DuplicateCheckController.precheck:POST:/api/workitems/duplicate-checks",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "DuplicateCheckController",
+      "handler": "precheck",
+      "method": "POST",
+      "path": "/api/workitems/duplicate-checks",
+      "source": "autowonder/workitem/duplicate/DuplicateCheckController.java",
+      "status": "pending"
+    },
+    {
+      "id": "workitem.DuplicateCheckController.get:GET:/api/workitems/duplicate-checks/{checkId}",
+      "phase": 3,
+      "package": "workitem",
+      "controller": "DuplicateCheckController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/workitems/duplicate-checks/{checkId}",
+      "source": "autowonder/workitem/duplicate/DuplicateCheckController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:artifact.DispatchShareListener",
+      "phase": 3,
+      "package": "artifact",
+      "class": "DispatchShareListener",
+      "source": "autowonder/artifact/DispatchShareListener.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:workitem.WorkitemScheduledStartScanner",
+      "phase": 3,
+      "package": "workitem",
+      "class": "WorkitemScheduledStartScanner",
+      "source": "autowonder/workitem/WorkitemScheduledStartScanner.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:workitem.WorkitemDuplicateIntentWorker",
+      "phase": 3,
+      "package": "workitem",
+      "class": "WorkitemDuplicateIntentWorker",
+      "source": "autowonder/workitem/duplicate/WorkitemDuplicateIntentWorker.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "artifact",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "artifact_share_request",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "clarification",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "clarification_attachment",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_delivery_binding",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_design",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_design_handoff",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_design_runtime",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_design_version",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_requirement_acceptance",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_review_comment",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_review_preview_grant",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_review_share",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "prd_review_tunnel",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "task_data_record",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_comment",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_comment_delivery",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_comment_mention",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_delivery_restart",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_duplicate_check",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_event",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_execution_control",
+      "phase": 3,
+      "status": "pending"
+    },
+    {
+      "table": "workitem_watcher",
+      "phase": 3,
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "actions": {
+    "save": "保存",
+    "cancel": "取消",
+    "close": "关闭",
+    "delete": "删除",
+    "edit": "编辑",
+    "back": "返回"
+  },
+  "page": {
+    "title": "记忆",
+    "description": "按归属者组织的持久记忆库：项目 / 小队 / 数字员工三级 scope，主题文档 + 索引 + 历史 + 访问控制 + 导入来源",
+    "loading": "正在加载…",
+    "create": "新建记忆",
+    "loadError": "记忆目录加载失败，请刷新重试",
+    "owners": "归属者",
+    "filterOwners": "筛选归属者",
+    "noMatchingOwners": "没有匹配的归属者",
+    "noOwners": "暂无可用归属",
+    "selectOwner": "请选择记忆归属",
+    "noWritableMemory": "暂无记忆，可通过“新建记忆”添加",
+    "noReadableMemory": "暂无可查看的记忆",
+    "revision": "当前修订版 {{revision}}",
+    "revisionShort": "修订 {{revision}}",
+    "topics": "主题",
+    "index": "索引",
+    "editIndex": "编辑索引",
+    "indexHint": "索引是数字员工加载记忆的总入口，保持指向各主题的相对路径。",
+    "noTopics": "暂无主题",
+    "history": "历史",
+    "noHistory": "暂无变更",
+    "acl": "访问控制",
+    "imports": "导入来源",
+    "groupProject": "项目记忆",
+    "groupSquad": "小队记忆",
+    "groupAgent": "数字员工记忆",
+    "agentImports": "本地来源属于具体数字员工的个人记忆，请选择数字员工查看。",
+    "deleteConfirm": "删除此主题及其索引引用？"
+  },
+  "commands": {
+    "saveMemory": "保存记忆",
+    "saveIndex": "保存索引",
+    "deleteMemory": "删除记忆"
+  },
+  "messages": {
+    "memorySaved": "记忆已保存",
+    "indexSaved": "索引已保存"
+  },
+  "scope": {
+    "ORG": "项目",
+    "SQUAD": "小队",
+    "AGENT": "数字员工"
+  },
+  "owner": {
+    "organization": "项目记忆",
+    "project": "项目共享 · 本空间全部数字员工可读",
+    "squad": "小队共享 · #{{ownerRef}}",
+    "agent": "{{squads}}数字员工个人 · #{{ownerRef}}",
+    "option": "{{squads}}{{name}}",
+    "squadSeparator": "、"
+  },
+  "types": {
+    "user": "用户偏好",
+    "feedback": "反馈与约定",
+    "project": "项目背景",
+    "reference": "参考资料"
+  },
+  "migration": {
+    "summary": "历史记忆迁移：{{migrated}}，{{pending}}",
+    "hint": "后台会自动继续迁移和重试；原始记忆仍然保留。迁移数量不代表索引容量或召回效果。",
+    "note": "{{summary}} · {{hint}}",
+    "migrated_other": "已迁移 {{count}} 条",
+    "pending_other": "待迁移 {{count}} 条"
+  },
+  "document": {
+    "version": "版本 {{version}}",
+    "metadataParseWarning": "元信息无法解析，可在文件详情中查看原文",
+    "summary": "{{description}} · {{size}} · {{version}}",
+    "viewer": "{{path}} · 版本 {{version}}",
+    "updatedAt": "更新于 {{time}}",
+    "metaSeparator": " · "
+  },
+  "operations": {
+    "CREATE": "新增",
+    "UPDATE": "更新",
+    "DELETE": "删除"
+  },
+  "topic": {
+    "edit": "编辑记忆",
+    "hint": "归属决定哪些数字员工可以使用；保存后自动维护记忆正文和索引，无需审核。",
+    "scope": "归属范围",
+    "owner": "所属对象",
+    "type": "记忆类型",
+    "lockedSuffix": "（编辑时不可改）",
+    "title": "标题",
+    "description": "适用说明",
+    "body": "正文（Markdown）",
+    "descriptionPlaceholder": "在什么任务或情况下值得读取这条记忆"
+  },
+  "validation": {
+    "scope": "请选择归属范围",
+    "owner": "请选择所属对象",
+    "type": "请选择记忆类型",
+    "title": "请输入标题",
+    "description": "请输入适用说明",
+    "body": "请输入正文",
+    "path": "请输入路径",
+    "content": "请输入内容",
+    "safePath": "请输入安全的相对 Markdown 路径",
+    "subjectType": "请选择授权对象",
+    "subjectRef": "请输入对象编号",
+    "permission": "请选择允许操作"
+  },
+  "editor": {
+    "edit": "编辑记忆文档",
+    "create": "新增记忆文档",
+    "readOnly": "当前存储为只读",
+    "limitWarning": "MEMORY.md 超过 200 行或 25,000 字节；仍可保存，但会话只加载边界内的前缀",
+    "path": "路径",
+    "pathExample": "feedback_testing.md",
+    "content": "内容"
+  },
+  "acl": {
+    "subjects": {
+      "USER": "平台用户",
+      "AGENT": "数字员工",
+      "SQUAD": "小队成员",
+      "ROLE": "角色"
+    },
+    "permissions": {
+      "READ": "查看",
+      "WRITE": "编辑",
+      "ADMIN": "管理"
+    },
+    "adminOnly": "仅工作空间管理员可维护访问控制",
+    "setCommand": "设置记忆访问权限",
+    "removeCommand": "移除记忆访问权限",
+    "hint": "按主体（平台用户 / 数字员工 / 小队 / 角色）授予 查看 / 编辑 / 管理 权限；增删为管理员操作",
+    "add": "添加访问权限",
+    "allAgents": "全部数字员工",
+    "empty": "暂无额外授权；空间管理员仍可管理，数字员工仍可维护自己的个人记忆",
+    "deleteConfirm": "移除此访问授权？",
+    "create": "添加访问权限",
+    "subjectType": "授权对象",
+    "subjectRef": "对象编号",
+    "subjectHelp": "填写用户、数字员工或小队的 ID，例如数字员工 40013；按角色授权时填写角色名。",
+    "subjectPlaceholder": "例如数字员工 40013",
+    "permission": "允许操作",
+    "permissionHelp": "查看：读取内容；编辑：新增、修改、删除；管理：包含编辑权限。数字员工实际写入仍仅限其个人记忆。"
+  },
+  "import": {
+    "resume": "恢复",
+    "pause": "暂停",
+    "recurate": "重新整理",
+    "retire": "停用",
+    "retireConfirm": "停用后将停止继续导入此来源，确认？",
+    "status": {
+      "MISSING": "未找到本地文件",
+      "ACTIVE": "活跃",
+      "PAUSED": "已暂停",
+      "RETIRED": "已停止导入",
+      "RECURATE_REQUESTED": "等待重新整理",
+      "STALE": "长期未检查",
+      "TOO_LARGE": "文件过大"
+    },
+    "adminOnly": "仅工作空间管理员可管理本地记忆来源",
+    "notice": "本地来源是 Qoder/QoderCN 的旧记忆文件，与平台历史记忆迁移不同。重新整理会重建索引而不改写原文；本地文件消失不代表平台记忆丢失。未找到本地文件可能尚未创建、已移动或不是可读取的普通文件；已经导入的平台记忆不会随之删除。",
+    "empty": "暂无可导入的本地文件",
+    "summary": "数字员工 #{{agentId}} · {{imports}} · 最近检查 {{date}}",
+    "title": "AI 记忆导入",
+    "successCount_other": "最近记录中成功导入 {{count}} 次",
+    "missingCount_other": "未找到本地文件（{{count}}）"
+  },
+  "counts": {
+    "total_other": "共 {{count}} 条",
+    "bytes_other": "{{value}} 字节",
+    "kilobytes": "{{value}} KB",
+    "lines_other": "{{value}} 行",
+    "measurements": "{{lines}} · {{bytes}}"
+  }
+}

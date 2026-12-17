@@ -1,0 +1,83 @@
+name: squadforge
+
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${SQUADFORGE_MYSQL_ROOT_PASSWORD:?set SQUADFORGE_MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: squadforge
+      MYSQL_USER: squadforge
+      MYSQL_PASSWORD: ${SQUADFORGE_MYSQL_PASSWORD:?set SQUADFORGE_MYSQL_PASSWORD}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p$${MYSQL_ROOT_PASSWORD}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  rustfs:
+    image: rustfs/rustfs:1.0.7
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID}
+      RUSTFS_SECRET_KEY: ${S3_ACCESS_KEY_SECRET:?set S3_ACCESS_KEY_SECRET}
+      RUSTFS_ADDRESS: ":9000"
+      RUSTFS_CONSOLE_ENABLE: "false"
+    ports:
+      - "127.0.0.1:${SQUADFORGE_S3_PORT:-9000}:9000"
+    volumes:
+      - rustfs-data:/data
+
+  squadforge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      SQUADFORGE_VERSION: "0.1.0"
+      SQUADFORGE_PUBLIC_BASE_URL: "${SQUADFORGE_PUBLIC_BASE_URL:-http://127.0.0.1:${SQUADFORGE_APP_PORT:-7001}}"
+      SQUADFORGE_MYSQL_DSN: "squadforge:${SQUADFORGE_MYSQL_PASSWORD:?set SQUADFORGE_MYSQL_PASSWORD}@tcp(mysql:3306)/squadforge?parseTime=true&charset=utf8mb4&multiStatements=true"
+      SQUADFORGE_REDIS_ADDR: "redis:6379"
+      SQUADFORGE_REDIS_PASSWORD: "${SQUADFORGE_REDIS_PASSWORD:-}"
+      SQUADFORGE_S3_ENDPOINT: "http://rustfs:9000"
+      SQUADFORGE_S3_PUBLIC_ENDPOINT: "${SQUADFORGE_S3_PUBLIC_ENDPOINT:-http://127.0.0.1:${SQUADFORGE_S3_PORT:-9000}}"
+      SQUADFORGE_S3_REGION: "${SQUADFORGE_S3_REGION:-us-east-1}"
+      SQUADFORGE_SECRET_MASTER_KEY: "${SQUADFORGE_SECRET_MASTER_KEY:?set 32-byte Base64 SQUADFORGE_SECRET_MASTER_KEY}"
+      SQUADFORGE_SECRET_PREVIOUS_KEYS: "${SQUADFORGE_SECRET_PREVIOUS_KEYS:-}"
+      SQUADFORGE_JWT_SECRET: "${SQUADFORGE_JWT_SECRET:?set >=32-byte SQUADFORGE_JWT_SECRET}"
+      SQUADFORGE_JWT_PREVIOUS_SECRETS: "${SQUADFORGE_JWT_PREVIOUS_SECRETS:-}"
+      S3_ACCESS_KEY_ID: "${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID}"
+      S3_ACCESS_KEY_SECRET: "${S3_ACCESS_KEY_SECRET:?set S3_ACCESS_KEY_SECRET}"
+    command: ["--standalone=false", "--data-dir", "/app/data"]
+    ports:
+      - "127.0.0.1:${SQUADFORGE_APP_PORT:-7001}:7001"
+    volumes:
+      - squadforge-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:7001/healthz"]
+      interval: 10s
+      timeout: 3s
+      start_period: 15s
+      retries: 5
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      rustfs:
+        condition: service_started
+
+volumes:
+  mysql-data:
+  redis-data:
+  rustfs-data:
+  squadforge-data:

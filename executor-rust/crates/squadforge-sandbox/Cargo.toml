@@ -1,0 +1,15 @@
+[package]
+name = "squadforge-sandbox"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+tokio.workspace = true
+sha2.workspace = true
+hex.workspace = true
+flate2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "title": "Navigation menu",
+    "delivery": "Delivery",
+    "overview": "Overview",
+    "workbench": "Workbench",
+    "workitems": "Work items",
+    "scheduledTasks": "Scheduled tasks",
+    "executions": "Executions",
+    "recycled": "Recycle bin",
+    "agentsGroup": "Agents",
+    "agents": "Employees",
+    "squads": "Squads",
+    "executors": "Executors",
+    "knowledge": "Knowledge",
+    "repos": "Repositories",
+    "memories": "Memory",
+    "skills": "Capabilities",
+    "skillsCompact": "Skills",
+    "configuration": "Configuration",
+    "sdlc": "SDLC workflows",
+    "statusTemplates": "Status templates",
+    "integrations": "Integrations",
+    "members": "Members",
+    "backups": "Project configuration backups",
+    "environment": "Environment variables",
+    "settings": "System settings",
+    "settingsHub": "Settings",
+    "groupDeliveryConfig": "Configuration",
+    "groupWorkspace": "Workspace & access",
+    "groupCompliance": "Compliance",
+    "attention": {
+      "pendingReview": "{{value}} versions awaiting review",
+      "pendingReviewItem": "{{label}}, {{value}} versions awaiting review",
+      "initIncomplete": "Setup incomplete"
+    },
+    "insightsGroup": "Insights",
+    "insights": "Data insights",
+    "audit": "Audit logs",
+    "evolution": "Self-improvement",
+    "learn": "Learn",
+    "about": "About",
+    "collapse": "Collapse",
+    "expand": "Expand"
+  },
+  "banner": {
+    "notConfigured": "Consider setting up the Chief of Staff platform agent",
+    "offline": "All executors for the Chief of Staff platform agent are offline",
+    "notConfiguredHint": "With an executor configured and started, Chief picks up work items, breaks down requirements, and coordinates agents to deliver.",
+    "offlineHint": "Restart an executor to resume automatic intake and collaborative delivery."
+  }
+}

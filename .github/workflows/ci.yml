@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-go-rust-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Set up Go 1.26
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: server-go/go.mod
+          cache-dependency-path: server-go/go.sum
+
+      - name: Set up Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo registry & build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: executor-rust
+
+      - name: Frontend i18n gate, unit tests & production build
+        working-directory: web
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+          NODE_OPTIONS: "--max-old-space-size=3072"
+        run: |
+          npm ci --include=dev --include=optional
+          npm run check:i18n
+          npm run test:run
+          npm run build
+          rm -rf ../server-go/internal/web/dist/*
+          cp -r dist/* ../server-go/internal/web/dist/
+
+      - name: Go vet, tests & release binary
+        working-directory: server-go
+        run: |
+          go vet ./...
+          go test -count=1 ./...
+          mkdir -p bin
+          CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o bin/squadforge-server ./cmd/squadforge-server
+
+      - name: Rust workspace tests & release binary
+        working-directory: executor-rust
+        run: |
+          cargo test --workspace --locked
+          cargo build --release --locked
+
+      - name: Parity ledger, anti-stub audit & dual-binary E2E acceptance
+        run: |
+          python3 spec/verify_ledger.py --strict-all --report
+          python3 -u spec/verify_e2e_go_rust.py

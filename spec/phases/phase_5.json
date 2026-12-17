@@ -1,0 +1,40 @@
+{
+  "phase": 5,
+  "http_routes": [],
+  "ws_endpoints": [],
+  "mcp_tools": [],
+  "scheduled_jobs": [],
+  "rust_crates": [
+    {
+      "crate": "squadforge-protocol",
+      "phase": 5,
+      "status": "done"
+    },
+    {
+      "crate": "squadforge-capsule",
+      "phase": 5,
+      "status": "done"
+    },
+    {
+      "crate": "squadforge-sandbox",
+      "phase": 5,
+      "status": "done"
+    },
+    {
+      "crate": "squadforge-providers",
+      "phase": 5,
+      "status": "done"
+    },
+    {
+      "crate": "squadforge-daemon",
+      "phase": 5,
+      "status": "done"
+    },
+    {
+      "crate": "squadforge-cli",
+      "phase": 5,
+      "status": "done"
+    }
+  ],
+  "tables": []
+}

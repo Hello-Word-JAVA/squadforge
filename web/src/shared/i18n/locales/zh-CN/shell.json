@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "title": "导航菜单",
+    "delivery": "交付",
+    "overview": "总览",
+    "workbench": "工作台",
+    "workitems": "工单",
+    "scheduledTasks": "定时任务",
+    "executions": "执行记录",
+    "recycled": "回收站",
+    "agentsGroup": "数字员工",
+    "agents": "员工",
+    "squads": "小队",
+    "executors": "执行器",
+    "knowledge": "知识",
+    "repos": "仓库",
+    "memories": "记忆",
+    "skills": "能力",
+    "skillsCompact": "技能",
+    "configuration": "配置",
+    "sdlc": "SDLC 流程",
+    "statusTemplates": "状态模版",
+    "integrations": "平台集成",
+    "members": "成员管理",
+    "backups": "项目配置备份",
+    "environment": "环境变量",
+    "settings": "系统设置",
+    "settingsHub": "设置",
+    "groupDeliveryConfig": "配置",
+    "groupWorkspace": "空间与权限",
+    "groupCompliance": "合规",
+    "attention": {
+      "pendingReview": "{{value}} 个版本待审核",
+      "pendingReviewItem": "{{label}}，{{value}} 个版本待审核",
+      "initIncomplete": "初始化未完成"
+    },
+    "insightsGroup": "洞察",
+    "insights": "数据洞察",
+    "audit": "审计日志",
+    "evolution": "自进化",
+    "learn": "了解",
+    "about": "关于平台",
+    "collapse": "收起",
+    "expand": "展开"
+  },
+  "banner": {
+    "notConfigured": "建议配置平台智能体 Chief of Staff",
+    "offline": "平台智能体 Chief of Staff 执行器全部离线",
+    "notConfiguredHint": "配置并启动执行器后，可自动接单、拆解需求，并调度数字员工协作交付。",
+    "offlineHint": "重新启动执行器后，自动接单与协作交付会自动恢复。"
+  }
+}

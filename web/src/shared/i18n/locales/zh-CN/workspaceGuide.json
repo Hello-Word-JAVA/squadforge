@@ -1,0 +1,80 @@
+{
+  "flowTitle": "新空间初始化引导流程",
+  "entry": "打开 Chief",
+  "entryChooseWorkspace": "请先进入一个工作空间，再使用 Chief。",
+  "entrySetupRequired": "请进入工作空间，完成 Chief 配置并启动执行器。",
+  "entryCheckFailed": "暂时无法检查 Chief 状态，请重试。",
+  "eyebrow": "新空间初始化 · {{phase}}/3",
+  "stepper": {
+    "access": "接入执行器",
+    "send": "初始化",
+    "start": "开始使用"
+  },
+  "stageAccess": {
+    "title": "接入执行器",
+    "description": "Chief 需要一个在线执行器才能开始工作。点击下方按钮，按提示接入执行器即可。"
+  },
+  "stageWait": {
+    "title": "等待执行器上线"
+  },
+  "strip": {
+    "access": "在面板里选好客户端与系统，点一次「生成并复制命令」。",
+    "wait": "等待执行器上线，系统每 5 秒自动探测。",
+    "send": "初始化请求已预填到输入框，确认后点击发送。"
+  },
+  "completedToast": "引导已完成，Chief 已接手初始化，交付见工作台。",
+  "tipAccess": "已有执行器时，只需让它重新上线；命令在同一台机器上执行一次即可。",
+  "tipWait": "命令没有输出属正常现象，保持终端窗口开启即可。",
+  "start": "开始配置 Chief",
+  "skip": "跳过",
+  "never": "不再提示",
+  "retry": "重试",
+  "manualCopied": "已手动复制",
+  "dialog": {
+    "title": "不再显示新空间引导？",
+    "body": "确认后，当前及今后新建空间都不再显示此引导。后续可通过顶部 Chief 入口完成空间初始化配置。",
+    "cancel": "取消",
+    "confirm": "确认并关闭"
+  },
+  "setup": {
+    "stepAccess": "准备启动命令",
+    "stepWait": "执行启动命令，等待上线",
+    "clientLabel": "执行客户端",
+    "clientQoder": "Qoder",
+    "clientQoderCn": "Qoder 中国版",
+    "osLabel": "执行器所在系统",
+    "posix": "macOS / Linux",
+    "windows": "Windows",
+    "generateCopyAction": "生成并复制命令",
+    "generatingCopy": "正在生成并复制…",
+    "copyAction": "复制命令",
+    "copyIcon": "一键复制完整命令",
+    "copiedTag": "已复制",
+    "waitingToPaste": "等待粘贴执行",
+    "waitingOnline": "等待执行器上线",
+    "pasteHint": "在运行执行器的电脑或服务器上打开终端，粘贴并执行，保持进程运行。检测到在线后自动继续。",
+    "copyFailed": "复制失败，请手动选择上方文本复制。",
+    "commandLabel": "启动命令（{{os}}）",
+    "commandMissing": "本次尚未生成启动命令，请重新生成后再执行。",
+    "commandMissingConfigured": "检测到已配置的执行器，当前不在线。重新生成启动命令，在原机器上重启即可继续。",
+    "probing": "正在探测执行器",
+    "probingPaused": "自动探测已暂停",
+    "checkStatus": "手动检查",
+    "commandRunningHint": "命令已在终端运行？执行器上线后会自动继续，无需留在本页。",
+    "waitExpired": "暂未检测到执行器在线。让执行器重新上线后可以重试，或暂时跳过。",
+    "actionFailed": "操作未成功，请重试；仍停留在当前步骤。"
+  },
+  "prompt": {
+    "initial": "请初始化当前工作空间，并引导我完成软件研发交付所需的配置。"
+  },
+  "draftBlocked": "已有草稿，未覆盖。请先发送或清理草稿后点击重试。",
+  "capabilityMissing": "空间初始化能力尚未就绪，暂不能交接。请稍后重试。",
+  "sendFailed": "发送失败，草稿已保留，请重试。",
+  "reserveFailed": "无法准备初始化对话，请重试。",
+  "advanceFailed": "引导进度保存失败，请刷新后重试。",
+  "conflict": "引导进度已更新，已按最新状态继续。",
+  "skipFailed": "保存跳过状态失败，请重试。",
+  "disableFailed": "偏好保存失败，请重试。引导未关闭。",
+  "prefReadFailed": "无法读取新空间引导偏好，引导未展示。",
+  "loadFailed": "无法加载新空间引导。"
+}

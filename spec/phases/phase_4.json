@@ -1,0 +1,671 @@
+{
+  "phase": 4,
+  "http_routes": [
+    {
+      "id": "debuglog.DebugLogController.list:GET:/api/debug-logs",
+      "phase": 4,
+      "package": "debuglog",
+      "controller": "DebugLogController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/debug-logs",
+      "source": "autowonder/debuglog/DebugLogController.java",
+      "status": "pending"
+    },
+    {
+      "id": "debuglog.DebugLogUploadController.requestUpload:POST:/api/daemon/dispatches/{dispatchId}/debug-log-upload",
+      "phase": 4,
+      "package": "debuglog",
+      "controller": "DebugLogUploadController",
+      "handler": "requestUpload",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/debug-log-upload",
+      "source": "autowonder/debuglog/DebugLogUploadController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonCheckpointController.upload:POST:/api/daemon/dispatches/{dispatchId}/checkpoint",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonCheckpointController",
+      "handler": "upload",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/checkpoint",
+      "source": "autowonder/dispatch/DaemonCheckpointController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonCheckpointController.refreshDownloadUrl:POST:/api/daemon/dispatches/{dispatchId}/checkpoint-url",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonCheckpointController",
+      "handler": "refreshDownloadUrl",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/checkpoint-url",
+      "source": "autowonder/dispatch/DaemonCheckpointController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonDispatchRequestController.create:POST:/api/daemon/dispatches/{dispatchId}/requests",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonDispatchRequestController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/requests",
+      "source": "autowonder/dispatch/DaemonDispatchRequestController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonDispatchRequestController.get:GET:/api/daemon/dispatches/{dispatchId}/requests/{id}",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonDispatchRequestController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/daemon/dispatches/{dispatchId}/requests/{id}",
+      "source": "autowonder/dispatch/DaemonDispatchRequestController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonDispatchRequestController.cancel:POST:/api/daemon/dispatches/{dispatchId}/requests/{id}/cancel",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonDispatchRequestController",
+      "handler": "cancel",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/requests/{id}/cancel",
+      "source": "autowonder/dispatch/DaemonDispatchRequestController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DaemonRecoveryClaimController.claim:POST:/api/daemon/dispatches/{dispatchId}/recovery-claim",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DaemonRecoveryClaimController",
+      "handler": "claim",
+      "method": "POST",
+      "path": "/api/daemon/dispatches/{dispatchId}/recovery-claim",
+      "source": "autowonder/dispatch/DaemonRecoveryClaimController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchController.list:GET:/api/dispatches",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/dispatches",
+      "source": "autowonder/dispatch/DispatchController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchController.get:GET:/api/dispatches/{id}",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/dispatches/{id}",
+      "source": "autowonder/dispatch/DispatchController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchDiagnosticController.list:GET:/api/dispatches/{dispatchId}/diagnostics",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchDiagnosticController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/dispatches/{dispatchId}/diagnostics",
+      "source": "autowonder/dispatch/DispatchDiagnosticController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchDiagnosticController.read:GET:/api/dispatches/{dispatchId}/diagnostics/{artifactId}",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchDiagnosticController",
+      "handler": "read",
+      "method": "GET",
+      "path": "/api/dispatches/{dispatchId}/diagnostics/{artifactId}",
+      "source": "autowonder/dispatch/DispatchDiagnosticController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchDiagnosticController.download:GET:/api/dispatches/{dispatchId}/diagnostics/{artifactId}/download",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchDiagnosticController",
+      "handler": "download",
+      "method": "GET",
+      "path": "/api/dispatches/{dispatchId}/diagnostics/{artifactId}/download",
+      "source": "autowonder/dispatch/DispatchDiagnosticController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchGuidanceController.list:GET:/api/dispatches/{dispatchId}/guidance",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchGuidanceController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/dispatches/{dispatchId}/guidance",
+      "source": "autowonder/dispatch/DispatchGuidanceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchGuidanceController.create:POST:/api/dispatches/{dispatchId}/guidance",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchGuidanceController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/dispatches/{dispatchId}/guidance",
+      "source": "autowonder/dispatch/DispatchGuidanceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRecoveryController.restartLatest:POST:/api/workitems/{workitemId}/dispatches/{dispatchId}/restart-latest",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRecoveryController",
+      "handler": "restartLatest",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/dispatches/{dispatchId}/restart-latest",
+      "source": "autowonder/dispatch/DispatchRecoveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRecoveryController.recovery:GET:/api/workitems/{workitemId}/recovery",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRecoveryController",
+      "handler": "recovery",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/recovery",
+      "source": "autowonder/dispatch/DispatchRecoveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRecoveryController.control:POST:/api/workitems/{workitemId}/recovery",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRecoveryController",
+      "handler": "control",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/recovery",
+      "source": "autowonder/dispatch/DispatchRecoveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRecoveryController.pauseDispatch:POST:/api/workitems/{workitemId}/dispatches/{dispatchId}/pause",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRecoveryController",
+      "handler": "pauseDispatch",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/dispatches/{dispatchId}/pause",
+      "source": "autowonder/dispatch/DispatchRecoveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRecoveryController.continueDispatch:POST:/api/workitems/{workitemId}/dispatches/{dispatchId}/continue",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRecoveryController",
+      "handler": "continueDispatch",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/dispatches/{dispatchId}/continue",
+      "source": "autowonder/dispatch/DispatchRecoveryController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRequestController.list:GET:/api/workitems/{workitemId}/dispatch-requests",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRequestController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/workitems/{workitemId}/dispatch-requests",
+      "source": "autowonder/dispatch/DispatchRequestController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.DispatchRequestController.reply:POST:/api/workitems/{workitemId}/dispatch-requests/{id}/reply",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "DispatchRequestController",
+      "handler": "reply",
+      "method": "POST",
+      "path": "/api/workitems/{workitemId}/dispatch-requests/{id}/reply",
+      "source": "autowonder/dispatch/DispatchRequestController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.get:GET:/api/dispatches/{id}/runtime-trace",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "get",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.eventWindow:GET:/api/dispatches/{id}/runtime-trace/events/window",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "eventWindow",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/events/window",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.events:GET:/api/dispatches/{id}/runtime-trace/events",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "events",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/events",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.activities:GET:/api/dispatches/{id}/runtime-trace/activities",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "activities",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/activities",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.getTurn:GET:/api/dispatches/{id}/runtime-trace/turns/{traceId}",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "getTurn",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/turns/{traceId}",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.getObservation:GET:/api/dispatches/{id}/runtime-trace/observations/{observationId}",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "getObservation",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/observations/{observationId}",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.getContext:GET:/api/dispatches/{id}/runtime-trace/context",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "getContext",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/runtime-trace/context",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "dispatch.RuntimeTraceController.getLiveActivity:GET:/api/dispatches/{id}/live-activity",
+      "phase": 4,
+      "package": "dispatch",
+      "controller": "RuntimeTraceController",
+      "handler": "getLiveActivity",
+      "method": "GET",
+      "path": "/api/dispatches/{id}/live-activity",
+      "source": "autowonder/dispatch/RuntimeTraceController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.DaemonExecutorEnvironmentController.environmentVariables:GET:/api/daemon/executors/{executorId}/environment-variables",
+      "phase": 4,
+      "package": "executor",
+      "controller": "DaemonExecutorEnvironmentController",
+      "handler": "environmentVariables",
+      "method": "GET",
+      "path": "/api/daemon/executors/{executorId}/environment-variables",
+      "source": "autowonder/executor/DaemonExecutorEnvironmentController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.restart:POST:/api/executors/{id}/restart",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "restart",
+      "method": "POST",
+      "path": "/api/executors/{id}/restart",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.update:POST:/api/executors/{id}/update",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "update",
+      "method": "POST",
+      "path": "/api/executors/{id}/update",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.updateAll:POST:/api/executors/update-all",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "updateAll",
+      "method": "POST",
+      "path": "/api/executors/update-all",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.create:POST:/api/agents/{agentId}/executors",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "create",
+      "method": "POST",
+      "path": "/api/agents/{agentId}/executors",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.list:GET:/api/agents/{agentId}/executors",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "list",
+      "method": "GET",
+      "path": "/api/agents/{agentId}/executors",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.listAll:GET:/api/executors",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "listAll",
+      "method": "GET",
+      "path": "/api/executors",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.getModelCatalog:GET:/api/executor-model-catalogs/{provider}",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "getModelCatalog",
+      "method": "GET",
+      "path": "/api/executor-model-catalogs/{provider}",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.getToken:GET:/api/executors/{id}/token",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "getToken",
+      "method": "GET",
+      "path": "/api/executors/{id}/token",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.getLaunchConfig:GET:/api/executors/{id}/launch-config",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "getLaunchConfig",
+      "method": "GET",
+      "path": "/api/executors/{id}/launch-config",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.getModelUpgradePolicy:GET:/api/executors/{id}/model-upgrade-policy",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "getModelUpgradePolicy",
+      "method": "GET",
+      "path": "/api/executors/{id}/model-upgrade-policy",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.updateModelUpgradePolicy:PUT:/api/executors/{id}/model-upgrade-policy",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "updateModelUpgradePolicy",
+      "method": "PUT",
+      "path": "/api/executors/{id}/model-upgrade-policy",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.updateLaunchConfig:PUT:/api/executors/{id}/launch-config",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "updateLaunchConfig",
+      "method": "PUT",
+      "path": "/api/executors/{id}/launch-config",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.buildLaunchCommand:POST:/api/executors/{id}/launch-command",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "buildLaunchCommand",
+      "method": "POST",
+      "path": "/api/executors/{id}/launch-command",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.saveLaunchCommand:PUT:/api/executors/{id}/launch-command",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "saveLaunchCommand",
+      "method": "PUT",
+      "path": "/api/executors/{id}/launch-command",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.previewLaunchCommand:POST:/api/executors/{id}/launch-command/preview",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "previewLaunchCommand",
+      "method": "POST",
+      "path": "/api/executors/{id}/launch-command/preview",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.applyLaunchCommand:POST:/api/executors/{id}/launch-command/apply",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "applyLaunchCommand",
+      "method": "POST",
+      "path": "/api/executors/{id}/launch-command/apply",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.ExecutorController.delete:DELETE:/api/executors/{id}",
+      "phase": 4,
+      "package": "executor",
+      "controller": "ExecutorController",
+      "handler": "delete",
+      "method": "DELETE",
+      "path": "/api/executors/{id}",
+      "source": "autowonder/executor/ExecutorController.java",
+      "status": "pending"
+    },
+    {
+      "id": "executor.PlatformRuntimeAutoUpdateController.view:GET:/api/platform/runtime-auto-update",
+      "phase": 4,
+      "package": "executor",
+      "controller": "PlatformRuntimeAutoUpdateController",
+      "handler": "view",
+      "method": "GET",
+      "path": "/api/platform/runtime-auto-update",
+      "source": "autowonder/executor/PlatformRuntimeAutoUpdateController.java",
+      "status": "pending"
+    }
+  ],
+  "ws_endpoints": [
+    {
+      "path": "/ws",
+      "phase": 4,
+      "oracle": "autowonder/websocket/BrowserRealtimeEndpoint.java",
+      "description": "Browser realtime subscription channel",
+      "status": "pending"
+    },
+    {
+      "path": "/ws/executor",
+      "phase": 4,
+      "oracle": "autowonder/websocket/ExecutorWsEndpoint.java",
+      "description": "Bidirectional scheduler <-> executor runtime protocol channel",
+      "status": "pending"
+    }
+  ],
+  "mcp_tools": [],
+  "scheduled_jobs": [
+    {
+      "id": "job:debuglog.DebugLogReconciliationTask",
+      "phase": 4,
+      "package": "debuglog",
+      "class": "DebugLogReconciliationTask",
+      "source": "autowonder/debuglog/DebugLogReconciliationTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:dispatch.DispatchCompensationTask",
+      "phase": 4,
+      "package": "dispatch",
+      "class": "DispatchCompensationTask",
+      "source": "autowonder/dispatch/DispatchCompensationTask.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:dispatch.DispatchGuidanceService",
+      "phase": 4,
+      "package": "dispatch",
+      "class": "DispatchGuidanceService",
+      "source": "autowonder/dispatch/DispatchGuidanceService.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:executor.ExecutorUpdateScheduler",
+      "phase": 4,
+      "package": "executor",
+      "class": "ExecutorUpdateScheduler",
+      "source": "autowonder/executor/ExecutorUpdateScheduler.java",
+      "status": "pending"
+    },
+    {
+      "id": "job:executor.ProviderModelCatalogScheduler",
+      "phase": 4,
+      "package": "executor",
+      "class": "ProviderModelCatalogScheduler",
+      "source": "autowonder/executor/ProviderModelCatalogScheduler.java",
+      "status": "pending"
+    }
+  ],
+  "rust_crates": [],
+  "tables": [
+    {
+      "table": "debug_log",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_guidance",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_model_selection",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_recovery",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_recovery_checkpoint",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_request",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_result_decision",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_runtime_event",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_sdlc_snapshot",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "dispatch_workflow_snapshot",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "executor",
+      "phase": 4,
+      "status": "pending"
+    },
+    {
+      "table": "executor_update_task",
+      "phase": 4,
+      "status": "pending"
+    }
+  ]
+}

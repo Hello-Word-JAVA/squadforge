@@ -1,0 +1,47 @@
+.delivery-analysis { padding: 20px; background: var(--aw-panel); border: 1px solid var(--aw-border); border-radius: 8px; }
+.delivery-analysis > .ant-alert { margin-bottom: 12px; }
+.delivery-toolbar { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:16px; }
+.delivery-toolbar h2 { font-size:14px; font-weight:600; color:var(--aw-text); margin:0; }
+.delivery-section-title { font-size:14px; font-weight:600; color:var(--aw-text); margin:24px 0 14px; }
+/* 行组在各行外包一层，由组统一给 16px 间距（行本身常是唯一子节点，:last-child 会把间距清零）。 */
+.delivery-row-group { margin-bottom:16px; }
+.delivery-row-group:last-child { margin-bottom:0; }
+.delivery-partial-note { display:flex; align-items:center; gap:8px; margin:0 0 12px; font-size:11px; line-height:1.6; color:var(--aw-muted); }
+.delivery-partial-note i { flex:none; width:12px; height:12px; border-radius:3px; background:#547de5; opacity:.55; }
+[data-appearance=dark] .delivery-partial-note i { background:#7f9dea; }
+.delivery-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.delivery-row--0,.delivery-row--2,.delivery-row--3 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.delivery-card { min-width:0; padding:22px 18px 14px; background:var(--aw-panel); border:1px solid var(--aw-border); border-radius:8px; overflow:hidden; }
+.delivery-card h3 { font-size:14px; font-weight:600; margin:0 0 12px; color:var(--aw-text); }
+.delivery-card--duration .delivery-card-head { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; margin-bottom:12px; }
+.delivery-card--duration .delivery-card-head h3 { margin:0; }
+.delivery-card--duration .delivery-caliber-tip { flex:none; padding:0; height:auto; color:var(--aw-muted); }
+.delivery-value { min-height:38px; font-size:24px; font-weight:650; letter-spacing:-.6px; color:var(--aw-text); font-variant-numeric:tabular-nums; }
+.delivery-row--0 .delivery-card { padding:24px 22px 18px; background:linear-gradient(150deg,color-mix(in srgb,#547de5 9%,var(--aw-panel)),var(--aw-panel)); border-color:color-mix(in srgb,#547de5 25%,var(--aw-border)); }
+.delivery-row--0 .delivery-card--resolution { background:linear-gradient(150deg,color-mix(in srgb,#24a591 9%,var(--aw-panel)),var(--aw-panel)); border-color:color-mix(in srgb,#24a591 25%,var(--aw-border)); }
+.delivery-row--0 .delivery-value { font-size:30px; }
+.delivery-chart { width:100%; height:230px; }
+/* 第二行两卡等高：离峰柱状图跟随「数字人周工作时长」卡高填充，避免图下留白。 */
+.delivery-row--2 .delivery-card { display:flex; flex-direction:column; }
+.delivery-card--offtime .delivery-chart { flex:1; height:auto; min-height:230px; }
+.delivery-row--0 .delivery-chart { height:290px; }
+.delivery-card--resolution .delivery-value { display:none; }
+.delivery-card--resolution .delivery-chart { height:328px; }
+.delivery-card--workhours { --hours-regular:#73869e; --hours-off:#c77624; }
+[data-appearance=dark] .delivery-card--workhours { --hours-regular:#a0b3ca; --hours-off:#f3b46d; }
+.delivery-card--workhours .delivery-chart { height:300px; }
+.delivery-hours-legend { display:flex; gap:18px; flex-wrap:wrap; font-size:11px; color:var(--aw-muted); margin:4px 0 8px; }
+.delivery-hours-legend span { display:inline-flex; align-items:center; gap:6px; }
+.delivery-hours-legend span::before { content:""; display:inline-block; width:16px; border-top:2px solid var(--hours-regular); }
+.delivery-hours-legend .delivery-hours-off::before { border-top:6px solid var(--hours-off); }
+.delivery-value-prefix { font-size:16px; font-weight:400; letter-spacing:0; margin-right:8px; color:var(--aw-muted); }
+.delivery-unit { font-size:12px; font-weight:400; letter-spacing:0; margin-left:4px; color:var(--aw-muted); }
+.delivery-card--versions { display:flex; flex-direction:column; }
+.delivery-version-types { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0 18px; }
+.delivery-version-types div { background:color-mix(in srgb,#8970cd 7%,var(--aw-panel)); border-radius:6px; padding:14px 16px; }
+.delivery-version-types span { display:block; font-size:12px; color:var(--aw-muted); margin-bottom:6px; }
+.delivery-version-types strong { font-size:24px; font-weight:650; color:var(--aw-text); font-variant-numeric:tabular-nums; }
+.delivery-version-note { color:var(--aw-muted); line-height:1.8; font-size:12px; margin-top:auto; }
+.delivery-loading { display:flex; justify-content:center; align-items:center; gap:12px; padding:36px 0; color:var(--aw-muted); font-size:13px; }
+@media(max-width:1100px) { .delivery-row { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) { .delivery-row { grid-template-columns:1fr; } .delivery-toolbar { align-items:flex-start; flex-direction:column; } }
