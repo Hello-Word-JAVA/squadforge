@@ -394,10 +394,10 @@ export function EnvironmentVariablesPage() {
           kind="info"
           title={t('patGuideTitle')}
           detail={<Space direction="vertical" size={8}>
-            <Text>{t('patGuideValue')}</Text>
-            <a href={preset.tokenUrl} target="_blank" rel="noopener noreferrer">{t('patGuideOpenLink')}</a>
+            <Text>{t(preset.guideValueKey ?? 'patGuideValue')}</Text>
+            <a href={preset.tokenUrl} target="_blank" rel="noopener noreferrer">{t(preset.openLinkKey ?? 'patGuideOpenLink')}</a>
             <ol style={{ margin: 0, paddingInlineStart: 20 }}>
-              <li>{t('patGuideStepToken')}</li>
+              <li>{t(preset.stepTokenKey ?? 'patGuideStepToken')}</li>
               <li>{t('patGuideStepMount')}</li>
               <li>{t('patGuideStepPublish')}</li>
               <li>{t('patGuideStepRestart')}</li>

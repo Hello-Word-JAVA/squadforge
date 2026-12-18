@@ -71,8 +71,8 @@ describe('ChiefGuidedSetup', () => {
     const { handlers } = renderGuided({ setup: { ...baseSetup, executorConfigured: false } });
     const user = userEvent.setup();
 
-    expect(screen.getByRole('radio', { name: 'Qoder' })).toBeChecked();
-    expect(screen.getByRole('radio', { name: 'Qoder 中国版' })).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: '执行客户端' })).toBeInTheDocument();
+    expect(screen.getByText('Qoder CLI')).toBeInTheDocument();
     expect(screen.getByText('生成并复制命令')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: '生成并复制命令' }));
 
@@ -83,11 +83,47 @@ describe('ChiefGuidedSetup', () => {
     expect(handlers.onAdvance).toHaveBeenCalledTimes(1);
   });
 
+  it('supports selecting non-Qoder CLIs such as CODEX_CLI and CLAUDE_CODE in guided setup', async () => {
+    vi.mocked(api.completeSetup).mockResolvedValue({ ...baseSetup, clientKind: 'CODEX_CLI', executorConfigured: true });
+    vi.mocked(buildExecutorLaunchCommand).mockResolvedValue({ ...launchCommand, clientKind: 'CODEX_CLI', provider: 'codex' });
+    vi.mocked(copyTextToClipboard).mockResolvedValue(true);
+    const { handlers, rerender } = renderGuided({
+      setup: { ...baseSetup, executorConfigured: false },
+      clientKind: 'QODER_CLI',
+    });
+    const user = userEvent.setup();
+
+    await user.click(screen.getByRole('combobox', { name: '执行客户端' }));
+    expect(await screen.findByTitle('Codex CLI')).toBeInTheDocument();
+    expect(screen.getByTitle('Claude Code')).toBeInTheDocument();
+    expect(screen.getByTitle('Cursor CLI')).toBeInTheDocument();
+    expect(screen.getByTitle('Gemini CLI')).toBeInTheDocument();
+    expect(screen.getByTitle('OpenCode CLI')).toBeInTheDocument();
+    expect(screen.getByTitle('自定义 CLI')).toBeInTheDocument();
+
+    await user.click(screen.getByTitle('Codex CLI'));
+    expect(handlers.onClientKindChange).toHaveBeenCalledWith('CODEX_CLI');
+
+    rerender(<ChiefGuidedSetup
+      setup={{ ...baseSetup, executorConfigured: false }}
+      substep={0}
+      clientKind="CODEX_CLI"
+      os="windows"
+      command={null}
+      waitExpired={false}
+      {...handlers}
+    />);
+
+    await user.click(screen.getByRole('button', { name: '生成并复制命令' }));
+    await waitFor(() => expect(api.completeSetup).toHaveBeenCalledWith('CODEX_CLI'));
+    expect(buildExecutorLaunchCommand).toHaveBeenCalledWith(20, { os: 'windows' });
+  });
+
   it('reuses an existing executor and skips the first substep', async () => {
     const { handlers } = renderGuided();
 
     await waitFor(() => expect(handlers.onAdvance).toHaveBeenCalledTimes(1));
-    expect(screen.getByRole('radio', { name: 'Qoder' })).toBeDisabled();
+    expect(screen.getByRole('combobox', { name: '执行客户端' })).toBeDisabled();
   });
 
   it('changing the host OS updates the segmented control', () => {

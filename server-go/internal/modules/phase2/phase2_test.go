@@ -1126,3 +1126,120 @@ func TestSecuritySkillTestConnectionBlocksPrivateLoopbackSsrf(t *testing.T) {
 		t.Fatalf("SSRF defense failed: loopback test server received an HTTP request with decrypted headers!")
 	}
 }
+
+func TestChiefSetupCompleteSupportsAllMultiCliKinds(t *testing.T) {
+	srv, _ := setupPhase2TestServer(t)
+
+	_, _ = doJSONReq(t, http.MethodPost, srv.URL+"/api/auth/register", "", map[string]any{
+		"username": "chiefmulticli", "password": "password123", "email": "chiefmulticli@example.com",
+	})
+	_, login := doJSONReq(t, http.MethodPost, srv.URL+"/api/auth/login", "", map[string]any{
+		"username": "chiefmulticli", "password": "password123",
+	})
+	baseTok := login["data"].(map[string]any)["accessToken"].(string)
+
+	allKinds := []struct {
+		input     string
+		canonical string
+	}{
+		{"QODER_CLI", "QODER_CLI"},
+		{"QODER_CN_CLI", "QODER_CN_CLI"},
+		{"CLAUDE_CODE", "CLAUDE_CODE"},
+		{"CODEX_CLI", "CODEX_CLI"},
+		{"CURSOR_CLI", "CURSOR_CLI"},
+		{"GEMINI_CLI", "GEMINI_CLI"},
+		{"OPENCODE_CLI", "OPENCODE_CLI"},
+		{"CUSTOM_CLI", "CUSTOM_CLI"},
+		{"codex", "CODEX_CLI"},
+	}
+
+	for i, tc := range allKinds {
+		_, wsResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/workspaces", baseTok, map[string]any{
+			"name": fmt.Sprintf("ChiefCLI-%d-%s", i, tc.input),
+		})
+		wsID := int64(wsResp["data"].(map[string]any)["id"].(float64))
+		_, sw := doJSONReq(t, http.MethodPost, fmt.Sprintf("%s/api/workspaces/%d/switch", srv.URL, wsID), baseTok, nil)
+		wsTok := sw["data"].(map[string]any)["accessToken"].(string)
+
+		code, compResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/platform-agent/setup", wsTok, map[string]any{
+			"clientKind": tc.input,
+		})
+		if code != 200 || compResp["success"] != true {
+			t.Fatalf("clientKind=%s expected success=true, got code=%d resp=%+v", tc.input, code, compResp)
+		}
+		data := compResp["data"].(map[string]any)
+		if data["clientKind"] != tc.canonical {
+			t.Fatalf("clientKind=%s expected canonical %s, got %v", tc.input, tc.canonical, data["clientKind"])
+		}
+		if data["executorConfigured"] != true || data["launchConfigured"] != true {
+			t.Fatalf("clientKind=%s expected executorConfigured=true & launchConfigured=true, got %+v", tc.input, data)
+		}
+	}
+
+	// Invalid clientKind must still be rejected cleanly
+	_, wsResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/workspaces", baseTok, map[string]any{"name": "ChiefCLI-Invalid"})
+	wsID := int64(wsResp["data"].(map[string]any)["id"].(float64))
+	_, sw := doJSONReq(t, http.MethodPost, fmt.Sprintf("%s/api/workspaces/%d/switch", srv.URL, wsID), baseTok, nil)
+	wsTok := sw["data"].(map[string]any)["accessToken"].(string)
+	_, badResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/platform-agent/setup", wsTok, map[string]any{
+		"clientKind": "NON_EXISTENT_CLI",
+	})
+	if badResp["success"] != false {
+		t.Fatalf("expected invalid clientKind to fail, got %+v", badResp)
+	}
+}
+
+func TestEnvironmentVariableMultiCliPresetsAndReservedNames(t *testing.T) {
+	srv, _ := setupPhase2TestServer(t)
+
+	_, _ = doJSONReq(t, http.MethodPost, srv.URL+"/api/auth/register", "", map[string]any{
+		"username": "envpresetuser", "password": "password123", "email": "envpresetuser@example.com",
+	})
+	_, login := doJSONReq(t, http.MethodPost, srv.URL+"/api/auth/login", "", map[string]any{
+		"username": "envpresetuser", "password": "password123",
+	})
+	baseTok := login["data"].(map[string]any)["accessToken"].(string)
+	_, wsResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/workspaces", baseTok, map[string]any{"name": "EnvPresetWS"})
+	wsID := int64(wsResp["data"].(map[string]any)["id"].(float64))
+	_, sw := doJSONReq(t, http.MethodPost, fmt.Sprintf("%s/api/workspaces/%d/switch", srv.URL, wsID), baseTok, nil)
+	wsTok := sw["data"].(map[string]any)["accessToken"].(string)
+
+	presets := []struct {
+		key       string
+		name      string
+		labelKey  string
+	}{
+		{"qoder", "QODER_PERSONAL_ACCESS_TOKEN", "envPreset.qoder"},
+		{"qodercn", "QODERCN_PERSONAL_ACCESS_TOKEN", "envPreset.qodercn"},
+		{"codex", "OPENAI_API_KEY", "envPreset.codex"},
+		{"claude", "ANTHROPIC_API_KEY", "envPreset.claude"},
+		{"gemini", "GEMINI_API_KEY", "envPreset.gemini"},
+		{"cursor", "CURSOR_API_KEY", "envPreset.cursor"},
+	}
+
+	for _, tc := range presets {
+		code, createResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/environment-variables", wsTok, map[string]any{
+			"name":        tc.name,
+			"value":       "secret-token-" + tc.key,
+			"description": "preset " + tc.key,
+			"presetKey":   tc.key,
+		})
+		if code != 200 || createResp["success"] != true {
+			t.Fatalf("preset=%s expected success=true, got code=%d resp=%+v", tc.key, code, createResp)
+		}
+		data := createResp["data"].(map[string]any)
+		if data["descriptionLabelKey"] != tc.labelKey {
+			t.Fatalf("preset=%s expected descriptionLabelKey=%s, got %v", tc.key, tc.labelKey, data["descriptionLabelKey"])
+		}
+	}
+
+	for _, reserved := range []string{"CODEX_HOME", "CLAUDE_CONFIG_DIR", "GEMINI_CLI_HOME", "CURSOR_CONFIG_DIR", "OPENCODE_CONFIG_DIR"} {
+		_, resResp := doJSONReq(t, http.MethodPost, srv.URL+"/api/environment-variables", wsTok, map[string]any{
+			"name":  reserved,
+			"value": "/tmp/override",
+		})
+		if resResp["success"] != false || resResp["code"] != "33003" {
+			t.Fatalf("reserved=%s expected failure code 33003, got %+v", reserved, resResp)
+		}
+	}
+}

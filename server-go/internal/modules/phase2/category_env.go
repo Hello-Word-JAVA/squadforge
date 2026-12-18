@@ -27,6 +27,18 @@ var reservedEnvVarNames = map[string]bool{
 	"QODERCN_CONFIG_DIR":      true,
 	"QODER_INTEGRATION_ID":    true,
 	"QODER_HOST_SERVICE_NAME": true,
+	"GEMINI_CLI_HOME":         true,
+	"CURSOR_CONFIG_DIR":       true,
+	"OPENCODE_CONFIG_DIR":     true,
+}
+
+var allowedEnvPresetKeys = map[string]string{
+	"qoder":   "envPreset.qoder",
+	"qodercn": "envPreset.qodercn",
+	"codex":   "envPreset.codex",
+	"claude":  "envPreset.claude",
+	"gemini":  "envPreset.gemini",
+	"cursor":  "envPreset.cursor",
 }
 
 type CategoryVO struct {
@@ -782,6 +794,7 @@ func envCreate(w http.ResponseWriter, r *http.Request, d *app.Deps) {
 		Name        string  `json:"name"`
 		Value       *string `json:"value"`
 		Description *string `json:"description"`
+		PresetKey   *string `json:"presetKey"`
 	}
 	if err := httpx.ReadJSON(r, &req); err != nil {
 		result.WriteError(w, r, err)
@@ -816,11 +829,18 @@ func envCreate(w http.ResponseWriter, r *http.Request, d *app.Deps) {
 		return
 	}
 
+	var labelKeyPtr *string
+	if req.PresetKey != nil {
+		if lk, ok := allowedEnvPresetKeys[strings.ToLower(strings.TrimSpace(*req.PresetKey))]; ok {
+			labelKeyPtr = &lk
+		}
+	}
+
 	res, err := d.Store.Conn(ctx).ExecContext(
 		ctx,
-		`INSERT INTO environment_variable (tenant_id, name, credential_ref, description, creator_id, modifier_id, is_deleted, version)
-		 VALUES (?, ?, ?, ?, ?, ?, 0, 0)`,
-		wsID, name, encRef, trimPtr(req.Description), p.UserID, p.UserID,
+		`INSERT INTO environment_variable (tenant_id, name, credential_ref, description, description_label_key, creator_id, modifier_id, is_deleted, version)
+		 VALUES (?, ?, ?, ?, ?, ?, ?, 0, 0)`,
+		wsID, name, encRef, trimPtr(req.Description), labelKeyPtr, p.UserID, p.UserID,
 	)
 	if err != nil {
 		result.WriteError(w, r, result.FromErrorDef(result.ErrEnvironmentVariableNameConflict, http.StatusOK))

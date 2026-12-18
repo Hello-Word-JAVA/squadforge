@@ -434,6 +434,49 @@ describe('SkillListPage', () => {
     expect(optionTexts).toContain('MCP 服务');
     expect(optionTexts).not.toContain('插件');
   });
+
+  it('offers all 8 CLI providers when editing an existing PLUGIN package skill', async () => {
+    const pluginSkill: Skill = {
+      id: 901,
+      name: 'multi-cli-plugin',
+      type: 'PLUGIN',
+      installSpec: '{"format":"ZIP","providers":["claude","qoder"]}',
+      description: 'Multi-CLI plugin package',
+      sourceType: 'OSS_ZIP',
+      packageOssRef: 'skills/10002/multi-cli-plugin.zip',
+      packageFileName: 'multi-cli-plugin.zip',
+      packageSize: 1024,
+      version: 1,
+      gmtCreate: '2026-07-01T10:00:00Z',
+    };
+    server.use(
+      http.get('/api/skills', () => HttpResponse.json({
+        success: true, code: '0', message: '', traceId: null, data: { list: [pluginSkill], total: 1, pageNum: 1, pageSize: 20 },
+      })),
+      http.get('/api/executors', () => HttpResponse.json({
+        success: true, code: '0', message: '', traceId: null, data: [],
+      })),
+    );
+
+    renderPage();
+    await screen.findByText('multi-cli-plugin');
+    await userEvent.click(screen.getByRole('button', { name: /编辑/ }));
+    const dialog = await screen.findByRole('dialog');
+
+    const selectors = dialog.querySelectorAll('.ant-select-selector');
+    const providersSelector = Array.from(selectors).find((el) => el.classList.contains('ant-select-selector') && el.closest('.ant-select-multiple')) as HTMLElement;
+    expect(providersSelector).toBeTruthy();
+    await userEvent.click(providersSelector);
+
+    await vi.waitFor(() => {
+      const options = document.querySelectorAll('.ant-select-item-option-content');
+      expect(options.length).toBeGreaterThanOrEqual(8);
+    });
+    const optionTexts = Array.from(document.querySelectorAll('.ant-select-item-option-content')).map((el) => el.textContent);
+    for (const expectedProvider of ['claude', 'qoder', 'qodercn', 'codex', 'cursor', 'gemini', 'opencode', 'custom']) {
+      expect(optionTexts).toContain(expectedProvider);
+    }
+  });
 });
 
 const PACKAGE_SKILL: Skill = {

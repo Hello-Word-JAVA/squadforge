@@ -111,6 +111,17 @@ pub trait CliAdapter: Send + Sync + fmt::Debug {
         prompt: &str,
     ) -> Vec<String>;
 
+    /// Optional stdin payload when an adapter feeds prompts over stdin (e.g. `codex exec -`)
+    /// instead of command-line positional arguments (avoiding Windows 8,191-char `.cmd` argv limits).
+    fn build_cli_stdin(
+        &self,
+        _ctx: &ProviderRunContext,
+        _step: &SdlcStepSpec,
+        _prompt: &str,
+    ) -> Option<Vec<u8>> {
+        None
+    }
+
     fn prepare_step_env(
         &self,
         ctx: &ProviderRunContext,
@@ -246,13 +257,17 @@ impl CliAdapter for CodexCliAdapter {
         &self,
         ctx: &ProviderRunContext,
         _step: &SdlcStepSpec,
-        prompt: &str,
+        _prompt: &str,
     ) -> Vec<String> {
-        let mut args = vec![
-            "exec".to_string(),
-            "--skip-git-repo-check".to_string(),
-            "--full-auto".to_string(),
-        ];
+        let approval_flag = lookup_host_only_env(
+            "SQUADFORGE_CODEX_APPROVAL_FLAG",
+            Some("AUTOWONDER_CODEX_APPROVAL_FLAG"),
+        )
+        .unwrap_or_else(|| "--approve-for-me".to_string());
+        let mut args = vec!["exec".to_string(), "--skip-git-repo-check".to_string()];
+        if !approval_flag.is_empty() {
+            args.push(approval_flag);
+        }
         if let Some(model) = ctx.model.as_deref().map(str::trim).filter(|s| !s.is_empty()) {
             args.push("--model".to_string());
             args.push(model.to_string());
@@ -266,8 +281,18 @@ impl CliAdapter for CodexCliAdapter {
             args.push("-c".to_string());
             args.push(format!("model_reasoning_effort=\"{effort}\""));
         }
-        args.push(prompt.to_string());
+        // Read prompt from stdin (`-`) so large SDLC instructions never hit Windows cmd.exe 8191-char limits.
+        args.push("-".to_string());
         args
+    }
+
+    fn build_cli_stdin(
+        &self,
+        _ctx: &ProviderRunContext,
+        _step: &SdlcStepSpec,
+        prompt: &str,
+    ) -> Option<Vec<u8>> {
+        Some(prompt.as_bytes().to_vec())
     }
 }
 

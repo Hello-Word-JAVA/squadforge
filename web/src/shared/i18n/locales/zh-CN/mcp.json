@@ -54,6 +54,10 @@
   "urlLabel": "MCP URL",
   "revokeNamed": "撤销 {{name}}",
   "clientConfig": "{{client}} 接入配置",
+  "clients": {
+    "gemini": "Gemini",
+    "opencode": "OpenCode"
+  },
   "toolCount_other": "{{count}} 个工具",
   "codexComment": "# ~/.codex/config.toml 或项目 .codex/config.toml",
   "capabilities": {

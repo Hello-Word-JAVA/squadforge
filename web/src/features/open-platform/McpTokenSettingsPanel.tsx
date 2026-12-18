@@ -206,6 +206,23 @@ url = "${endpoint}"`,
       label: 'Cursor',
       command: jsonConfig,
     },
+    {
+      key: 'gemini',
+      label: i18n.t('mcp:clients.gemini'),
+      command: `gemini mcp add --transport http autowonder "${endpoint}"`,
+    },
+    {
+      key: 'opencode',
+      label: i18n.t('mcp:clients.opencode'),
+      command: `{
+  "mcp": {
+    "autowonder": {
+      "type": "remote",
+      "url": "${endpoint}"
+    }
+  }
+}`,
+    },
   ];
 }
 

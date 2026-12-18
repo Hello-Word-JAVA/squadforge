@@ -30,6 +30,10 @@
   },
   "envPreset": {
     "qoder": "Qoder API key (PAT) used by executors to authenticate at startup without a browser login on the machine",
-    "qodercn": "Qoder CN API key (PAT) used by executors to authenticate at startup without a browser login on the machine"
+    "qodercn": "Qoder CN API key (PAT) used by executors to authenticate at startup without a browser login on the machine",
+    "codex": "OpenAI / Codex CLI API key used by Codex executors for non-interactive authentication",
+    "claude": "Anthropic / Claude Code API key used by Claude Code executors for non-interactive authentication",
+    "gemini": "Google AI / Gemini CLI API key used by Gemini CLI executors for non-interactive authentication",
+    "cursor": "Cursor CLI API key used by Cursor executors for non-interactive authentication"
   }
 }

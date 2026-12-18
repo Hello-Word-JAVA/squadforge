@@ -348,6 +348,76 @@ pub enum WsFrame {
         #[serde(default, skip_serializing_if = "Option::is_none")]
         error: Option<String>,
     },
+    #[serde(rename = "CONVERSATION_TURN", rename_all = "camelCase")]
+    ConversationTurn {
+        #[serde(default)]
+        executor_id: i64,
+        conversation_id: i64,
+        turn_id: i64,
+        #[serde(default)]
+        agent_id: i64,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        dispatch_attempt: Option<i32>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        conversation_delivery_protocol_version: Option<i32>,
+        #[serde(default)]
+        content: String,
+        #[serde(default)]
+        system_prompt: String,
+        #[serde(default)]
+        cli_session_ref: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        mcp_token: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        environment_variables: Option<BTreeMap<String, String>>,
+    },
+    #[serde(rename = "CONVERSATION_TURN_CANCEL", rename_all = "camelCase")]
+    ConversationTurnCancel {
+        #[serde(default)]
+        executor_id: i64,
+        conversation_id: i64,
+        turn_id: i64,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        dispatch_attempt: Option<i32>,
+    },
+    #[serde(rename = "CONVERSATION_TURN_ACK", rename_all = "camelCase")]
+    ConversationTurnAck {
+        conversation_id: i64,
+        turn_id: i64,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        dispatch_attempt: Option<i32>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        conversation_delivery_protocol_version: Option<i32>,
+        status: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        error: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        reply_markdown: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        session_id: Option<String>,
+    },
+    #[serde(rename = "CONVERSATION_COMMANDS_PROBE", rename_all = "camelCase")]
+    ConversationCommandsProbe {
+        #[serde(default)]
+        executor_id: i64,
+        conversation_id: i64,
+    },
+    #[serde(rename = "CONVERSATION_COMMANDS_RESULT", rename_all = "camelCase")]
+    ConversationCommandsResult {
+        conversation_id: i64,
+        status: String,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        commands: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        error: Option<String>,
+    },
+    #[serde(rename = "CONVERSATION_DELIVERY_ACK", rename_all = "camelCase")]
+    ConversationDeliveryAck {
+        #[serde(default)]
+        conversation_id: i64,
+        #[serde(default)]
+        turn_id: i64,
+    },
 }
 
 impl WsFrame {

@@ -88,6 +88,8 @@ describe('McpTokenSettingsPanel', () => {
     expect(await screen.findByText('Codex 接入配置')).toBeInTheDocument();
     expect(await screen.findByText('Claude 接入配置')).toBeInTheDocument();
     expect(await screen.findByText('Cursor 接入配置')).toBeInTheDocument();
+    expect(await screen.findByText('Gemini 接入配置')).toBeInTheDocument();
+    expect(await screen.findByText('OpenCode 接入配置')).toBeInTheDocument();
   });
 
   it('hides 更多客户端接入 when the deployment is a community edition', async () => {

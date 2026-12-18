@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { Alert, Badge, Button, Segmented, Tag } from 'antd';
+import { Alert, Badge, Button, Segmented, Select, Tag } from 'antd';
 import { CopyOutlined } from '@ant-design/icons';
 import { useTranslation } from 'react-i18next';
 import { buildExecutorLaunchCommand } from '@/features/executor/api';
 import { AwStrokeIcon } from '@/shared/ui/AwStrokeIcon';
 import { copyTextToClipboard } from '@/shared/lib/clipboard';
 import * as api from './api';
+import { buildGuidedClientKindOptions } from './clientKindOptions';
 
 export interface ChiefGuidedSetupProps {
   setup: api.SetupStatus;
@@ -164,10 +165,14 @@ export function ChiefGuidedSetup({
       ? <div className="aw-chief-setup-body">
         <div className="aw-chief-setup-field">
           <span className="aw-guide-secondary">{t('setup.clientLabel')}</span>
-          <Segmented aria-label={t('setup.clientLabel')} value={clientKind} disabled={setup.executorConfigured}
-            onChange={value => onClientKindChange(value as string)}
-            options={[{ value: 'QODER_CLI', label: t('setup.clientQoder') },
-              { value: 'QODER_CN_CLI', label: t('setup.clientQoderCn') }]} />
+          <Select
+            aria-label={t('setup.clientLabel')}
+            style={{ width: '100%' }}
+            value={clientKind}
+            disabled={setup.executorConfigured}
+            onChange={value => onClientKindChange(value)}
+            options={buildGuidedClientKindOptions(t)}
+          />
         </div>
         <div className="aw-chief-setup-field">
           <span className="aw-guide-secondary">{t('setup.osLabel')}</span>

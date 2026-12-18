@@ -221,7 +221,12 @@ function Assistant({ userId, workspaceId, hideLauncher }: { userId: number; work
 
   useEffect(() => { draftRef.current = draft; }, [draft]);
   useEffect(() => { imagesRef.current = images; }, [images]);
-  useEffect(() => { setupRef.current = setup.data; }, [setup.data]);
+  useEffect(() => {
+    setupRef.current = setup.data;
+    if (setup.data?.clientKind) {
+      setClientKind(setup.data.clientKind);
+    }
+  }, [setup.data]);
 
   // 引导打开 Chief：同一实例，按请求切换 expanded、复用引导会话并按需预填提示词。
   useEffect(() => subscribeChiefOpenPanel(request => {

@@ -1,6 +1,7 @@
 import { Button, Select, Tag, Typography } from 'antd';
 import { useTranslation } from 'react-i18next';
 import type { SetupStatus } from './api';
+import { buildSetupPanelClientKindOptions } from './clientKindOptions';
 
 const checklist = ['agentConfigured', 'skillsConfigured', 'executorConfigured', 'launchConfigured'] as const;
 
@@ -47,7 +48,7 @@ export function ChiefSetupPanel({
     </div>)}
     {!admin ? <p>{t('contactAdmin')}</p> : <>
       {!setup.executorConfigured && <Select aria-label={t('provider')} value={clientKind} onChange={onClientKindChange}
-        options={[{ value: 'QODER_CLI', label: t('qoder') }, { value: 'QODER_CN_CLI', label: t('qoderCn') }]} />}
+        options={buildSetupPanelClientKindOptions(t)} />}
       {(!setup.skillsConfigured || !setup.executorConfigured || !setup.launchConfigured)
         && <Button type="primary" loading={busy} onClick={onComplete}>{t('completeSetup')}</Button>}
       {setup.agentId && <Button onClick={onNavigateAgent}>{t('agentConfiguration')}</Button>}

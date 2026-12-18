@@ -8,7 +8,7 @@ use std::path::{Component, Path, PathBuf};
 use std::process::Stdio;
 use std::time::Duration;
 use thiserror::Error;
-use tokio::io::{AsyncRead, AsyncReadExt};
+use tokio::io::{AsyncRead, AsyncReadExt, AsyncWriteExt};
 use tokio::process::Command;
 use tokio::sync::{mpsc, watch};
 
@@ -345,6 +345,8 @@ fn is_trusted_daemon_step_env_key(key: &str) -> bool {
         key,
         "SQUADFORGE_MCP_TOKEN"
             | "AUTOWONDER_MCP_TOKEN"
+            | "SQUADFORGE_MCP_URL"
+            | "AUTOWONDER_MCP_URL"
             | "SQUADFORGE_DISPATCH_ID"
             | "AUTOWONDER_DISPATCH_ID"
             | "SQUADFORGE_WORKITEM_ID"
@@ -752,6 +754,7 @@ pub struct ProcessSpec {
     pub env: BTreeMap<String, String>,
     pub timeout: Duration,
     pub max_log_bytes: u64,
+    pub stdin_bytes: Option<Vec<u8>>,
 }
 
 impl ProcessSpec {
@@ -763,6 +766,7 @@ impl ProcessSpec {
             env: BTreeMap::new(),
             timeout: Duration::from_secs(600),
             max_log_bytes: DEFAULT_MAX_DEBUG_LOG_BYTES,
+            stdin_bytes: None,
         }
     }
 }
@@ -868,7 +872,11 @@ pub async fn run_supervised_process(
     let mut cmd = Command::new(&spec.program);
     cmd.args(&spec.args)
         .current_dir(&spec.working_dir)
-        .stdin(Stdio::null())
+        .stdin(if spec.stdin_bytes.is_some() {
+            Stdio::piped()
+        } else {
+            Stdio::null()
+        })
         .stdout(Stdio::piped())
         .stderr(Stdio::piped())
         .kill_on_drop(true);
@@ -901,6 +909,14 @@ pub async fn run_supervised_process(
     #[cfg(windows)]
     let job_guard = win_native::WinJobGuard::attach_child(&child);
     let pid = child.id();
+    if let (Some(mut stdin_pipe), Some(stdin_payload)) =
+        (child.stdin.take(), spec.stdin_bytes.clone())
+    {
+        tokio::spawn(async move {
+            let _ = stdin_pipe.write_all(&stdin_payload).await;
+            let _ = stdin_pipe.shutdown().await;
+        });
+    }
     let stdout = child.stdout.take();
     let stderr = child.stderr.take();
 

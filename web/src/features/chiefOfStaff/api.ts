@@ -2,7 +2,7 @@ import { apiClient } from '@/shared/api/client';
 import type { ClarificationConversation, ClarificationTurnEvent } from '@/features/workitem/clarification/types';
 export interface ConversationImage { id: string; name: string; contentType: string; size: number; url: string; }
 export interface Conversation extends ClarificationConversation { title: string | null; archivedAt: string | null; turns: (ClarificationConversation['turns'][number] & { images?: ConversationImage[] })[]; }
-export interface SetupStatus { agentId: number | null; executorId: number | null; agentConfigured: boolean; skillsConfigured: boolean; executorConfigured: boolean; launchConfigured: boolean; ready: boolean; missingSkills: string[]; }
+export interface SetupStatus { agentId: number | null; executorId: number | null; clientKind?: string | null; agentConfigured: boolean; skillsConfigured: boolean; executorConfigured: boolean; launchConfigured: boolean; ready: boolean; missingSkills: string[]; }
 export interface ActionPlan { id: string; turnId: number; actionsJson: string; payloadHash: string; status: string; resultJson: string | null; expiresAt: string; }
 const base = '/api/platform/conversations';
 export async function setupStatus() { return (await apiClient.get<SetupStatus>('/api/platform-agent/setup')).data; }

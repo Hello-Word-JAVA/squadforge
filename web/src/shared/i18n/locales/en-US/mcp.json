@@ -55,6 +55,10 @@
   "urlLabel": "MCP URL",
   "revokeNamed": "Revoke {{name}}",
   "clientConfig": "{{client}} configuration",
+  "clients": {
+    "gemini": "Gemini",
+    "opencode": "OpenCode"
+  },
   "toolCount_other": "{{count}} tools",
   "codexComment": "# ~/.codex/config.toml or project .codex/config.toml",
   "capabilities": {

@@ -991,7 +991,7 @@ describe('Chief of Staff guided setup', () => {
     mount();
     openChiefPanel({ expanded: false });
     expect(await screen.findByText('准备启动命令')).toBeInTheDocument();
-    expect(screen.getByRole('radio', { name: 'Qoder' })).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: '执行客户端' })).toBeInTheDocument();
     expect(screen.queryByRole('textbox', { name: '输入消息' })).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: '历史会话' })).not.toBeInTheDocument();
     const user = userEvent.setup();
@@ -1256,8 +1256,10 @@ describe('Chief of Staff guided prompt and setup states', () => {
 
     expect(await screen.findByRole('combobox', { name: '执行器类型' })).toBeInTheDocument();
     expect(screen.queryByRole('combobox', { name: '运行系统' })).not.toBeInTheDocument();
+    await user.click(screen.getByRole('combobox', { name: '执行器类型' }));
+    await user.click(await screen.findByTitle('Codex CLI'));
     await user.click(screen.getByRole('button', { name: '一键补全配置' }));
-    await waitFor(() => expect(api.completeSetup).toHaveBeenCalledWith('QODER_CLI'));
+    await waitFor(() => expect(api.completeSetup).toHaveBeenCalledWith('CODEX_CLI'));
   });
 
   it('offers launch command generation when setup is configured but not ready', async () => {

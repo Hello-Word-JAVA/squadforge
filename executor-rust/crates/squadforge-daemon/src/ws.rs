@@ -9,7 +9,9 @@ use crate::outbox::{AckOutcome, DurableOutbox};
 use crate::{DaemonConfig, DaemonError, DaemonRuntimeOptions};
 use squadforge_capsule::download_and_mount_capsule;
 use squadforge_protocol::{DebugLogDirective, ExpectedDeliverable, WsFrame};
-use squadforge_providers::{create_provider, ProviderError, ProviderRunContext};
+use squadforge_providers::{
+    create_provider, run_conversation_turn, ProviderError, ProviderRunContext,
+};
 use squadforge_sandbox::{BoundedLogCapture, DEFAULT_MAX_DEBUG_LOG_BYTES};
 use chrono::Utc;
 use futures_util::{SinkExt, StreamExt};
@@ -168,6 +170,7 @@ struct SharedRuntimeState {
     semaphore: Arc<Semaphore>,
     started_at: String,
     active_dispatches: Mutex<HashMap<i64, ActiveDispatchHandle>>,
+    active_conversations: Mutex<HashMap<i64, watch::Sender<bool>>>,
     session_tx: Mutex<Option<mpsc::UnboundedSender<OutboundCmd>>>,
     ack_notify: Arc<Notify>,
     saw_explicit_ack: AtomicBool,
@@ -1022,6 +1025,117 @@ fn handle_inbound_ws_frame(state: &Arc<SharedRuntimeState>, frame: WsFrame) {
                 }
             }
         }
+        WsFrame::ConversationCommandsProbe {
+            conversation_id, ..
+        } => {
+            state.send_transient(WsFrame::ConversationCommandsResult {
+                conversation_id,
+                status: "SUCCEEDED".to_string(),
+                commands: Some("[]".to_string()),
+                error: None,
+            });
+        }
+        WsFrame::ConversationTurnCancel { turn_id, .. } => {
+            if let Some(cancel_tx) = state.active_conversations.lock().unwrap().get(&turn_id) {
+                let _ = cancel_tx.send(true);
+            }
+        }
+        WsFrame::ConversationTurn {
+            conversation_id,
+            turn_id,
+            dispatch_attempt,
+            conversation_delivery_protocol_version,
+            content,
+            system_prompt,
+            mcp_token,
+            environment_variables,
+            ..
+        } => {
+            let (cancel_tx, cancel_rx) = watch::channel(false);
+            state
+                .active_conversations
+                .lock()
+                .unwrap()
+                .insert(turn_id, cancel_tx);
+
+            let state_clone = Arc::clone(state);
+            tokio::spawn(async move {
+                let conv_dir = state_clone
+                    .config
+                    .workspace_root
+                    .join(".conversations")
+                    .join(conversation_id.to_string())
+                    .join(turn_id.to_string());
+                let repos_dir = state_clone.config.workspace_root.join("repos");
+                let mut merged_env = squadforge_sandbox::sanitize_untrusted_env_map(
+                    environment_variables.unwrap_or_default(),
+                );
+                let mcp_url = format!("{}/api/mcp", state_clone.http_base);
+                merged_env.insert("SQUADFORGE_MCP_URL".to_string(), mcp_url.clone());
+                merged_env.insert("AUTOWONDER_MCP_URL".to_string(), mcp_url);
+                if let Some(tok) = mcp_token {
+                    merged_env.insert("SQUADFORGE_MCP_TOKEN".to_string(), tok.clone());
+                    merged_env.insert("AUTOWONDER_MCP_TOKEN".to_string(), tok);
+                }
+
+                let res = run_conversation_turn(
+                    state_clone.config.provider,
+                    &conv_dir,
+                    if repos_dir.is_dir() {
+                        Some(repos_dir.as_path())
+                    } else {
+                        None
+                    },
+                    &system_prompt,
+                    &content,
+                    state_clone.options.model.as_deref(),
+                    state_clone.options.reasoning_effort.as_deref(),
+                    merged_env,
+                    cancel_rx,
+                )
+                .await;
+
+                state_clone
+                    .active_conversations
+                    .lock()
+                    .unwrap()
+                    .remove(&turn_id);
+
+                let ack_frame = match res {
+                    Ok(out) if out.cancelled => WsFrame::ConversationTurnAck {
+                        conversation_id,
+                        turn_id,
+                        dispatch_attempt,
+                        conversation_delivery_protocol_version,
+                        status: "CANCELED".to_string(),
+                        error: None,
+                        reply_markdown: None,
+                        session_id: None,
+                    },
+                    Ok(out) => WsFrame::ConversationTurnAck {
+                        conversation_id,
+                        turn_id,
+                        dispatch_attempt,
+                        conversation_delivery_protocol_version,
+                        status: "SUCCESS".to_string(),
+                        error: None,
+                        reply_markdown: Some(out.reply_markdown),
+                        session_id: None,
+                    },
+                    Err(err_msg) => WsFrame::ConversationTurnAck {
+                        conversation_id,
+                        turn_id,
+                        dispatch_attempt,
+                        conversation_delivery_protocol_version,
+                        status: "FAILED".to_string(),
+                        error: Some(err_msg),
+                        reply_markdown: None,
+                        session_id: None,
+                    },
+                };
+                state_clone.send_transient(ack_frame);
+            });
+        }
         _ => {}
     }
 }
@@ -1354,6 +1468,7 @@ pub async fn run_ws_daemon(
         semaphore,
         started_at: Utc::now().to_rfc3339(),
         active_dispatches: Mutex::new(HashMap::new()),
+        active_conversations: Mutex::new(HashMap::new()),
         session_tx: Mutex::new(None),
         ack_notify: Arc::new(Notify::new()),
         saw_explicit_ack: AtomicBool::new(false),

@@ -1291,7 +1291,13 @@ export function SkillListPage() {
           )}
           {selectedType === 'PLUGIN' && (
             <Form.Item name="providers" label={t('providers')} rules={[{ required: true, message: t('validation.provider') }]}>
-              <Select mode="multiple" options={[{ value: 'claude' }, { value: 'qoder' }]} />
+              <Select
+                mode="multiple"
+                options={['claude', 'qoder', 'qodercn', 'codex', 'cursor', 'gemini', 'opencode', 'custom'].map((provider) => ({
+                  value: provider,
+                  label: provider,
+                }))}
+              />
             </Form.Item>
           )}
           <Form.Item name="name" label={t('name')}

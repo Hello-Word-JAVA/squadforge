@@ -30,6 +30,10 @@
   },
   "envPreset": {
     "qoder": "Qoder 密钥 PAT，用于执行器启动时直接认证，无需在机器上打开浏览器登录",
-    "qodercn": "Qoder 国内版密钥 PAT，用于执行器启动时直接认证，无需在机器上打开浏览器登录"
+    "qodercn": "Qoder 国内版密钥 PAT，用于执行器启动时直接认证，无需在机器上打开浏览器登录",
+    "codex": "OpenAI / Codex CLI API Key，用于 Codex 执行器无交互运行时认证",
+    "claude": "Anthropic / Claude Code API Key，用于 Claude Code 执行器无交互运行时认证",
+    "gemini": "Google AI / Gemini CLI API Key，用于 Gemini CLI 执行器无交互运行时认证",
+    "cursor": "Cursor CLI API Key，用于 Cursor 执行器无交互运行时认证"
   }
 }

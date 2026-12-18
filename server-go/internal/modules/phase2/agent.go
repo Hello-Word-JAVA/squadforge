@@ -3,14 +3,17 @@ package phase2
 import (
 	"context"
 	"database/sql"
+	"encoding/base64"
 	"encoding/json"
 	"io"
 	"net/http"
 	"strings"
+	"time"
 
 	"github.com/google/uuid"
 
 	"github.com/Hello-Word-JAVA/squadforge/server-go/internal/app"
+	"github.com/Hello-Word-JAVA/squadforge/server-go/internal/platform/clispec"
 	"github.com/Hello-Word-JAVA/squadforge/server-go/internal/platform/httpx"
 	"github.com/Hello-Word-JAVA/squadforge/server-go/internal/platform/registry"
 	"github.com/Hello-Word-JAVA/squadforge/server-go/internal/platform/result"
@@ -2371,39 +2374,112 @@ func platformIntelligenceStatus(w http.ResponseWriter, r *http.Request, d *app.D
 	})
 }
 
+func buildDefaultChiefLaunchConfigJSON(spec clispec.CliSpec) (string, *result.BizError) {
+	fields, bizErr := spec.ResolveLaunchFields(spec, spec.FallbackModels(), nil, nil, nil, nil, false)
+	if bizErr != nil {
+		return "", bizErr
+	}
+	payload := map[string]any{
+		"maxConcurrentDispatches": 10,
+	}
+	if fields.MemoryMode != nil {
+		payload["memoryMode"] = *fields.MemoryMode
+	}
+	if fields.Model != nil {
+		payload["model"] = *fields.Model
+	}
+	if fields.ReasoningEffort != nil {
+		payload["reasoningEffort"] = *fields.ReasoningEffort
+	}
+	if fields.ContextWindow != nil {
+		payload["contextWindow"] = *fields.ContextWindow
+	}
+	raw, err := json.Marshal(payload)
+	if err != nil {
+		return "", result.FromErrorDef(result.ErrSystemError, http.StatusInternalServerError)
+	}
+	return string(raw), nil
+}
+
+func isChiefLaunchConfigComplete(clientKind, rawCfg string) bool {
+	if strings.TrimSpace(clientKind) == "" || strings.TrimSpace(rawCfg) == "" {
+		return false
+	}
+	spec, ok := clispec.LookupByKind(clientKind)
+	if !ok {
+		return false
+	}
+	var parsed struct {
+		MemoryMode      *string `json:"memoryMode"`
+		Model           *string `json:"model"`
+		ReasoningEffort *string `json:"reasoningEffort"`
+		ContextWindow   *string `json:"contextWindow"`
+	}
+	if err := json.Unmarshal([]byte(rawCfg), &parsed); err != nil {
+		return false
+	}
+	_, bizErr := spec.ValidateCompleteFields(spec, clispec.ResolvedLaunchFields{
+		MemoryMode:      parsed.MemoryMode,
+		Model:           parsed.Model,
+		ReasoningEffort: parsed.ReasoningEffort,
+		ContextWindow:   parsed.ContextWindow,
+	}, spec.FallbackModels())
+	return bizErr == nil
+}
+
+func inspectChiefExecutorSnapshot(ctx context.Context, d *app.Deps, wsID int64) map[string]any {
+	st := computePlatformAgentStatus(ctx, d, wsID)
+	var execID *int64
+	var execName *string
+	var execKind *string
+	launchConfigured := false
+	if st.AgentID != nil {
+		var eid int64
+		var ename string
+		var ckind, lcfg sql.NullString
+		if d.Store.Conn(ctx).QueryRowContext(
+			ctx,
+			`SELECT id, name, client_kind, launch_config FROM executor WHERE tenant_id = ? AND agent_id = ? AND is_deleted = 0 ORDER BY id DESC LIMIT 1`,
+			wsID, *st.AgentID,
+		).Scan(&eid, &ename, &ckind, &lcfg) == nil {
+			execID = &eid
+			execName = &ename
+			if strings.TrimSpace(ckind.String) != "" {
+				k := strings.TrimSpace(ckind.String)
+				execKind = &k
+			}
+			launchConfigured = isChiefLaunchConfigComplete(ckind.String, lcfg.String)
+		}
+	}
+	agentConfigured := st.AgentID != nil
+	executorConfigured := st.ExecutorCount > 0
+	ready := st.State == "OK" && launchConfigured
+	return map[string]any{
+		"state":               st.State,
+		"configured":          executorConfigured,
+		"online":              st.OnlineExecutorCount > 0,
+		"ready":               ready,
+		"agentId":             st.AgentID,
+		"executorId":          execID,
+		"executorName":        execName,
+		"clientKind":          execKind,
+		"agentConfigured":     agentConfigured,
+		"skillsConfigured":    agentConfigured,
+		"executorConfigured":  executorConfigured,
+		"launchConfigured":    launchConfigured,
+		"missingSkills":       []string{},
+		"executorCount":       st.ExecutorCount,
+		"onlineExecutorCount": st.OnlineExecutorCount,
+	}
+}
+
 func cosInspect(w http.ResponseWriter, r *http.Request, d *app.Deps) {
 	p, bizErr := requireWS(r, d, "READ_ONLY", "chiefOfStaff.inspect")
 	if bizErr != nil {
 		result.WriteError(w, r, bizErr)
 		return
 	}
-	ctx := r.Context()
-	wsID := p.CurrentWorkspaceID
-	st := computePlatformAgentStatus(ctx, d, wsID)
-	var execID *int64
-	var execName *string
-	if st.AgentID != nil {
-		var eid int64
-		var ename string
-		if d.Store.Conn(ctx).QueryRowContext(
-			ctx,
-			`SELECT id, name FROM executor WHERE tenant_id = ? AND agent_id = ? AND is_deleted = 0 ORDER BY id DESC LIMIT 1`,
-			wsID, *st.AgentID,
-		).Scan(&eid, &ename) == nil {
-			execID = &eid
-			execName = &ename
-		}
-	}
-	result.WriteOK(w, map[string]any{
-		"state":               st.State,
-		"configured":          st.ExecutorCount > 0,
-		"online":              st.OnlineExecutorCount > 0,
-		"agentId":             st.AgentID,
-		"executorId":          execID,
-		"executorName":        execName,
-		"executorCount":       st.ExecutorCount,
-		"onlineExecutorCount": st.OnlineExecutorCount,
-	})
+	result.WriteOK(w, inspectChiefExecutorSnapshot(r.Context(), d, p.CurrentWorkspaceID))
 }
 
 func cosComplete(w http.ResponseWriter, r *http.Request, d *app.Deps) {
@@ -2421,14 +2497,19 @@ func cosComplete(w http.ResponseWriter, r *http.Request, d *app.Deps) {
 	if execName == "" {
 		execName = "chief-of-staff-executor"
 	}
-	clientKind := "QODER_CLI"
+	rawKind := clispec.KindQoderCLI
 	if req.ClientKind != nil && strings.TrimSpace(*req.ClientKind) != "" {
-		ck := strings.ToUpper(strings.TrimSpace(*req.ClientKind))
-		if ck != "QODER_CLI" && ck != "QODER_CN_CLI" {
-			result.WriteError(w, r, result.FromErrorDef(result.ErrExecutorClientKindInvalid, http.StatusOK))
-			return
-		}
-		clientKind = ck
+		rawKind = strings.TrimSpace(*req.ClientKind)
+	}
+	clientKind, spec, kindErr := clispec.RequireCreatableKind(rawKind, result.ErrExecutorClientKindInvalid)
+	if kindErr != nil {
+		result.WriteError(w, r, kindErr)
+		return
+	}
+	launchCfgJSON, cfgErr := buildDefaultChiefLaunchConfigJSON(spec)
+	if cfgErr != nil {
+		result.WriteError(w, r, cfgErr)
+		return
 	}
 
 	ctx := r.Context()
@@ -2439,33 +2520,66 @@ func cosComplete(w http.ResponseWriter, r *http.Request, d *app.Deps) {
 		return
 	}
 
-	plainToken := "awexec_" + strings.ReplaceAll(uuid.NewString(), "-", "") + strings.ReplaceAll(uuid.NewString(), "-", "")[:11]
-	encToken, encErr := d.Crypto.Encrypt(plainToken)
-	if encErr != nil {
-		result.WriteError(w, r, result.FromErrorDef(result.ErrSystemError, http.StatusInternalServerError))
+	nowStr := time.Now().UTC().Format("2006-01-02 15:04:05.000")
+
+	// If an executor already exists for Chief (e.g. repairing missing launch_config), backfill it idempotently.
+	var existingID int64
+	var existingKind, existingCfg sql.NullString
+	if d.Store.Conn(ctx).QueryRowContext(
+		ctx,
+		`SELECT id, client_kind, launch_config FROM executor WHERE tenant_id = ? AND agent_id = ? AND is_deleted = 0 ORDER BY id DESC LIMIT 1`,
+		wsID, agentID,
+	).Scan(&existingID, &existingKind, &existingCfg) == nil && existingID > 0 {
+		effKind := strings.TrimSpace(existingKind.String)
+		if effKind == "" {
+			effKind = clientKind
+		}
+		if !isChiefLaunchConfigComplete(effKind, existingCfg.String) {
+			repairSpec, ok := clispec.LookupByKind(effKind)
+			if !ok {
+				repairSpec = spec
+				effKind = clientKind
+			}
+			if repairedJSON, rErr := buildDefaultChiefLaunchConfigJSON(repairSpec); rErr == nil {
+				_, _ = d.Store.Conn(ctx).ExecContext(
+					ctx,
+					`UPDATE executor SET client_kind = ?, launch_config = ?, config_version = CASE WHEN config_version <= 0 THEN 1 ELSE config_version + 1 END, modifier_id = ?, gmt_modified = ? WHERE id = ? AND tenant_id = ?`,
+					effKind, repairedJSON, p.UserID, nowStr, existingID, wsID,
+				)
+			}
+		}
+		resp := inspectChiefExecutorSnapshot(ctx, d, wsID)
+		result.WriteOK(w, resp)
 		return
+	}
+
+	plainToken := "awexec_" + strings.ReplaceAll(uuid.NewString(), "-", "") + strings.ReplaceAll(uuid.NewString(), "-", "")[:11]
+	var encToken string
+	if d.Crypto != nil {
+		var encErr error
+		encToken, encErr = d.Crypto.Encrypt(plainToken)
+		if encErr != nil {
+			result.WriteError(w, r, result.FromErrorDef(result.ErrSystemError, http.StatusInternalServerError))
+			return
+		}
+	} else {
+		encToken = "b64:" + base64.StdEncoding.EncodeToString([]byte(plainToken))
 	}
 	res, insErr := d.Store.Conn(ctx).ExecContext(
 		ctx,
-		`INSERT INTO executor (tenant_id, agent_id, name, token_ref, status, client_kind, config_version, creator_id, modifier_id, is_deleted)
-		 VALUES (?, ?, ?, ?, 'OFFLINE', ?, 0, ?, ?, 0)`,
-		wsID, agentID, execName, encToken, clientKind, p.UserID, p.UserID,
+		`INSERT INTO executor (tenant_id, agent_id, name, token_ref, status, client_kind, launch_config, config_version, gmt_create, gmt_modified, creator_id, modifier_id, is_deleted)
+		 VALUES (?, ?, ?, ?, 'OFFLINE', ?, ?, 1, ?, ?, ?, ?, 0)`,
+		wsID, agentID, execName, encToken, clientKind, launchCfgJSON, nowStr, nowStr, p.UserID, p.UserID,
 	)
 	if insErr != nil {
 		result.WriteError(w, r, result.FromErrorDef(result.ErrSystemError, http.StatusInternalServerError))
 		return
 	}
 	execID, _ := res.LastInsertId()
-	st := computePlatformAgentStatus(ctx, d, wsID)
-	result.WriteOK(w, map[string]any{
-		"state":               st.State,
-		"configured":          true,
-		"online":              st.OnlineExecutorCount > 0,
-		"agentId":             agentID,
-		"executorId":          execID,
-		"executorName":        execName,
-		"token":               plainToken,
-		"executorCount":       st.ExecutorCount,
-		"onlineExecutorCount": st.OnlineExecutorCount,
-	})
+	resp := inspectChiefExecutorSnapshot(ctx, d, wsID)
+	resp["executorId"] = execID
+	resp["executorName"] = execName
+	resp["clientKind"] = clientKind
+	resp["token"] = plainToken
+	result.WriteOK(w, resp)
 }

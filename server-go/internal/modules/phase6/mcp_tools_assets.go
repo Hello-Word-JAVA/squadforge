@@ -32,6 +32,10 @@ var (
 		"PWD": true, "TMPDIR": true, "TEMP": true, "TMP": true,
 		"LD_PRELOAD": true, "LD_LIBRARY_PATH": true, "DYLD_INSERT_LIBRARIES": true,
 		"NODE_OPTIONS": true, "JAVA_TOOL_OPTIONS": true,
+		"CODEX_HOME": true, "CLAUDE_CONFIG_DIR": true,
+		"QODER_CONFIG_DIR": true, "QODERCN_CONFIG_DIR": true,
+		"QODER_INTEGRATION_ID": true, "QODER_HOST_SERVICE_NAME": true,
+		"GEMINI_CLI_HOME": true, "CURSOR_CONFIG_DIR": true, "OPENCODE_CONFIG_DIR": true,
 		"SQUADFORGE_EXECUTOR_TOKEN": true, "SQUADFORGE_EXECUTOR_ID": true,
 		"SQUADFORGE_SERVER_WS_URL": true, "SQUADFORGE_DISPATCH_MCP_TOKEN": true,
 		"AUTOWONDER_EXECUTOR_TOKEN": true, "AUTOWONDER_EXECUTOR_ID": true,
@@ -3445,12 +3449,20 @@ func (e *Engine) toolCreateEnvironmentVariable(ctx context.Context, ec *mcpExecC
 		}
 		encVal = encrypted
 	}
+	var mcpPresetLabelKey *string
+	if pk := strings.ToLower(strings.TrimSpace(argStr(args, "presetKey"))); pk != "" {
+		switch pk {
+		case "qoder", "qodercn", "codex", "claude", "gemini", "cursor":
+			lk := "envPreset." + pk
+			mcpPresetLabelKey = &lk
+		}
+	}
 	nowStr := nowSQL()
 	res, err := e.d.Store.Conn(ctx).ExecContext(
 		ctx,
-		`INSERT INTO environment_variable (tenant_id, name, credential_ref, description, creator_id, modifier_id, is_deleted, version, gmt_create, gmt_modified)
-		 VALUES (?, ?, ?, ?, ?, ?, 0, 0, ?, ?)`,
-		ec.WorkspaceID, name, encVal, argStr(args, "description"), ec.UserID, ec.UserID, nowStr, nowStr,
+		`INSERT INTO environment_variable (tenant_id, name, credential_ref, description, description_label_key, creator_id, modifier_id, is_deleted, version, gmt_create, gmt_modified)
+		 VALUES (?, ?, ?, ?, ?, ?, ?, 0, 0, ?, ?)`,
+		ec.WorkspaceID, name, encVal, argStr(args, "description"), mcpPresetLabelKey, ec.UserID, ec.UserID, nowStr, nowStr,
 	)
 	if err != nil {
 		return nil, result.FromErrorDef(result.ErrEnvironmentVariableNameConflict, http.StatusOK)

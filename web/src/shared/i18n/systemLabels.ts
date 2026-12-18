@@ -26,6 +26,10 @@ const SYSTEM_LABEL_TRANSLATIONS = {
   'statusTransition.cancel': 'systemLabels:statusTransition.cancel',
   'envPreset.qoder': 'systemLabels:envPreset.qoder',
   'envPreset.qodercn': 'systemLabels:envPreset.qodercn',
+  'envPreset.codex': 'systemLabels:envPreset.codex',
+  'envPreset.claude': 'systemLabels:envPreset.claude',
+  'envPreset.gemini': 'systemLabels:envPreset.gemini',
+  'envPreset.cursor': 'systemLabels:envPreset.cursor',
 } as const;
 
 export type SystemLabelKey = keyof typeof SYSTEM_LABEL_TRANSLATIONS;

@@ -543,6 +543,11 @@ impl AgentProvider for BaseCliRunner {
                 let mut proc_spec =
                     ProcessSpec::new(invocation.program.to_string_lossy(), &ctx.working_dir);
                 proc_spec.args = invocation.args;
+                proc_spec.stdin_bytes = if self.extra_fixed_args.is_empty() {
+                    self.adapter.build_cli_stdin(ctx, step, &prompt)
+                } else {
+                    None
+                };
                 proc_spec.env = self.adapter.prepare_step_env(ctx, step);
                 proc_spec.timeout = step_timeout;
                 proc_spec.max_log_bytes = capped_max_log;
@@ -624,6 +629,162 @@ impl AgentProvider for BaseCliRunner {
             })
         })
     }
+}
+
+/// Outcome of a single interactive `CONVERSATION_TURN` (e.g., Chief of Staff or Requirement Clarifier).
+#[derive(Debug, Clone)]
+pub struct ConversationTurnResult {
+    pub reply_markdown: String,
+    pub cancelled: bool,
+}
+
+/// Executes an interactive `CONVERSATION_TURN` using the configured CLI provider.
+#[allow(clippy::too_many_arguments)]
+pub async fn run_conversation_turn(
+    provider_kind: ProviderKind,
+    working_dir: &Path,
+    repos_dir: Option<&Path>,
+    system_prompt: &str,
+    user_content: &str,
+    model: Option<&str>,
+    reasoning_effort: Option<&str>,
+    env: BTreeMap<String, String>,
+    cancel_rx: watch::Receiver<bool>,
+) -> Result<ConversationTurnResult, String> {
+    if provider_kind == ProviderKind::Mock {
+        return Ok(ConversationTurnResult {
+            reply_markdown: format!("Processed conversation turn: {}", user_content.trim()),
+            cancelled: false,
+        });
+    }
+
+    fs::create_dir_all(working_dir)
+        .map_err(|e| format!("failed creating conversation working dir: {e}"))?;
+
+    let mut combined_prompt = String::new();
+    if !system_prompt.trim().is_empty() {
+        combined_prompt.push_str("<SYSTEM_INSTRUCTIONS>\n");
+        combined_prompt.push_str(system_prompt.trim());
+        combined_prompt.push_str("\n</SYSTEM_INSTRUCTIONS>\n\n");
+    }
+    if let Some(rdir) = repos_dir.filter(|p| p.is_dir()) {
+        combined_prompt.push_str(&format!(
+            "<WORKSPACE_REPOSITORIES_DIR>{}</WORKSPACE_REPOSITORIES_DIR>\n\n",
+            rdir.display()
+        ));
+    }
+    combined_prompt.push_str(user_content);
+
+    let reply_file = working_dir.join("last-reply.md");
+    let _ = fs::remove_file(&reply_file);
+
+    let adapter = resolve_cli_adapter(provider_kind)
+        .ok_or_else(|| format!("unsupported provider for conversation turn: {}", provider_kind.as_str()))?;
+    let executable = adapter
+        .resolve_executable(Some(&env))
+        .map_err(|e| e.to_string())?;
+
+    let mut proc_spec = ProcessSpec::new(executable.to_string_lossy(), working_dir);
+    proc_spec.env = env;
+    proc_spec.timeout = Duration::from_secs(600);
+
+    match provider_kind {
+        ProviderKind::Codex => {
+            let mut args = vec![
+                "exec".to_string(),
+                "--skip-git-repo-check".to_string(),
+                "--approve-for-me".to_string(),
+                "-o".to_string(),
+                reply_file.to_string_lossy().to_string(),
+            ];
+            if let Some(rdir) = repos_dir.filter(|p| p.is_dir()) {
+                args.push("--add-dir".to_string());
+                args.push(rdir.to_string_lossy().to_string());
+            }
+            if let Some(m) = model.map(str::trim).filter(|s| !s.is_empty()) {
+                args.push("--model".to_string());
+                args.push(m.to_string());
+            }
+            if let Some(eff) = reasoning_effort.map(str::trim).filter(|s| !s.is_empty()) {
+                args.push("-c".to_string());
+                args.push(format!("model_reasoning_effort=\"{eff}\""));
+            }
+            args.push("-".to_string());
+            proc_spec.args = args;
+            proc_spec.stdin_bytes = Some(combined_prompt.into_bytes());
+        }
+        ProviderKind::Claude => {
+            let mut args = vec![
+                "-p".to_string(),
+                combined_prompt,
+                "--output-format".to_string(),
+                "text".to_string(),
+            ];
+            if let Some(m) = model.map(str::trim).filter(|s| !s.is_empty()) {
+                args.push("--model".to_string());
+                args.push(m.to_string());
+            }
+            proc_spec.args = args;
+        }
+        _ => {
+            let mut args = vec!["-p".to_string()];
+            if let Some(m) = model.map(str::trim).filter(|s| !s.is_empty()) {
+                args.push("--model".to_string());
+                args.push(m.to_string());
+            }
+            args.push(combined_prompt);
+            proc_spec.args = args;
+        }
+    }
+
+    let mut stdout_lines: Vec<String> = Vec::new();
+    let mut stderr_lines: Vec<String> = Vec::new();
+    let run_res = run_supervised_process(&proc_spec, cancel_rx, &mut |stream, line| {
+        match stream {
+            squadforge_sandbox::LogStream::Stdout => stdout_lines.push(line.to_string()),
+            squadforge_sandbox::LogStream::Stderr => {
+                if stderr_lines.len() < 80 {
+                    stderr_lines.push(line.to_string());
+                }
+            }
+        }
+    })
+    .await
+    .map_err(|e| format!("conversation CLI execution error: {e}"))?;
+
+    if run_res.cancelled {
+        return Ok(ConversationTurnResult {
+            reply_markdown: String::new(),
+            cancelled: true,
+        });
+    }
+    if run_res.timed_out {
+        return Err("conversation CLI timed out after 600s".to_string());
+    }
+    if !adapter.interpret_exit_code(run_res.exit_code) {
+        let detail = if !stderr_lines.is_empty() {
+            stderr_lines.join("\n")
+        } else {
+            stdout_lines.join("\n")
+        };
+        return Err(format!(
+            "{} exited with {:?}: {}",
+            provider_kind.as_str(),
+            run_res.exit_code,
+            detail.trim()
+        ));
+    }
+
+    let file_reply = fs::read_to_string(&reply_file).ok().unwrap_or_default();
+    let reply_markdown = if !file_reply.trim().is_empty() {
+        file_reply.trim().to_string()
+    } else {
+        stdout_lines.join("\n").trim().to_string()
+    };
+    Ok(ConversationTurnResult {
+        reply_markdown,
+        cancelled: false,
+    })
 }
 
 /// Backward-compatible CLI `AgentProvider` facade delegating to `BaseCliRunner` + `CliAdapter` registry.
@@ -978,7 +1139,7 @@ mod tests {
             .windows(2)
             .any(|w| w[0] == "--model" && w[1] == "claude-sonnet-4-6"));
 
-        // 3. Codex CLI
+        // 3. Codex CLI (codex 0.172+ --approve-for-me + stdin `-` delivery)
         let codex = CliAgentProvider::new(ProviderKind::Codex);
         let mut codex_ctx = ProviderRunContext::new(1, 1, capsule.clone());
         codex_ctx.model = Some("gpt-5.3-codex".into());
@@ -990,13 +1151,17 @@ mod tests {
             vec![
                 "exec",
                 "--skip-git-repo-check",
-                "--full-auto",
+                "--approve-for-me",
                 "--model",
                 "gpt-5.3-codex",
                 "-c",
                 "model_reasoning_effort=\"high\"",
-                "fix bug"
+                "-"
             ]
+        );
+        assert_eq!(
+            codex.runner.adapter().build_cli_stdin(&codex_ctx, &step, "fix bug"),
+            Some(b"fix bug".to_vec())
         );
 
         // 4. Cursor CLI (least-privilege default + opt-in --force)

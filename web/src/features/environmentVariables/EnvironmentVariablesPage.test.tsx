@@ -394,6 +394,33 @@ describe('EnvironmentVariablesPage', () => {
       .toHaveAttribute('href', 'https://qoder.cn/account/integrations');
   });
 
+  it('applies multi-CLI API key presets (Codex, Claude, Gemini, Cursor) with locked names and guide links', async () => {
+    renderPage();
+    await screen.findByText('API_TOKEN');
+    await userEvent.click(screen.getByRole('button', { name: '新增环境变量' }));
+
+    await userEvent.click(screen.getByRole('button', { name: 'Codex / OpenAI 密钥' }));
+    expect(screen.getByLabelText('名称')).toHaveValue('OPENAI_API_KEY');
+    expect(screen.getByLabelText('名称')).toBeDisabled();
+    expect(screen.getByRole('link', { name: '去 OpenAI 平台获取 API Key' }))
+      .toHaveAttribute('href', 'https://platform.openai.com/api-keys');
+
+    await userEvent.click(screen.getByRole('button', { name: 'Claude Code 密钥' }));
+    expect(screen.getByLabelText('名称')).toHaveValue('ANTHROPIC_API_KEY');
+    expect(screen.getByRole('link', { name: '去 Anthropic 控制台获取 API Key' }))
+      .toHaveAttribute('href', 'https://console.anthropic.com/settings/keys');
+
+    await userEvent.click(screen.getByRole('button', { name: 'Gemini CLI 密钥' }));
+    expect(screen.getByLabelText('名称')).toHaveValue('GEMINI_API_KEY');
+    expect(screen.getByRole('link', { name: '去 Google AI Studio 获取 API Key' }))
+      .toHaveAttribute('href', 'https://aistudio.google.com/apikey');
+
+    await userEvent.click(screen.getByRole('button', { name: 'Cursor CLI 密钥' }));
+    expect(screen.getByLabelText('名称')).toHaveValue('CURSOR_API_KEY');
+    expect(screen.getByRole('link', { name: '去 Cursor 控制台获取 API Key' }))
+      .toHaveAttribute('href', 'https://www.cursor.com/settings');
+  });
+
   it('switches back to a custom editable name while keeping the typed value', async () => {
     renderPage();
     await screen.findByText('API_TOKEN');
